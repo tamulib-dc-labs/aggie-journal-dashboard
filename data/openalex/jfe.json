@@ -1,24 +1,400 @@
 {
   "site_name": "jfe",
-  "fetched_at": "2026-11-23T12:22:50Z",
-  "issns": [],
-  "source": null,
+  "fetched_at": "2026-12-02T01:27:07Z",
+  "issns": [
+    "3068-9864"
+  ],
+  "source": {
+    "openalex_id": "S5407051182",
+    "url": "https://openalex.org/S5407051182",
+    "display_name": "Journal of Forensic Entomology",
+    "issn_l": "3068-9864",
+    "issn": [
+      "3068-9864"
+    ],
+    "host_organization": "North American Forensic Entomology Association",
+    "homepage_url": "https://jfe-ojs-tamu.tdl.org/jfe",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "topics": [
+      {
+        "name": "Forensic Entomology and Diptera Studies",
+        "count": 19
+      },
+      {
+        "name": "Diptera species taxonomy and behavior",
+        "count": 16
+      },
+      {
+        "name": "Insect behavior and control techniques",
+        "count": 10
+      },
+      {
+        "name": "Publishing and Scholarly Communication",
+        "count": 3
+      },
+      {
+        "name": "Forensic Anthropology and Bioarchaeology Studies",
+        "count": 2
+      },
+      {
+        "name": "Coleoptera Taxonomy and Distribution",
+        "count": 2
+      },
+      {
+        "name": "Entomological Studies and Ecology",
+        "count": 2
+      },
+      {
+        "name": "Forensic and Genetic Research",
+        "count": 1
+      },
+      {
+        "name": "Molecular Biology Techniques and Applications",
+        "count": 1
+      },
+      {
+        "name": "Environmental DNA in Biodiversity Studies",
+        "count": 1
+      }
+    ]
+  },
   "coverage": {
-    "ojs_articles_with_doi": 0,
-    "matched_by_doi": 0,
+    "ojs_articles_with_doi": 16,
+    "matched_by_doi": 16,
     "unmatched_dois": 0,
-    "openalex_works": 0,
-    "openalex_works_without_ojs_match": 0
+    "openalex_works": 17,
+    "openalex_works_without_ojs_match": 1
   },
   "totals": {
-    "works": 0,
-    "cited_by_count": 0
+    "works": 19,
+    "cited_by_count": 22,
+    "h_index": 3,
+    "i10_index": 0,
+    "two_year_mean_citedness": 0.78
   },
-  "counts_by_year": [],
-  "top_topics": [],
-  "top_fields": [],
-  "top_institutions": [],
-  "top_countries": [],
-  "works": [],
+  "counts_by_year": [
+    {
+      "year": 2022,
+      "works_count": 3,
+      "oa_works_count": 3,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2023,
+      "works_count": 3,
+      "oa_works_count": 3,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2024,
+      "works_count": 6,
+      "oa_works_count": 6,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2025,
+      "works_count": 7,
+      "oa_works_count": 7,
+      "cited_by_count": 11
+    },
+    {
+      "year": 2026,
+      "works_count": 0,
+      "oa_works_count": 0,
+      "cited_by_count": 7
+    }
+  ],
+  "top_topics": [
+    {
+      "name": "Forensic Entomology and Diptera Studies",
+      "count": 17
+    }
+  ],
+  "top_fields": [
+    {
+      "name": "Agricultural and Biological Sciences",
+      "count": 17
+    }
+  ],
+  "top_institutions": [
+    {
+      "name": "Arizona State University",
+      "count": 2
+    },
+    {
+      "name": "Rutgers, The State University of New Jersey",
+      "count": 2
+    },
+    {
+      "name": "Indiana University – Purdue University Indianapolis",
+      "count": 2
+    },
+    {
+      "name": "University of Oklahoma",
+      "count": 2
+    },
+    {
+      "name": "Vassar College",
+      "count": 1
+    },
+    {
+      "name": "University of Nebraska–Lincoln",
+      "count": 1
+    },
+    {
+      "name": "University of Windsor",
+      "count": 1
+    },
+    {
+      "name": "Simon Fraser University",
+      "count": 1
+    },
+    {
+      "name": "University of Derby",
+      "count": 1
+    },
+    {
+      "name": "Arkansas State Crime Laboratory",
+      "count": 1
+    }
+  ],
+  "top_countries": [
+    {
+      "name": "US",
+      "count": 13
+    },
+    {
+      "name": "GB",
+      "count": 2
+    },
+    {
+      "name": "CA",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "openalex_id": "W4413822172",
+      "doi": "10.63586/p5094z48",
+      "ojs_id": 2,
+      "title": "From Crime Scene to Court: How Should Future Research Address the Current Limitations in Forensic Entomology?",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413822031",
+      "doi": "10.63586/kzz7aj53",
+      "ojs_id": 1,
+      "title": "Entomological Specimens Obtained from Human Remains offer a Faster Option for DNA Identification",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413817467",
+      "doi": "10.63586/86q0dq60",
+      "ojs_id": 6,
+      "title": "Rearing container size impacts immature development time of Phormia regina (Meigen) (Diptera: Calliphoridae) and time of colonization estimations",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965323",
+      "doi": "10.63586/5cyawe92",
+      "ojs_id": 22,
+      "title": "The impact of relative humidity on Phormia regina (Diptera Calliphoridae) oviposition",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965447",
+      "doi": "10.63586/j0azae57",
+      "ojs_id": 18,
+      "title": "The use of blowfly larvae for offender identification during death investigations with non-consensual sexual contact",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413744666",
+      "doi": "10.63586/rbktv280",
+      "ojs_id": 4,
+      "title": "Comparing baited versus non-baited subterranean insect traps for sampling forensically important soil fauna in an urban graveyard during early autumn",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965154",
+      "doi": "10.63586/qa3crq72",
+      "ojs_id": 10,
+      "title": "Impact of submergence on the survival of the later immature stages of the forensically significant blow fly Calliphora vicina R.-D. (Diptera: Calliphoridae)",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413964916",
+      "doi": "10.63586/ryx0zt57",
+      "ojs_id": 30,
+      "title": "Initial Observations of Fly Color Preference at a Decomposition Scene in Nebraska",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965709",
+      "doi": "10.63586/tf322988",
+      "ojs_id": 12,
+      "title": "Lucilia coeruleiviridis (Diptera: Calliphoridae) larval growth rates at three constant temperatures",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965644",
+      "doi": "10.63586/1q2vt688",
+      "ojs_id": 16,
+      "title": "The effect of methanol and ethylene glycol on the development and survival of Cochliomyia macellaria (Fabricius; Diptera: Calliphoridae)",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413847193",
+      "doi": "10.63586/qs1kw088",
+      "ojs_id": 5,
+      "title": "A reference database for the DNA-based identification of North American Calliphorinae.",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965402",
+      "doi": "10.63586/rztvdd83",
+      "ojs_id": 23,
+      "title": "Abnormal eggs laid by blow flies (Diptera, Calliphoridae) during a high-temperature experiment: A communication",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413966170",
+      "doi": "10.63586/83ewez16",
+      "ojs_id": 7,
+      "title": "Forensically important sap beetles (Coleoptera: Nitidulidae) of North America",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7216876635",
+      "doi": null,
+      "ojs_id": null,
+      "title": "From the Editor's Desk: The Future is Bright",
+      "year": 2024,
+      "type": "editorial",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413964934",
+      "doi": "10.63586/zy8zme79",
+      "ojs_id": 29,
+      "title": "Increasing casework and research congruency for RNA-based assays using two different transcripts from Chrysomya megacephala (Diptera: Calliphoridae)",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413964971",
+      "doi": "10.63586/fn6sjw92",
+      "ojs_id": 28,
+      "title": "Seasonal variation and the abiotic influences on blow fly (Diptera: Calliphoridae) community composition in a forested preserve in central Oklahoma, USA",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413965794",
+      "doi": "10.63586/dkvg9n04",
+      "ojs_id": 11,
+      "title": "Tracking Dermestid Beetles to Carrion: A Case Study",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    }
+  ],
   "unmatched_articles": []
 }

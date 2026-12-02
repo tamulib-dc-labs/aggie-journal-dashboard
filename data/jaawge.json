@@ -4,7 +4,17 @@
   "site_url": "https://jaawge-ojs-tamu.tdl.org/jaawge",
   "date_start": null,
   "date_end": null,
-  "fetched_at": "2026-11-01T12:29:30Z",
+  "fetched_at": "2026-12-02T00:47:01Z",
+  "journal": {
+    "online_issn": "2992-9504",
+    "print_issn": null,
+    "issns": [
+      "2992-9504"
+    ],
+    "issn_source": "ojs",
+    "doi_prefix": "10.21423",
+    "dois_enabled": true
+  },
   "issues": [
     {
       "id": 3,
@@ -161,7 +171,8 @@
       "date_submitted": "2026-10-31 12:37:08",
       "date_last_activity": "2026-10-31 12:56:03",
       "last_modified": "2026-10-31 12:56:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/223"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/223",
+      "doi": null
     },
     {
       "id": 222,
@@ -170,9 +181,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-10-28 13:24:41",
-      "date_last_activity": "2026-10-29 15:48:06",
+      "date_last_activity": "2026-11-25 07:56:42",
       "last_modified": "2026-10-28 13:24:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/222"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/222",
+      "doi": null
     },
     {
       "id": 221,
@@ -183,7 +195,8 @@
       "date_submitted": "2026-10-22 11:55:49",
       "date_last_activity": "2026-10-30 08:26:19",
       "last_modified": "2026-10-22 11:55:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/221"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/221",
+      "doi": null
     },
     {
       "id": 219,
@@ -194,7 +207,8 @@
       "date_submitted": "2026-10-13 13:41:22",
       "date_last_activity": "2026-10-21 08:32:40",
       "last_modified": "2026-10-13 13:41:22",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/219"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/219",
+      "doi": null
     },
     {
       "id": 220,
@@ -205,7 +219,8 @@
       "date_submitted": "2026-10-12 17:42:00",
       "date_last_activity": "2026-10-15 21:55:47",
       "last_modified": "2026-10-12 17:42:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/220"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/220",
+      "doi": "10.21423/jaawge-v6i1a220"
     },
     {
       "id": 218,
@@ -214,9 +229,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-08-01 08:31:27",
-      "date_last_activity": "2026-10-29 11:27:22",
+      "date_last_activity": "2026-11-07 00:00:25",
       "last_modified": "2026-08-01 08:31:27",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/218"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/218",
+      "doi": null
     },
     {
       "id": 217,
@@ -225,9 +241,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-07-26 19:36:40",
-      "date_last_activity": "2026-10-29 18:07:59",
+      "date_last_activity": "2026-11-07 06:38:51",
       "last_modified": "2026-07-26 19:36:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/217"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/217",
+      "doi": null
     },
     {
       "id": 216,
@@ -236,9 +253,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-04-29 17:09:40",
-      "date_last_activity": "2026-10-29 15:05:26",
+      "date_last_activity": "2026-11-26 07:15:54",
       "last_modified": "2026-04-29 17:09:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/216"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/216",
+      "doi": null
     },
     {
       "id": 215,
@@ -247,9 +265,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-04-28 09:41:57",
-      "date_last_activity": "2026-10-29 09:16:39",
+      "date_last_activity": "2026-11-24 12:46:44",
       "last_modified": "2026-04-28 09:41:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/215"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/215",
+      "doi": null
     },
     {
       "id": 214,
@@ -260,7 +279,8 @@
       "date_submitted": "2026-03-26 13:28:08",
       "date_last_activity": "2026-07-13 14:53:03",
       "last_modified": "2026-07-10 16:02:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/214"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/214",
+      "doi": null
     },
     {
       "id": 213,
@@ -271,7 +291,8 @@
       "date_submitted": "2026-03-24 09:09:11",
       "date_last_activity": "2026-09-10 09:50:31",
       "last_modified": "2026-09-10 08:26:06",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/213"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/213",
+      "doi": null
     },
     {
       "id": 212,
@@ -280,9 +301,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-03-20 10:56:18",
-      "date_last_activity": "2026-10-30 15:46:25",
+      "date_last_activity": "2026-11-09 18:23:32",
       "last_modified": "2026-10-29 12:31:52",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/212"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/212",
+      "doi": null
     },
     {
       "id": 211,
@@ -293,7 +315,8 @@
       "date_submitted": "2026-03-14 18:51:31",
       "date_last_activity": "2026-10-21 09:10:01",
       "last_modified": "2026-03-14 18:51:31",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/211"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/211",
+      "doi": null
     },
     {
       "id": 210,
@@ -304,7 +327,8 @@
       "date_submitted": "2026-03-12 13:34:28",
       "date_last_activity": "2026-08-05 09:34:14",
       "last_modified": "2026-07-10 15:14:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/210"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/210",
+      "doi": null
     },
     {
       "id": 209,
@@ -315,7 +339,8 @@
       "date_submitted": "2026-03-07 17:03:02",
       "date_last_activity": "2026-09-10 15:09:00",
       "last_modified": "2026-09-10 14:51:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/209"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/209",
+      "doi": null
     },
     {
       "id": 208,
@@ -326,7 +351,8 @@
       "date_submitted": "2026-02-26 14:10:34",
       "date_last_activity": "2026-10-29 11:55:05",
       "last_modified": "2026-09-10 14:32:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/208"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/208",
+      "doi": null
     },
     {
       "id": 207,
@@ -335,9 +361,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-02-08 21:06:37",
-      "date_last_activity": "2026-10-29 14:27:05",
+      "date_last_activity": "2026-11-24 11:32:52",
       "last_modified": "2026-10-29 14:27:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/207"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/207",
+      "doi": null
     },
     {
       "id": 206,
@@ -348,7 +375,8 @@
       "date_submitted": "2025-12-23 16:54:11",
       "date_last_activity": "2025-12-31 15:15:36",
       "last_modified": "2025-12-23 16:54:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206",
+      "doi": "10.21423/jaawge-v5i2a206"
     },
     {
       "id": 205,
@@ -357,9 +385,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2025-12-20 08:32:31",
-      "date_last_activity": "2026-10-29 15:28:46",
+      "date_last_activity": "2026-11-07 00:00:18",
       "last_modified": "2026-10-29 15:17:43",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/205"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/205",
+      "doi": null
     },
     {
       "id": 204,
@@ -370,7 +399,8 @@
       "date_submitted": "2025-09-15 00:31:44",
       "date_last_activity": "2026-10-21 09:22:49",
       "last_modified": "2026-07-10 14:20:20",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/204"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/204",
+      "doi": null
     },
     {
       "id": 203,
@@ -381,7 +411,8 @@
       "date_submitted": "2025-08-29 13:59:20",
       "date_last_activity": "2026-10-21 09:15:37",
       "last_modified": "2026-04-23 17:14:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/203"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/203",
+      "doi": null
     },
     {
       "id": 202,
@@ -392,7 +423,8 @@
       "date_submitted": "2025-08-19 10:12:48",
       "date_last_activity": "2025-08-19 10:12:55",
       "last_modified": "2025-08-19 10:12:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/202"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/202",
+      "doi": null
     },
     {
       "id": 201,
@@ -403,7 +435,8 @@
       "date_submitted": "2025-07-24 11:02:25",
       "date_last_activity": "2026-10-12 16:44:46",
       "last_modified": "2026-05-21 10:06:35",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/201"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/201",
+      "doi": null
     },
     {
       "id": 200,
@@ -414,7 +447,8 @@
       "date_submitted": "2025-07-23 17:56:09",
       "date_last_activity": "2026-10-30 15:38:06",
       "last_modified": "2026-04-23 16:55:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/200"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/200",
+      "doi": null
     },
     {
       "id": 199,
@@ -425,7 +459,8 @@
       "date_submitted": "2025-05-13 23:05:23",
       "date_last_activity": "2026-10-15 21:55:47",
       "last_modified": "2025-05-13 23:05:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/199"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/199",
+      "doi": "10.21423/jaawge-v5i3a199"
     },
     {
       "id": 198,
@@ -436,7 +471,8 @@
       "date_submitted": "2025-05-07 19:09:51",
       "date_last_activity": "2025-08-11 15:13:50",
       "last_modified": "2025-05-07 19:09:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/198"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/198",
+      "doi": null
     },
     {
       "id": 197,
@@ -447,7 +483,8 @@
       "date_submitted": "2025-04-08 15:17:53",
       "date_last_activity": "2026-05-21 11:49:34",
       "last_modified": "2026-02-16 11:41:55",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/197"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/197",
+      "doi": null
     },
     {
       "id": 196,
@@ -458,7 +495,8 @@
       "date_submitted": "2025-04-03 11:37:41",
       "date_last_activity": "2026-10-15 21:55:48",
       "last_modified": "2025-09-02 15:20:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/196"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/196",
+      "doi": "10.21423/jaawge-v5i3a196"
     },
     {
       "id": 195,
@@ -469,7 +507,8 @@
       "date_submitted": "2025-03-24 14:39:32",
       "date_last_activity": "2026-10-21 09:46:29",
       "last_modified": "2026-10-21 09:46:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/195"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/195",
+      "doi": null
     },
     {
       "id": 194,
@@ -480,7 +519,8 @@
       "date_submitted": "2025-03-18 12:12:39",
       "date_last_activity": "2026-10-15 21:55:48",
       "last_modified": "2025-03-18 12:12:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/194"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/194",
+      "doi": "10.21423/jaawge-v5i3a194"
     },
     {
       "id": 178,
@@ -491,7 +531,8 @@
       "date_submitted": "2025-03-05 16:57:17",
       "date_last_activity": "2025-03-05 16:57:21",
       "last_modified": "2025-03-05 16:57:17",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/178"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/178",
+      "doi": null
     },
     {
       "id": 192,
@@ -502,7 +543,8 @@
       "date_submitted": "2025-03-05 16:50:42",
       "date_last_activity": "2025-03-05 16:50:46",
       "last_modified": "2025-03-05 16:50:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/192"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/192",
+      "doi": null
     },
     {
       "id": 193,
@@ -513,7 +555,8 @@
       "date_submitted": "2025-02-12 15:25:53",
       "date_last_activity": "2025-04-22 22:00:29",
       "last_modified": "2025-02-12 15:25:53",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193",
+      "doi": "10.21423/jaawge-v5i1a193"
     },
     {
       "id": 191,
@@ -524,7 +567,8 @@
       "date_submitted": "2025-02-03 14:17:04",
       "date_last_activity": "2025-02-03 14:17:09",
       "last_modified": "2025-02-03 14:17:04",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/191"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/191",
+      "doi": null
     },
     {
       "id": 190,
@@ -535,7 +579,8 @@
       "date_submitted": "2025-02-03 11:13:54",
       "date_last_activity": "2025-02-03 11:14:01",
       "last_modified": "2025-02-03 11:13:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/190"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/190",
+      "doi": null
     },
     {
       "id": 189,
@@ -546,7 +591,8 @@
       "date_submitted": "2024-12-05 15:31:56",
       "date_last_activity": "2026-10-20 08:08:18",
       "last_modified": "2024-12-05 15:31:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/189"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/189",
+      "doi": "10.21423/jaawge-v5i3a189"
     },
     {
       "id": 188,
@@ -557,7 +603,8 @@
       "date_submitted": "2024-11-26 09:53:29",
       "date_last_activity": "2025-04-22 22:00:31",
       "last_modified": "2024-11-26 09:53:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/188"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/188",
+      "doi": "10.21423/jaawge-v5i1a188"
     },
     {
       "id": 187,
@@ -568,7 +615,8 @@
       "date_submitted": "2024-11-21 19:54:40",
       "date_last_activity": "2025-04-22 22:00:31",
       "last_modified": "2024-11-21 19:54:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/187"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/187",
+      "doi": "10.21423/jaawge-v5i1a187"
     },
     {
       "id": 186,
@@ -579,7 +627,8 @@
       "date_submitted": "2024-10-31 11:46:27",
       "date_last_activity": "2025-03-17 14:50:47",
       "last_modified": "2024-12-17 10:06:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/186"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/186",
+      "doi": null
     },
     {
       "id": 185,
@@ -590,7 +639,8 @@
       "date_submitted": "2024-10-30 10:34:15",
       "date_last_activity": "2024-10-31 10:02:38",
       "last_modified": "2024-10-30 10:34:15",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185",
+      "doi": "10.21423/jaawge-v4i2a185"
     },
     {
       "id": 184,
@@ -601,7 +651,8 @@
       "date_submitted": "2024-10-14 21:53:20",
       "date_last_activity": "2025-04-29 17:29:16",
       "last_modified": "2024-10-14 21:53:20",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/184"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/184",
+      "doi": "10.21423/jaawge-v5i1a184"
     },
     {
       "id": 183,
@@ -612,7 +663,8 @@
       "date_submitted": "2024-10-12 08:25:39",
       "date_last_activity": "2025-04-29 09:38:42",
       "last_modified": "2024-10-12 08:25:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/183"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/183",
+      "doi": "10.21423/jaawge-v5i1a183"
     },
     {
       "id": 182,
@@ -623,7 +675,8 @@
       "date_submitted": "2024-10-10 23:19:08",
       "date_last_activity": "2025-04-22 22:00:34",
       "last_modified": "2024-10-10 23:19:08",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182",
+      "doi": "10.21423/jaawge-v5i1a182"
     },
     {
       "id": 181,
@@ -634,7 +687,8 @@
       "date_submitted": "2024-10-08 11:10:12",
       "date_last_activity": "2025-04-22 22:00:35",
       "last_modified": "2024-10-08 11:10:12",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181",
+      "doi": "10.21423/jaawge-v5i1a181"
     },
     {
       "id": 99,
@@ -645,7 +699,8 @@
       "date_submitted": "2024-10-03 12:28:00",
       "date_last_activity": "2024-10-03 12:28:04",
       "last_modified": "2024-10-03 12:28:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/99"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/99",
+      "doi": null
     },
     {
       "id": 159,
@@ -656,7 +711,8 @@
       "date_submitted": "2024-10-03 12:21:46",
       "date_last_activity": "2024-10-03 12:21:50",
       "last_modified": "2024-10-03 12:21:46",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/159"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/159",
+      "doi": null
     },
     {
       "id": 164,
@@ -667,7 +723,8 @@
       "date_submitted": "2024-10-03 12:20:18",
       "date_last_activity": "2024-10-03 12:20:21",
       "last_modified": "2024-10-03 12:20:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/164"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/164",
+      "doi": null
     },
     {
       "id": 91,
@@ -678,7 +735,8 @@
       "date_submitted": "2024-10-03 12:18:03",
       "date_last_activity": "2024-10-03 12:18:07",
       "last_modified": "2024-10-03 12:18:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/91"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/91",
+      "doi": null
     },
     {
       "id": 179,
@@ -689,7 +747,8 @@
       "date_submitted": "2024-10-02 14:55:50",
       "date_last_activity": "2025-04-22 22:00:35",
       "last_modified": "2024-10-02 14:55:50",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/179"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/179",
+      "doi": "10.21423/jaawge-v5i1a179"
     },
     {
       "id": 177,
@@ -700,7 +759,8 @@
       "date_submitted": "2024-08-09 07:26:30",
       "date_last_activity": "2024-08-20 10:10:26",
       "last_modified": "2024-08-09 07:26:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/177"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/177",
+      "doi": null
     },
     {
       "id": 175,
@@ -711,7 +771,8 @@
       "date_submitted": "2024-07-11 09:54:31",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2024-07-11 09:54:31",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/175"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/175",
+      "doi": "10.21423/jaawge-v5i2a175"
     },
     {
       "id": 174,
@@ -722,7 +783,8 @@
       "date_submitted": "2024-06-25 18:29:35",
       "date_last_activity": "2024-06-25 18:29:40",
       "last_modified": "2024-06-25 18:29:35",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/174"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/174",
+      "doi": null
     },
     {
       "id": 173,
@@ -733,7 +795,8 @@
       "date_submitted": "2024-05-23 02:22:08",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2024-06-05 21:00:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/173"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/173",
+      "doi": "10.21423/jaawge-v5i2a173"
     },
     {
       "id": 172,
@@ -744,7 +807,8 @@
       "date_submitted": "2024-05-14 15:21:44",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2024-08-15 10:52:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/172"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/172",
+      "doi": "10.21423/jaawge-v5i2a172"
     },
     {
       "id": 171,
@@ -755,7 +819,8 @@
       "date_submitted": "2024-04-04 16:38:42",
       "date_last_activity": "2024-05-05 21:20:31",
       "last_modified": "2024-04-04 16:38:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/171"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/171",
+      "doi": null
     },
     {
       "id": 170,
@@ -766,7 +831,8 @@
       "date_submitted": "2024-04-03 19:07:01",
       "date_last_activity": "2024-08-15 11:04:23",
       "last_modified": "2024-08-15 11:04:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/170"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/170",
+      "doi": null
     },
     {
       "id": 169,
@@ -777,7 +843,8 @@
       "date_submitted": "2024-03-19 22:37:48",
       "date_last_activity": "2024-05-05 21:23:20",
       "last_modified": "2024-03-19 22:37:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/169"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/169",
+      "doi": null
     },
     {
       "id": 168,
@@ -788,7 +855,8 @@
       "date_submitted": "2024-03-12 18:43:34",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2025-01-15 14:29:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/168"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/168",
+      "doi": "10.21423/jaawge-v5i2a168"
     },
     {
       "id": 167,
@@ -799,7 +867,8 @@
       "date_submitted": "2024-02-22 22:14:54",
       "date_last_activity": "2024-03-28 19:10:51",
       "last_modified": "2024-02-22 22:14:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167",
+      "doi": "10.21423/jaawge-v3i2a167"
     },
     {
       "id": 166,
@@ -810,7 +879,8 @@
       "date_submitted": "2024-02-16 05:44:45",
       "date_last_activity": "2026-01-20 17:36:17",
       "last_modified": "2026-01-20 17:36:17",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/166"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/166",
+      "doi": null
     },
     {
       "id": 165,
@@ -821,7 +891,8 @@
       "date_submitted": "2024-02-15 18:56:29",
       "date_last_activity": "2024-03-28 19:10:51",
       "last_modified": "2024-02-15 18:56:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165",
+      "doi": "10.21423/jaawge-v3i2a165"
     },
     {
       "id": 163,
@@ -832,7 +903,8 @@
       "date_submitted": "2024-02-14 16:28:22",
       "date_last_activity": "2024-03-14 14:09:27",
       "last_modified": "2024-02-14 16:28:22",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/163"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/163",
+      "doi": null
     },
     {
       "id": 162,
@@ -843,7 +915,8 @@
       "date_submitted": "2023-12-28 14:37:02",
       "date_last_activity": "2025-01-15 12:07:02",
       "last_modified": "2024-03-28 21:34:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/162"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/162",
+      "doi": null
     },
     {
       "id": 160,
@@ -854,7 +927,8 @@
       "date_submitted": "2023-12-05 02:46:44",
       "date_last_activity": "2024-02-06 23:10:56",
       "last_modified": "2023-12-05 02:46:44",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/160"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/160",
+      "doi": null
     },
     {
       "id": 158,
@@ -865,7 +939,8 @@
       "date_submitted": "2023-11-03 00:07:18",
       "date_last_activity": "2025-12-31 15:15:38",
       "last_modified": "2024-02-23 20:15:07",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158",
+      "doi": "10.21423/jaawge-v5i2a158"
     },
     {
       "id": 157,
@@ -876,7 +951,8 @@
       "date_submitted": "2023-10-31 02:35:55",
       "date_last_activity": "2026-10-15 21:55:49",
       "last_modified": "2024-10-28 10:37:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/157"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/157",
+      "doi": "10.21423/jaawge-v5i3a157"
     },
     {
       "id": 156,
@@ -887,7 +963,8 @@
       "date_submitted": "2023-10-12 15:17:32",
       "date_last_activity": "2026-01-09 10:37:47",
       "last_modified": "2024-02-05 15:55:50",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156",
+      "doi": "10.21423/jaawge-v5i2a156"
     },
     {
       "id": 155,
@@ -898,7 +975,8 @@
       "date_submitted": "2023-10-06 21:02:00",
       "date_last_activity": "2024-09-30 17:17:56",
       "last_modified": "2023-10-06 21:02:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/155"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/155",
+      "doi": "10.21423/jaawge-v3i1a155"
     },
     {
       "id": 154,
@@ -909,7 +987,8 @@
       "date_submitted": "2023-10-05 19:27:56",
       "date_last_activity": "2024-03-28 19:10:54",
       "last_modified": "2023-10-05 19:27:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154",
+      "doi": "10.21423/jaawge-v3i1a154"
     },
     {
       "id": 152,
@@ -920,7 +999,8 @@
       "date_submitted": "2023-10-05 14:33:23",
       "date_last_activity": "2024-03-28 19:10:55",
       "last_modified": "2023-10-05 14:33:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152",
+      "doi": "10.21423/jaawge-v3i1a152"
     },
     {
       "id": 153,
@@ -931,7 +1011,8 @@
       "date_submitted": "2023-10-05 12:59:04",
       "date_last_activity": "2024-03-28 19:10:56",
       "last_modified": "2023-10-05 12:59:04",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153",
+      "doi": "10.21423/jaawge-v3i1a153"
     },
     {
       "id": 151,
@@ -942,7 +1023,8 @@
       "date_submitted": "2023-10-04 21:43:44",
       "date_last_activity": "2024-03-28 19:10:56",
       "last_modified": "2023-10-04 21:43:44",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/151"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/151",
+      "doi": "10.21423/jaawge-v3i2a151"
     },
     {
       "id": 150,
@@ -953,7 +1035,8 @@
       "date_submitted": "2023-10-04 08:17:21",
       "date_last_activity": "2024-03-11 19:04:09",
       "last_modified": "2023-10-04 08:17:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/150"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/150",
+      "doi": null
     },
     {
       "id": 149,
@@ -964,7 +1047,8 @@
       "date_submitted": "2023-09-26 17:33:51",
       "date_last_activity": "2025-01-15 12:20:42",
       "last_modified": "2024-10-28 11:38:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/149"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/149",
+      "doi": null
     },
     {
       "id": 148,
@@ -975,7 +1059,8 @@
       "date_submitted": "2023-09-22 18:11:38",
       "date_last_activity": "2025-06-04 10:01:05",
       "last_modified": "2023-09-22 18:11:38",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/148"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/148",
+      "doi": "10.21423/jaawge-v3i1a148"
     },
     {
       "id": 147,
@@ -986,7 +1071,8 @@
       "date_submitted": "2023-09-20 19:41:54",
       "date_last_activity": "2024-03-12 19:04:53",
       "last_modified": "2023-09-20 19:41:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/147"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/147",
+      "doi": "10.21423/jaawge-v3i1a147"
     },
     {
       "id": 146,
@@ -997,7 +1083,8 @@
       "date_submitted": "2023-09-14 20:32:57",
       "date_last_activity": "2024-03-12 19:04:54",
       "last_modified": "2023-09-14 20:32:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/146"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/146",
+      "doi": "10.21423/jaawge-v3i1a146"
     },
     {
       "id": 145,
@@ -1008,7 +1095,8 @@
       "date_submitted": "2023-09-14 06:50:09",
       "date_last_activity": "2024-03-11 18:59:31",
       "last_modified": "2023-09-14 06:50:09",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/145"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/145",
+      "doi": null
     },
     {
       "id": 144,
@@ -1019,7 +1107,8 @@
       "date_submitted": "2023-09-13 16:11:51",
       "date_last_activity": "2024-03-12 19:04:56",
       "last_modified": "2023-09-13 16:11:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/144"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/144",
+      "doi": "10.21423/jaawge-v3i1a144"
     },
     {
       "id": 143,
@@ -1030,7 +1119,8 @@
       "date_submitted": "2023-09-06 20:13:29",
       "date_last_activity": "2024-03-12 19:05:06",
       "last_modified": "2023-09-06 20:13:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/143"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/143",
+      "doi": "10.21423/jaawge-v3i1a143"
     },
     {
       "id": 142,
@@ -1041,7 +1131,8 @@
       "date_submitted": "2023-09-06 19:26:39",
       "date_last_activity": "2024-03-12 19:05:08",
       "last_modified": "2023-09-06 19:26:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142",
+      "doi": "10.21423/jaawge-v3i1a142"
     },
     {
       "id": 141,
@@ -1052,7 +1143,8 @@
       "date_submitted": "2023-09-06 16:28:39",
       "date_last_activity": "2024-03-12 19:05:10",
       "last_modified": "2023-09-06 16:28:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141",
+      "doi": "10.21423/jaawge-v3i1a141"
     },
     {
       "id": 139,
@@ -1063,7 +1155,8 @@
       "date_submitted": "2023-08-18 14:21:56",
       "date_last_activity": "2024-06-07 16:11:09",
       "last_modified": "2024-02-23 18:48:33",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/139"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/139",
+      "doi": null
     },
     {
       "id": 138,
@@ -1074,7 +1167,8 @@
       "date_submitted": "2023-08-16 19:28:19",
       "date_last_activity": "2026-02-16 18:48:36",
       "last_modified": "2024-02-23 18:45:28",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/138"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/138",
+      "doi": null
     },
     {
       "id": 137,
@@ -1085,7 +1179,8 @@
       "date_submitted": "2023-07-28 02:25:56",
       "date_last_activity": "2023-11-08 18:13:32",
       "last_modified": "2023-07-28 02:25:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/137"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/137",
+      "doi": "10.21423/jaawge-v2i3a137"
     },
     {
       "id": 136,
@@ -1096,7 +1191,8 @@
       "date_submitted": "2023-07-11 18:54:57",
       "date_last_activity": "2023-07-12 15:38:00",
       "last_modified": "2023-07-11 18:54:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/136"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/136",
+      "doi": null
     },
     {
       "id": 135,
@@ -1107,7 +1203,8 @@
       "date_submitted": "2023-07-09 14:19:41",
       "date_last_activity": "2025-03-05 16:22:18",
       "last_modified": "2024-07-15 13:20:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/135"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/135",
+      "doi": null
     },
     {
       "id": 134,
@@ -1118,7 +1215,8 @@
       "date_submitted": "2023-07-04 16:35:11",
       "date_last_activity": "2024-10-03 09:59:58",
       "last_modified": "2024-02-06 23:20:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/134"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/134",
+      "doi": null
     },
     {
       "id": 133,
@@ -1129,7 +1227,8 @@
       "date_submitted": "2023-06-13 17:31:30",
       "date_last_activity": "2024-05-14 01:41:57",
       "last_modified": "2024-05-14 00:07:37",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/133"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/133",
+      "doi": null
     },
     {
       "id": 132,
@@ -1140,7 +1239,8 @@
       "date_submitted": "2023-05-28 21:46:07",
       "date_last_activity": "2024-05-14 18:21:30",
       "last_modified": "2024-02-23 19:25:01",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/132"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/132",
+      "doi": null
     },
     {
       "id": 130,
@@ -1151,7 +1251,8 @@
       "date_submitted": "2023-04-02 20:02:00",
       "date_last_activity": "2024-10-31 10:02:39",
       "last_modified": "2024-01-20 01:49:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130",
+      "doi": "10.21423/jaawge-v4i2a130"
     },
     {
       "id": 129,
@@ -1162,7 +1263,8 @@
       "date_submitted": "2023-03-01 04:34:43",
       "date_last_activity": "2024-10-31 10:02:40",
       "last_modified": "2024-05-08 16:31:43",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129",
+      "doi": "10.21423/jaawge-v4i2a129"
     },
     {
       "id": 128,
@@ -1173,7 +1275,8 @@
       "date_submitted": "2023-02-10 19:32:35",
       "date_last_activity": "2024-02-07 19:45:16",
       "last_modified": "2024-02-07 19:42:45",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/128"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/128",
+      "doi": null
     },
     {
       "id": 127,
@@ -1184,7 +1287,8 @@
       "date_submitted": "2023-01-02 12:39:26",
       "date_last_activity": "2024-01-20 01:47:32",
       "last_modified": "2024-01-20 01:16:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/127"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/127",
+      "doi": null
     },
     {
       "id": 126,
@@ -1195,7 +1299,8 @@
       "date_submitted": "2022-12-14 02:37:54",
       "date_last_activity": "2023-01-24 22:47:02",
       "last_modified": "2022-12-14 02:37:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/126"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/126",
+      "doi": null
     },
     {
       "id": 125,
@@ -1206,7 +1311,8 @@
       "date_submitted": "2022-11-17 22:05:25",
       "date_last_activity": "2022-11-23 01:09:08",
       "last_modified": "2022-11-17 22:05:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/125"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/125",
+      "doi": "10.21423/jaawge-v2i2a125"
     },
     {
       "id": 124,
@@ -1217,7 +1323,8 @@
       "date_submitted": "2022-10-14 19:30:14",
       "date_last_activity": "2024-05-13 15:59:08",
       "last_modified": "2023-10-27 19:13:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/124"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/124",
+      "doi": null
     },
     {
       "id": 122,
@@ -1228,7 +1335,8 @@
       "date_submitted": "2022-09-20 15:05:53",
       "date_last_activity": "2024-05-14 01:04:42",
       "last_modified": "2024-01-19 23:36:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/122"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/122",
+      "doi": null
     },
     {
       "id": 123,
@@ -1239,7 +1347,8 @@
       "date_submitted": "2022-09-17 20:23:21",
       "date_last_activity": "2022-11-08 18:10:02",
       "last_modified": "2022-09-17 20:23:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/123"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/123",
+      "doi": null
     },
     {
       "id": 121,
@@ -1250,7 +1359,8 @@
       "date_submitted": "2022-08-31 22:17:28",
       "date_last_activity": "2022-11-23 01:09:09",
       "last_modified": "2022-08-31 22:17:28",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/121"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/121",
+      "doi": "10.21423/jaawge-v2i2a121"
     },
     {
       "id": 120,
@@ -1261,7 +1371,8 @@
       "date_submitted": "2022-08-31 15:07:45",
       "date_last_activity": "2024-10-31 10:02:41",
       "last_modified": "2023-12-30 17:31:26",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/120"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/120",
+      "doi": "10.21423/jaawge-v4i2a120"
     },
     {
       "id": 118,
@@ -1272,7 +1383,8 @@
       "date_submitted": "2022-08-23 07:51:05",
       "date_last_activity": "2022-11-23 01:09:15",
       "last_modified": "2022-08-23 07:51:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/118"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/118",
+      "doi": "10.21423/jaawge-v2i2a118"
     },
     {
       "id": 117,
@@ -1283,7 +1395,8 @@
       "date_submitted": "2022-08-22 17:34:06",
       "date_last_activity": "2022-11-23 01:09:20",
       "last_modified": "2022-08-22 17:34:06",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/117"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/117",
+      "doi": "10.21423/jaawge-v2i2a117"
     },
     {
       "id": 116,
@@ -1294,7 +1407,8 @@
       "date_submitted": "2022-08-22 15:33:58",
       "date_last_activity": "2022-11-23 01:09:23",
       "last_modified": "2022-08-22 15:33:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/116"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/116",
+      "doi": "10.21423/jaawge-v2i2a116"
     },
     {
       "id": 115,
@@ -1305,7 +1419,8 @@
       "date_submitted": "2022-08-22 14:39:00",
       "date_last_activity": "2022-11-23 01:09:24",
       "last_modified": "2022-08-22 14:39:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/115"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/115",
+      "doi": "10.21423/jaawge-v2i2a115"
     },
     {
       "id": 114,
@@ -1316,7 +1431,8 @@
       "date_submitted": "2022-08-22 05:51:13",
       "date_last_activity": "2022-11-23 01:09:26",
       "last_modified": "2022-08-22 05:51:13",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/114"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/114",
+      "doi": "10.21423/jaawge-v2i2a114"
     },
     {
       "id": 113,
@@ -1327,7 +1443,8 @@
       "date_submitted": "2022-08-17 03:04:01",
       "date_last_activity": "2022-11-23 01:09:29",
       "last_modified": "2022-08-17 03:04:01",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113",
+      "doi": "10.21423/jaawge-v2i2a113"
     },
     {
       "id": 112,
@@ -1338,7 +1455,8 @@
       "date_submitted": "2022-06-16 23:17:01",
       "date_last_activity": "2024-10-31 10:02:42",
       "last_modified": "2022-08-30 20:05:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112",
+      "doi": "10.21423/jaawge-v4i2a112"
     },
     {
       "id": 110,
@@ -1349,7 +1467,8 @@
       "date_submitted": "2022-06-02 11:53:37",
       "date_last_activity": "2023-12-12 22:27:52",
       "last_modified": "2022-08-30 20:01:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/110"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/110",
+      "doi": null
     },
     {
       "id": 109,
@@ -1360,7 +1479,8 @@
       "date_submitted": "2022-06-01 12:58:06",
       "date_last_activity": "2024-05-13 16:01:06",
       "last_modified": "2022-11-08 16:35:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/109"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/109",
+      "doi": null
     },
     {
       "id": 108,
@@ -1371,7 +1491,8 @@
       "date_submitted": "2022-05-31 05:17:47",
       "date_last_activity": "2022-05-31 16:06:52",
       "last_modified": "2022-05-31 05:17:47",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108",
+      "doi": "10.21423/jaawge-v2i1a108"
     },
     {
       "id": 106,
@@ -1382,7 +1503,8 @@
       "date_submitted": "2022-05-04 20:28:32",
       "date_last_activity": "2024-05-28 16:55:21",
       "last_modified": "2022-11-08 16:35:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/106"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/106",
+      "doi": null
     },
     {
       "id": 105,
@@ -1393,7 +1515,8 @@
       "date_submitted": "2022-04-22 19:17:20",
       "date_last_activity": "2024-01-19 23:24:16",
       "last_modified": "2024-01-19 23:20:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/105"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/105",
+      "doi": null
     },
     {
       "id": 104,
@@ -1404,7 +1527,8 @@
       "date_submitted": "2022-04-16 23:19:46",
       "date_last_activity": "2023-07-12 15:38:02",
       "last_modified": "2022-11-08 16:31:20",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104",
+      "doi": "10.21423/jaawge-v2i3a104"
     },
     {
       "id": 103,
@@ -1415,7 +1539,8 @@
       "date_submitted": "2022-04-16 04:28:50",
       "date_last_activity": "2024-10-03 10:08:36",
       "last_modified": "2024-01-19 19:14:09",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/103"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/103",
+      "doi": null
     },
     {
       "id": 102,
@@ -1426,7 +1551,8 @@
       "date_submitted": "2022-04-16 01:39:19",
       "date_last_activity": "2024-01-19 19:10:35",
       "last_modified": "2024-01-19 18:58:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/102"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/102",
+      "doi": null
     },
     {
       "id": 101,
@@ -1437,7 +1563,8 @@
       "date_submitted": "2022-02-03 18:22:40",
       "date_last_activity": "2023-10-05 15:43:52",
       "last_modified": "2023-09-29 17:14:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/101"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/101",
+      "doi": null
     },
     {
       "id": 97,
@@ -1448,7 +1575,8 @@
       "date_submitted": "2021-12-13 16:11:41",
       "date_last_activity": "2021-12-28 18:32:04",
       "last_modified": "2021-12-13 16:11:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97",
+      "doi": "10.21423/jaawge-v1i3a97"
     },
     {
       "id": 98,
@@ -1459,7 +1587,8 @@
       "date_submitted": "2021-12-08 12:48:13",
       "date_last_activity": "2023-06-30 02:03:30",
       "last_modified": "2021-12-08 12:48:13",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/98"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/98",
+      "doi": null
     },
     {
       "id": 96,
@@ -1470,7 +1599,8 @@
       "date_submitted": "2021-09-17 16:46:54",
       "date_last_activity": "2021-12-28 18:22:17",
       "last_modified": "2021-09-17 16:46:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/96"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/96",
+      "doi": null
     },
     {
       "id": 95,
@@ -1481,7 +1611,8 @@
       "date_submitted": "2021-09-14 17:02:05",
       "date_last_activity": "2023-07-12 15:38:03",
       "last_modified": "2021-10-12 16:12:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/95"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/95",
+      "doi": "10.21423/jaawge-v2i3a95"
     },
     {
       "id": 93,
@@ -1492,7 +1623,8 @@
       "date_submitted": "2021-08-12 20:59:05",
       "date_last_activity": "2021-08-18 01:56:16",
       "last_modified": "2021-08-12 20:59:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93",
+      "doi": "10.21423/jaawge-v1i2a93"
     },
     {
       "id": 92,
@@ -1503,7 +1635,8 @@
       "date_submitted": "2021-08-09 01:00:26",
       "date_last_activity": "2024-10-03 10:18:03",
       "last_modified": "2022-04-13 20:45:08",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/92"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/92",
+      "doi": "10.21423/jaawge-v3i1a92"
     },
     {
       "id": 89,
@@ -1514,7 +1647,8 @@
       "date_submitted": "2021-04-13 19:51:19",
       "date_last_activity": "2021-08-18 01:56:18",
       "last_modified": "2021-04-13 19:51:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89",
+      "doi": "10.21423/jaawge-v1i2a89"
     },
     {
       "id": 88,
@@ -1525,7 +1659,8 @@
       "date_submitted": "2021-04-12 13:15:03",
       "date_last_activity": "2021-08-18 01:56:18",
       "last_modified": "2021-04-12 13:15:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/88"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/88",
+      "doi": "10.21423/jaawge-v1i2a88"
     },
     {
       "id": 87,
@@ -1536,7 +1671,8 @@
       "date_submitted": "2021-04-08 16:50:45",
       "date_last_activity": "2021-08-18 01:56:19",
       "last_modified": "2021-04-08 16:50:45",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/87"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/87",
+      "doi": "10.21423/jaawge-v1i2a87"
     },
     {
       "id": 86,
@@ -1547,7 +1683,8 @@
       "date_submitted": "2021-04-07 20:36:41",
       "date_last_activity": "2021-08-18 01:56:20",
       "last_modified": "2021-04-07 20:36:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/86"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/86",
+      "doi": "10.21423/jaawge-v1i2a86"
     },
     {
       "id": 85,
@@ -1558,7 +1695,8 @@
       "date_submitted": "2021-04-07 19:00:48",
       "date_last_activity": "2021-08-18 01:56:21",
       "last_modified": "2021-04-07 19:00:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/85"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/85",
+      "doi": "10.21423/jaawge-v1i2a85"
     },
     {
       "id": 83,
@@ -1569,7 +1707,8 @@
       "date_submitted": "2021-03-01 16:49:24",
       "date_last_activity": "2021-03-09 15:45:29",
       "last_modified": "2021-03-01 16:49:24",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83",
+      "doi": "10.21423/jaawge-v1i1a83"
     },
     {
       "id": 82,
@@ -1580,7 +1719,8 @@
       "date_submitted": "2021-01-12 02:28:15",
       "date_last_activity": "2021-01-27 23:28:23",
       "last_modified": "2021-01-12 02:28:15",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/82"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/82",
+      "doi": null
     },
     {
       "id": 81,
@@ -1591,7 +1731,8 @@
       "date_submitted": "2020-11-09 17:53:50",
       "date_last_activity": "2023-11-08 18:20:32",
       "last_modified": "2021-01-16 00:59:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/81"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/81",
+      "doi": "10.21423/jaawge-v2i3a81"
     },
     {
       "id": 80,
@@ -1602,7 +1743,8 @@
       "date_submitted": "2020-09-15 04:02:10",
       "date_last_activity": "2022-04-13 22:24:41",
       "last_modified": "2021-06-14 18:08:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/80"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/80",
+      "doi": null
     },
     {
       "id": 79,
@@ -1613,7 +1755,8 @@
       "date_submitted": "2020-04-10 20:54:10",
       "date_last_activity": "2022-10-26 19:21:38",
       "last_modified": "2021-04-21 15:43:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/79"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/79",
+      "doi": null
     },
     {
       "id": 78,
@@ -1624,7 +1767,8 @@
       "date_submitted": "2020-02-10 19:37:19",
       "date_last_activity": "2022-05-31 16:06:54",
       "last_modified": "2020-04-30 17:44:47",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/78"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/78",
+      "doi": "10.21423/jaawge-v2i1a78"
     },
     {
       "id": 77,
@@ -1635,7 +1779,8 @@
       "date_submitted": "2020-02-09 15:47:35",
       "date_last_activity": "2021-03-16 21:15:45",
       "last_modified": "2020-02-24 17:16:13",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/77"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/77",
+      "doi": null
     },
     {
       "id": 76,
@@ -1646,7 +1791,8 @@
       "date_submitted": "2020-01-18 03:17:00",
       "date_last_activity": "2021-01-16 18:18:05",
       "last_modified": "2020-05-06 19:11:15",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/76"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/76",
+      "doi": null
     },
     {
       "id": 74,
@@ -1657,7 +1803,8 @@
       "date_submitted": "2019-11-05 17:23:29",
       "date_last_activity": "2019-11-05 18:41:26",
       "last_modified": "2019-11-05 18:41:26",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/74"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/74",
+      "doi": null
     },
     {
       "id": 73,
@@ -1668,7 +1815,8 @@
       "date_submitted": "2019-09-18 17:25:36",
       "date_last_activity": "2021-03-16 17:03:00",
       "last_modified": "2020-08-28 15:43:46",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/73"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/73",
+      "doi": "10.21423/jaawge-v1i1a73"
     },
     {
       "id": 72,
@@ -1679,7 +1827,8 @@
       "date_submitted": "2019-08-26 15:47:55",
       "date_last_activity": "2021-01-27 17:15:32",
       "last_modified": "2020-08-14 23:43:22",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/72"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/72",
+      "doi": null
     },
     {
       "id": 71,
@@ -1690,7 +1839,8 @@
       "date_submitted": "2019-08-23 16:14:33",
       "date_last_activity": "2021-03-16 22:18:56",
       "last_modified": "2020-09-27 16:18:24",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/71"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/71",
+      "doi": null
     },
     {
       "id": 70,
@@ -1701,7 +1851,8 @@
       "date_submitted": "2019-08-07 18:07:31",
       "date_last_activity": "2021-12-28 18:32:05",
       "last_modified": "2020-05-06 19:38:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/70"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/70",
+      "doi": "10.21423/jaawge-v1i3a70"
     },
     {
       "id": 69,
@@ -1712,7 +1863,8 @@
       "date_submitted": "2019-07-20 02:43:03",
       "date_last_activity": "2021-12-28 18:32:06",
       "last_modified": "2020-07-15 14:55:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69",
+      "doi": "10.21423/jaawge-v1i3a69"
     },
     {
       "id": 68,
@@ -1723,7 +1875,8 @@
       "date_submitted": "2019-07-16 20:38:28",
       "date_last_activity": "2019-10-12 14:37:27",
       "last_modified": "2019-10-12 14:37:27",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/68"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/68",
+      "doi": null
     },
     {
       "id": 65,
@@ -1734,7 +1887,8 @@
       "date_submitted": "2019-05-16 16:04:56",
       "date_last_activity": "2021-01-27 18:49:47",
       "last_modified": "2020-03-02 16:44:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/65"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/65",
+      "doi": null
     },
     {
       "id": 64,
@@ -1745,7 +1899,8 @@
       "date_submitted": "2019-05-16 12:51:43",
       "date_last_activity": "2019-11-05 18:14:59",
       "last_modified": "2019-11-05 18:14:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/64"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/64",
+      "doi": null
     },
     {
       "id": 63,
@@ -1756,7 +1911,8 @@
       "date_submitted": "2019-05-16 12:22:04",
       "date_last_activity": "2020-03-02 21:28:18",
       "last_modified": "2020-03-02 21:28:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/63"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/63",
+      "doi": null
     },
     {
       "id": 62,
@@ -1767,7 +1923,8 @@
       "date_submitted": "2019-05-16 09:07:52",
       "date_last_activity": "2019-11-05 18:17:54",
       "last_modified": "2019-11-05 18:17:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/62"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/62",
+      "doi": null
     },
     {
       "id": 60,
@@ -1778,7 +1935,8 @@
       "date_submitted": "2019-05-16 06:37:22",
       "date_last_activity": "2020-09-27 16:21:11",
       "last_modified": "2020-09-27 16:21:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/60"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/60",
+      "doi": null
     },
     {
       "id": 43,
@@ -1789,7 +1947,8 @@
       "date_submitted": "2019-05-16 04:35:40",
       "date_last_activity": "2022-05-31 16:06:55",
       "last_modified": "2021-03-22 23:30:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/43"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/43",
+      "doi": "10.21423/jaawge-v2i1a43"
     },
     {
       "id": 59,
@@ -1800,7 +1959,8 @@
       "date_submitted": "2019-05-16 04:33:56",
       "date_last_activity": "2019-11-05 18:19:54",
       "last_modified": "2019-11-05 18:19:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/59"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/59",
+      "doi": null
     },
     {
       "id": 55,
@@ -1811,7 +1971,8 @@
       "date_submitted": "2019-05-16 04:02:12",
       "date_last_activity": "2021-03-16 21:18:09",
       "last_modified": "2021-03-16 21:17:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/55"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/55",
+      "doi": null
     },
     {
       "id": 51,
@@ -1822,7 +1983,8 @@
       "date_submitted": "2019-05-16 03:54:48",
       "date_last_activity": "2021-12-28 18:32:06",
       "last_modified": "2020-05-06 19:41:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/51"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/51",
+      "doi": "10.21423/jaawge-v1i3a51"
     },
     {
       "id": 58,
@@ -1833,7 +1995,8 @@
       "date_submitted": "2019-05-16 03:49:49",
       "date_last_activity": "2021-01-27 21:11:50",
       "last_modified": "2020-08-28 15:56:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/58"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/58",
+      "doi": null
     },
     {
       "id": 56,
@@ -1844,7 +2007,8 @@
       "date_submitted": "2019-05-16 03:48:15",
       "date_last_activity": "2021-03-22 16:38:54",
       "last_modified": "2020-05-02 16:03:17",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/56"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/56",
+      "doi": null
     },
     {
       "id": 54,
@@ -1855,7 +2019,8 @@
       "date_submitted": "2019-05-16 03:20:30",
       "date_last_activity": "2022-01-23 23:35:35",
       "last_modified": "2021-03-01 22:48:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/54"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/54",
+      "doi": "10.21423/jaawge-v1i3a54"
     },
     {
       "id": 53,
@@ -1866,7 +2031,8 @@
       "date_submitted": "2019-05-16 02:55:26",
       "date_last_activity": "2019-11-05 18:21:37",
       "last_modified": "2019-11-05 18:21:37",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/53"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/53",
+      "doi": null
     },
     {
       "id": 49,
@@ -1877,7 +2043,8 @@
       "date_submitted": "2019-05-16 02:27:49",
       "date_last_activity": "2021-03-16 21:13:14",
       "last_modified": "2020-05-06 19:13:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/49"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/49",
+      "doi": null
     },
     {
       "id": 47,
@@ -1888,7 +2055,8 @@
       "date_submitted": "2019-05-16 02:05:24",
       "date_last_activity": "2019-11-26 04:53:57",
       "last_modified": "2019-11-26 04:53:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/47"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/47",
+      "doi": null
     },
     {
       "id": 46,
@@ -1899,7 +2067,8 @@
       "date_submitted": "2019-05-16 00:48:27",
       "date_last_activity": "2019-11-26 04:34:41",
       "last_modified": "2019-11-26 04:34:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/46"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/46",
+      "doi": null
     },
     {
       "id": 30,
@@ -1910,7 +2079,8 @@
       "date_submitted": "2019-05-16 00:41:00",
       "date_last_activity": "2021-03-16 16:54:42",
       "last_modified": "2020-08-28 17:25:02",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/30"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/30",
+      "doi": "10.21423/jaawge-v1i1a30"
     },
     {
       "id": 44,
@@ -1921,7 +2091,8 @@
       "date_submitted": "2019-05-16 00:20:38",
       "date_last_activity": "2019-10-26 14:36:24",
       "last_modified": "2019-10-26 14:36:24",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/44"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/44",
+      "doi": null
     },
     {
       "id": 45,
@@ -1932,7 +2103,8 @@
       "date_submitted": "2019-05-15 23:17:25",
       "date_last_activity": "2019-11-16 15:59:43",
       "last_modified": "2019-11-16 15:59:43",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/45"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/45",
+      "doi": null
     },
     {
       "id": 23,
@@ -1943,7 +2115,8 @@
       "date_submitted": "2019-05-15 23:12:30",
       "date_last_activity": "2021-01-29 15:07:12",
       "last_modified": "2020-11-14 21:02:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/23"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/23",
+      "doi": null
     },
     {
       "id": 42,
@@ -1954,7 +2127,8 @@
       "date_submitted": "2019-05-15 21:27:20",
       "date_last_activity": "2019-11-05 18:24:55",
       "last_modified": "2019-11-05 18:24:55",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/42"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/42",
+      "doi": null
     },
     {
       "id": 41,
@@ -1965,7 +2139,8 @@
       "date_submitted": "2019-05-15 19:56:00",
       "date_last_activity": "2021-12-28 18:32:07",
       "last_modified": "2021-07-15 14:52:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/41"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/41",
+      "doi": "10.21423/jaawge-v1i3a41"
     },
     {
       "id": 29,
@@ -1976,7 +2151,8 @@
       "date_submitted": "2019-05-15 19:35:07",
       "date_last_activity": "2019-11-05 18:27:07",
       "last_modified": "2019-11-05 18:27:07",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/29"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/29",
+      "doi": null
     },
     {
       "id": 40,
@@ -1987,7 +2163,8 @@
       "date_submitted": "2019-05-15 19:17:59",
       "date_last_activity": "2019-11-26 05:13:36",
       "last_modified": "2019-11-26 05:13:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/40"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/40",
+      "doi": null
     },
     {
       "id": 39,
@@ -1998,7 +2175,8 @@
       "date_submitted": "2019-05-15 19:13:56",
       "date_last_activity": "2019-11-05 18:30:36",
       "last_modified": "2019-11-05 18:30:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/39"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/39",
+      "doi": null
     },
     {
       "id": 38,
@@ -2009,7 +2187,8 @@
       "date_submitted": "2019-05-15 18:16:40",
       "date_last_activity": "2022-05-31 16:06:55",
       "last_modified": "2020-08-28 17:17:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/38"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/38",
+      "doi": "10.21423/jaawge-v2i1a38"
     },
     {
       "id": 37,
@@ -2020,7 +2199,8 @@
       "date_submitted": "2019-05-15 18:08:23",
       "date_last_activity": "2022-05-31 16:06:55",
       "last_modified": "2020-05-06 18:47:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37",
+      "doi": "10.21423/jaawge-v2i1a37"
     },
     {
       "id": 36,
@@ -2031,7 +2211,8 @@
       "date_submitted": "2019-05-15 17:48:39",
       "date_last_activity": "2022-05-31 18:17:09",
       "last_modified": "2020-05-06 18:24:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/36"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/36",
+      "doi": "10.21423/jaawge-v2i1a36"
     },
     {
       "id": 35,
@@ -2042,7 +2223,8 @@
       "date_submitted": "2019-05-15 15:48:07",
       "date_last_activity": "2019-11-05 18:35:53",
       "last_modified": "2019-11-05 18:35:53",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/35"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/35",
+      "doi": null
     },
     {
       "id": 28,
@@ -2053,7 +2235,8 @@
       "date_submitted": "2019-05-15 14:29:34",
       "date_last_activity": "2021-03-25 15:53:57",
       "last_modified": "2020-08-28 17:22:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28",
+      "doi": "10.21423/jaawge-v1i1a28"
     },
     {
       "id": 22,
@@ -2064,7 +2247,8 @@
       "date_submitted": "2019-05-15 13:55:52",
       "date_last_activity": "2019-11-05 18:38:39",
       "last_modified": "2019-11-05 18:38:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/22"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/22",
+      "doi": null
     },
     {
       "id": 34,
@@ -2075,7 +2259,8 @@
       "date_submitted": "2019-05-15 13:54:08",
       "date_last_activity": "2019-11-05 18:41:11",
       "last_modified": "2019-11-05 18:41:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/34"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/34",
+      "doi": null
     },
     {
       "id": 32,
@@ -2086,7 +2271,8 @@
       "date_submitted": "2019-05-15 01:48:54",
       "date_last_activity": "2025-05-20 15:36:03",
       "last_modified": "2025-05-20 15:36:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/32"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/32",
+      "doi": null
     },
     {
       "id": 33,
@@ -2097,7 +2283,8 @@
       "date_submitted": "2019-05-15 01:35:17",
       "date_last_activity": "2021-12-28 18:32:08",
       "last_modified": "2020-05-02 16:59:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33",
+      "doi": "10.21423/jaawge-v1i3a33"
     },
     {
       "id": 31,
@@ -2108,7 +2295,8 @@
       "date_submitted": "2019-05-15 01:15:20",
       "date_last_activity": "2021-03-16 21:19:00",
       "last_modified": "2020-05-06 19:16:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/31"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/31",
+      "doi": null
     },
     {
       "id": 27,
@@ -2119,7 +2307,8 @@
       "date_submitted": "2019-05-14 21:09:32",
       "date_last_activity": "2019-11-16 18:00:14",
       "last_modified": "2019-11-16 18:00:14",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/27"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/27",
+      "doi": null
     },
     {
       "id": 25,
@@ -2130,7 +2319,8 @@
       "date_submitted": "2019-05-12 11:30:13",
       "date_last_activity": "2021-03-16 17:11:40",
       "last_modified": "2020-08-28 17:24:12",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25",
+      "doi": "10.21423/jaawge-v1i1a25"
     },
     {
       "id": 24,
@@ -2141,7 +2331,8 @@
       "date_submitted": "2019-05-11 23:50:29",
       "date_last_activity": "2019-11-05 18:44:32",
       "last_modified": "2019-11-05 18:44:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/24"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/24",
+      "doi": null
     },
     {
       "id": 21,
@@ -2152,7 +2343,8 @@
       "date_submitted": "2019-05-11 23:29:06",
       "date_last_activity": "2021-01-27 21:58:11",
       "last_modified": "2019-11-16 19:40:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/21"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/21",
+      "doi": null
     },
     {
       "id": 20,
@@ -2163,7 +2355,8 @@
       "date_submitted": "2019-05-08 23:53:45",
       "date_last_activity": "2025-05-20 15:30:33",
       "last_modified": "2025-05-20 15:30:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/20"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/20",
+      "doi": null
     },
     {
       "id": 19,
@@ -2174,7 +2367,8 @@
       "date_submitted": "2019-05-08 20:19:17",
       "date_last_activity": "2021-03-16 17:06:07",
       "last_modified": "2020-08-28 17:21:06",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19",
+      "doi": "10.21423/jaawge-v1i1a19"
     },
     {
       "id": 18,
@@ -2185,7 +2379,8 @@
       "date_submitted": "2019-05-08 18:45:01",
       "date_last_activity": "2019-11-05 18:39:25",
       "last_modified": "2019-11-05 18:39:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/18"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/18",
+      "doi": null
     },
     {
       "id": 17,
@@ -2196,7 +2391,8 @@
       "date_submitted": "2019-05-08 17:00:38",
       "date_last_activity": "2019-11-05 18:35:30",
       "last_modified": "2019-11-05 18:35:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/17"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/17",
+      "doi": null
     },
     {
       "id": 14,
@@ -2207,7 +2403,8 @@
       "date_submitted": "2019-04-29 17:24:24",
       "date_last_activity": "2025-05-20 15:32:59",
       "last_modified": "2025-05-20 15:32:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/14"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/14",
+      "doi": null
     },
     {
       "id": 12,
@@ -2218,7 +2415,8 @@
       "date_submitted": "2019-04-08 22:20:02",
       "date_last_activity": "2019-11-05 18:28:09",
       "last_modified": "2019-11-05 18:28:09",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/12"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/12",
+      "doi": null
     },
     {
       "id": 11,
@@ -2229,7 +2427,8 @@
       "date_submitted": "2019-04-06 02:15:22",
       "date_last_activity": "2021-01-29 19:45:59",
       "last_modified": "2019-06-13 20:52:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/11"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/11",
+      "doi": null
     },
     {
       "id": 10,
@@ -2240,7 +2439,8 @@
       "date_submitted": "2019-03-29 23:17:37",
       "date_last_activity": "2019-11-26 04:08:41",
       "last_modified": "2019-11-26 04:08:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/10"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/10",
+      "doi": null
     },
     {
       "id": 9,
@@ -2251,7 +2451,8 @@
       "date_submitted": "2019-03-19 02:04:21",
       "date_last_activity": "2019-11-05 18:18:40",
       "last_modified": "2019-11-05 18:18:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/9"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/9",
+      "doi": null
     },
     {
       "id": 6,
@@ -2262,7 +2463,8 @@
       "date_submitted": "2019-03-16 01:29:03",
       "date_last_activity": "2019-11-16 17:50:19",
       "last_modified": "2019-11-16 17:50:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/6"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/6",
+      "doi": null
     },
     {
       "id": 5,
@@ -2273,7 +2475,8 @@
       "date_submitted": "2019-02-20 19:41:21",
       "date_last_activity": "2025-05-20 15:24:45",
       "last_modified": "2020-10-30 12:07:34",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/5"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/5",
+      "doi": null
     },
     {
       "id": 4,
@@ -2284,7 +2487,8 @@
       "date_submitted": "2019-02-19 09:52:35",
       "date_last_activity": "2019-11-26 03:41:19",
       "last_modified": "2019-11-26 03:41:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/4"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/4",
+      "doi": null
     },
     {
       "id": 3,
@@ -2295,7 +2499,8 @@
       "date_submitted": "2019-01-02 00:32:55",
       "date_last_activity": "2019-11-05 18:03:59",
       "last_modified": "2019-11-05 18:03:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/3"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/3",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
@@ -2338,7 +2543,7 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 192
+      "value": 193
     },
     {
       "id": 4096,
@@ -2361,1015 +2566,1015 @@
       "id": 148,
       "title": " Diary Study on Microaggressions, Identity Shifting, and Mental Health among Black Women in STEM Graduate Programs During COVID-19: The Mediating Role of Perceived Supervisor Support : Microaggressions, Identity Shifting, and Mental Health among Black Women in STEM Graduate Programs During COVID-19",
       "authors": "Danielle Dickens et al.",
-      "abstract_views": 1435,
+      "abstract_views": 1517,
       "galley_views": 228,
       "pdf_views": 228,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1663,
+      "total_views": 1745,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/148",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a148"
     },
     {
       "id": 183,
       "title": "Motivations and Justifications of Intimate Partner Violence among Young Black Women Attending HBCUs",
       "authors": "Hall-Byers et al.",
-      "abstract_views": 732,
-      "galley_views": 3447,
-      "pdf_views": 3447,
+      "abstract_views": 780,
+      "galley_views": 3491,
+      "pdf_views": 3491,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 4179,
+      "total_views": 4271,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/183",
-      "doi": null
-    },
-    {
-      "id": 69,
-      "title": "Black Women Undergraduates: A Phenomenological Examination of Their Lived Experiences and Identity Construction at Predominantly White Institutions",
-      "authors": "Allen-Handy et al.",
-      "abstract_views": 755,
-      "galley_views": 2888,
-      "pdf_views": 2888,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 3643,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a183"
     },
     {
       "id": 43,
       "title": "Examining Relationships Matter: A Qualitative Study of Black Women in Doctoral Education",
       "authors": "Lane et al.",
-      "abstract_views": 1275,
-      "galley_views": 2307,
-      "pdf_views": 2307,
+      "abstract_views": 1312,
+      "galley_views": 2531,
+      "pdf_views": 2531,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3582,
+      "total_views": 3843,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/43",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a43"
+    },
+    {
+      "id": 69,
+      "title": "Black Women Undergraduates: A Phenomenological Examination of Their Lived Experiences and Identity Construction at Predominantly White Institutions",
+      "authors": "Allen-Handy et al.",
+      "abstract_views": 805,
+      "galley_views": 2983,
+      "pdf_views": 2983,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 3788,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69",
+      "doi": "10.21423/jaawge-v1i3a69"
     },
     {
       "id": 95,
       "title": "Relieving the Burden of Self-Reliance: Centering the Experiences of Black Women Graduate Students in Predominantly White Institutions",
       "authors": "Jason et al.",
-      "abstract_views": 1932,
-      "galley_views": 1498,
-      "pdf_views": 1498,
+      "abstract_views": 1996,
+      "galley_views": 1565,
+      "pdf_views": 1565,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3430,
+      "total_views": 3561,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/95",
-      "doi": null
-    },
-    {
-      "id": 112,
-      "title": "Othermothering: A Black Feminist History of Communal Early Childhood Education in America ",
-      "authors": "Turner",
-      "abstract_views": 2250,
-      "galley_views": 979,
-      "pdf_views": 979,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 3229,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a95"
     },
     {
       "id": 173,
       "title": "You Are Not Burnt Out. They Are Setting You on Fire: The Experiences of Black Women in Academia During the Dual Pandemics of COVID-19 and Anti-Black Racism",
       "authors": "Taliaferro et al.",
-      "abstract_views": 1822,
-      "galley_views": 1378,
-      "pdf_views": 1378,
+      "abstract_views": 1894,
+      "galley_views": 1484,
+      "pdf_views": 1484,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3200,
+      "total_views": 3378,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/173",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a173"
+    },
+    {
+      "id": 112,
+      "title": "Othermothering: A Black Feminist History of Communal Early Childhood Education in America ",
+      "authors": "Turner",
+      "abstract_views": 2331,
+      "galley_views": 1028,
+      "pdf_views": 1028,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 3359,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112",
+      "doi": "10.21423/jaawge-v4i2a112"
     },
     {
       "id": 151,
       "title": "Beyond the Dress Code: An Exploration of Dress Code Policies and the Disproportionate Treatment of Black Girls at Midwest High School",
       "authors": "Mbalia et al.",
-      "abstract_views": 1691,
-      "galley_views": 1457,
-      "pdf_views": 1457,
+      "abstract_views": 1776,
+      "galley_views": 1554,
+      "pdf_views": 1554,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3148,
+      "total_views": 3330,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/151",
-      "doi": null
-    },
-    {
-      "id": 97,
-      "title": "Ain’t I A Woman: Black Women’s Endurance in Higher Education, the Implications of Linked Fate, and the Urgent Call for Greater Cultural Responsiveness ",
-      "authors": "Butler",
-      "abstract_views": 825,
-      "galley_views": 2273,
-      "pdf_views": 2273,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 3098,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i2a151"
     },
     {
       "id": 137,
       "title": "Gendered Racial Stereotype Endorsement: : A Theoretical Review and Implications for Black Girls’ STEM Identity ",
       "authors": "Burnett et al.",
-      "abstract_views": 1381,
-      "galley_views": 1625,
-      "pdf_views": 1625,
+      "abstract_views": 1456,
+      "galley_views": 1755,
+      "pdf_views": 1755,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3006,
+      "total_views": 3211,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/137",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a137"
+    },
+    {
+      "id": 97,
+      "title": "Ain’t I A Woman: Black Women’s Endurance in Higher Education, the Implications of Linked Fate, and the Urgent Call for Greater Cultural Responsiveness ",
+      "authors": "Butler",
+      "abstract_views": 866,
+      "galley_views": 2342,
+      "pdf_views": 2342,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 3208,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97",
+      "doi": "10.21423/jaawge-v1i3a97"
     },
     {
       "id": 168,
       "title": "Educational Leadership the Black Woman Way: A Collaborative Autoethnography of Black Women Educational Leaders in P-20 Contexts",
       "authors": "Juergensen et al.",
-      "abstract_views": 1322,
-      "galley_views": 1440,
-      "pdf_views": 1440,
+      "abstract_views": 1418,
+      "galley_views": 1517,
+      "pdf_views": 1517,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2762,
+      "total_views": 2935,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/168",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a168"
     },
     {
       "id": 117,
       "title": " The “Strong Black Girl” Dilemma: Reflections on Young Black Women’s Mental Health during Dual Pandemics",
       "authors": "Ncube et al.",
-      "abstract_views": 878,
-      "galley_views": 1755,
-      "pdf_views": 1755,
+      "abstract_views": 915,
+      "galley_views": 1903,
+      "pdf_views": 1903,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2633,
+      "total_views": 2818,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/117",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a117"
     },
     {
       "id": 118,
       "title": "Black Women Acting Against the Extremes of Visibility in the Academy",
       "authors": "Roberts et al.",
-      "abstract_views": 676,
-      "galley_views": 1891,
-      "pdf_views": 1891,
+      "abstract_views": 708,
+      "galley_views": 2009,
+      "pdf_views": 2009,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2567,
+      "total_views": 2717,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/118",
-      "doi": null
-    },
-    {
-      "id": 93,
-      "title": "Toward an Equity Agenda for Black Girls and Women in STEM Learning Spaces and Careers: Noticing, Validating, and Humanizing",
-      "authors": "King",
-      "abstract_views": 1129,
-      "galley_views": 1395,
-      "pdf_views": 1395,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 2524,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93",
-      "doi": null
-    },
-    {
-      "id": 89,
-      "title": "Negotiating doctoral STEM studies: An In-depth look at the Black woman impostor ",
-      "authors": "Simon",
-      "abstract_views": 786,
-      "galley_views": 1728,
-      "pdf_views": 1728,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 2514,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a118"
     },
     {
       "id": 81,
       "title": "School experiences of Black girls in secondary education: A literature review and cross-sectional analysis of their challenges and triumphs",
       "authors": "Meyers et al.",
-      "abstract_views": 1167,
-      "galley_views": 1276,
-      "pdf_views": 1276,
+      "abstract_views": 1229,
+      "galley_views": 1441,
+      "pdf_views": 1441,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2443,
+      "total_views": 2670,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/81",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a81"
     },
     {
-      "id": 136,
-      "title": "Black Women Empowering One Another Through Mentorship",
-      "authors": "Wandix-White et al.",
-      "abstract_views": 1253,
-      "galley_views": 1140,
-      "pdf_views": 1140,
+      "id": 93,
+      "title": "Toward an Equity Agenda for Black Girls and Women in STEM Learning Spaces and Careers: Noticing, Validating, and Humanizing",
+      "authors": "King",
+      "abstract_views": 1162,
+      "galley_views": 1491,
+      "pdf_views": 1491,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2393,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/136",
-      "doi": null
+      "total_views": 2653,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93",
+      "doi": "10.21423/jaawge-v1i2a93"
+    },
+    {
+      "id": 89,
+      "title": "Negotiating doctoral STEM studies: An In-depth look at the Black woman impostor ",
+      "authors": "Simon",
+      "abstract_views": 837,
+      "galley_views": 1780,
+      "pdf_views": 1780,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2617,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89",
+      "doi": "10.21423/jaawge-v1i2a89"
     },
     {
       "id": 172,
       "title": "    Prestige or Peril: The Experiences of Three Black Women Doctoral Students at Predominately White Institutions  ",
       "authors": "Garrett et al.",
-      "abstract_views": 1076,
-      "galley_views": 1305,
-      "pdf_views": 1305,
+      "abstract_views": 1138,
+      "galley_views": 1465,
+      "pdf_views": 1465,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2381,
+      "total_views": 2603,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/172",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a172"
     },
     {
-      "id": 113,
-      "title": "“What Serves You”: Charting Black Girl Spaces for Wellness through Spirituality, Resistance, and Homeplace ",
-      "authors": "Inniss-Thompson et al.",
-      "abstract_views": 880,
-      "galley_views": 1480,
-      "pdf_views": 1480,
+      "id": 37,
+      "title": "Who’s Missing from School Choice Research? Black/African-American Mothers’ and Daughters’ School Choice Decisions",
+      "authors": "Golden et al.",
+      "abstract_views": 782,
+      "galley_views": 1745,
+      "pdf_views": 1745,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2360,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113",
+      "total_views": 2527,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37",
+      "doi": "10.21423/jaawge-v2i1a37"
+    },
+    {
+      "id": 136,
+      "title": "Black Women Empowering One Another Through Mentorship",
+      "authors": "Wandix-White et al.",
+      "abstract_views": 1300,
+      "galley_views": 1206,
+      "pdf_views": 1206,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2506,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/136",
       "doi": null
     },
     {
       "id": 116,
       "title": "Grown Black Woman Voice: A Framework for Existence, Persistence, Resistance in Higher Education and Beyond ",
       "authors": "Johnson",
-      "abstract_views": 812,
-      "galley_views": 1547,
-      "pdf_views": 1547,
+      "abstract_views": 850,
+      "galley_views": 1655,
+      "pdf_views": 1655,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2359,
+      "total_views": 2505,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/116",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a116"
     },
     {
-      "id": 37,
-      "title": "Who’s Missing from School Choice Research? Black/African-American Mothers’ and Daughters’ School Choice Decisions",
-      "authors": "Golden et al.",
-      "abstract_views": 751,
-      "galley_views": 1571,
-      "pdf_views": 1571,
+      "id": 113,
+      "title": "“What Serves You”: Charting Black Girl Spaces for Wellness through Spirituality, Resistance, and Homeplace ",
+      "authors": "Inniss-Thompson et al.",
+      "abstract_views": 916,
+      "galley_views": 1548,
+      "pdf_views": 1548,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2322,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37",
-      "doi": null
+      "total_views": 2464,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113",
+      "doi": "10.21423/jaawge-v2i2a113"
     },
     {
       "id": 184,
       "title": "An Intersectional Approach to Understanding Black Women’s Motivations to Attend a Historically Black College for Women",
       "authors": "Danielle Dickens et al.",
-      "abstract_views": 1067,
-      "galley_views": 1228,
-      "pdf_views": 1228,
+      "abstract_views": 1132,
+      "galley_views": 1330,
+      "pdf_views": 1330,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2295,
+      "total_views": 2462,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/184",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a184"
     },
     {
       "id": 85,
       "title": "Visible or Invisible? Black Girls’ Experiences in a Mathematics Classroom",
       "authors": "Butler-Barnes et al.",
-      "abstract_views": 979,
-      "galley_views": 1292,
-      "pdf_views": 1292,
+      "abstract_views": 1033,
+      "galley_views": 1347,
+      "pdf_views": 1347,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2271,
+      "total_views": 2380,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/85",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a85"
     },
     {
       "id": 120,
       "title": "The Process of Academic Success Among Black Women: A Retrospective Constructivist Grounded Theory Study",
       "authors": "Jeter",
-      "abstract_views": 940,
-      "galley_views": 1294,
-      "pdf_views": 1294,
+      "abstract_views": 1019,
+      "galley_views": 1340,
+      "pdf_views": 1340,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2234,
+      "total_views": 2359,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/120",
-      "doi": null
+      "doi": "10.21423/jaawge-v4i2a120"
     },
     {
       "id": 54,
       "title": "“Black Women are the Mules of the World”: Black Women Professors of Practice in Teacher Education Programs",
       "authors": "Porcher et al.",
-      "abstract_views": 741,
-      "galley_views": 1282,
-      "pdf_views": 1282,
+      "abstract_views": 794,
+      "galley_views": 1364,
+      "pdf_views": 1364,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2023,
+      "total_views": 2158,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/54",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a54"
     },
     {
       "id": 86,
       "title": "Using the Science Writing Heuristic to Improve Critical Thinking Skills for Fifth Grade Black Girls",
       "authors": "Taylor et al.",
-      "abstract_views": 632,
-      "galley_views": 1335,
-      "pdf_views": 1335,
+      "abstract_views": 673,
+      "galley_views": 1402,
+      "pdf_views": 1402,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1967,
+      "total_views": 2075,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/86",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a86"
     },
     {
       "id": 146,
       "title": "Storying Our Mourning and Resistance Through Teaching: Black Women Surviving (and Thriving In) White Spaces",
       "authors": "Byrd et al.",
-      "abstract_views": 901,
-      "galley_views": 1049,
-      "pdf_views": 1049,
+      "abstract_views": 958,
+      "galley_views": 1103,
+      "pdf_views": 1103,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1950,
+      "total_views": 2061,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/146",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a146"
     },
     {
       "id": 30,
       "title": "Commitment, Community and Consciousness: A Collaborative Autoethnography of a Doctoral Sister Circle",
       "authors": "Teasdell et al.",
-      "abstract_views": 799,
-      "galley_views": 1111,
-      "pdf_views": 1111,
+      "abstract_views": 837,
+      "galley_views": 1161,
+      "pdf_views": 1161,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1910,
+      "total_views": 1998,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/30",
-      "doi": null
-    },
-    {
-      "id": 108,
-      "title": "(Re)Claiming our Crowns: Celebrating Black Girls’ Hair in Educational Spaces",
-      "authors": "Turner et al.",
-      "abstract_views": 548,
-      "galley_views": 1232,
-      "pdf_views": 1232,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1780,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a30"
     },
     {
       "id": 36,
       "title": "Do You See Us? : The Need for School-Based Sex Trafficking Prevention Programs for Black Girls",
       "authors": "Walker et al.",
-      "abstract_views": 560,
-      "galley_views": 1217,
-      "pdf_views": 1217,
+      "abstract_views": 596,
+      "galley_views": 1291,
+      "pdf_views": 1291,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1777,
+      "total_views": 1887,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/36",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a36"
     },
     {
-      "id": 28,
-      "title": "Writing While Black: The Power of Words and Student’s Self-Empowerment",
-      "authors": "Wright Fields et al.",
-      "abstract_views": 615,
-      "galley_views": 1142,
-      "pdf_views": 1142,
+      "id": 108,
+      "title": "(Re)Claiming our Crowns: Celebrating Black Girls’ Hair in Educational Spaces",
+      "authors": "Turner et al.",
+      "abstract_views": 584,
+      "galley_views": 1295,
+      "pdf_views": 1295,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1757,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28",
-      "doi": null
+      "total_views": 1879,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108",
+      "doi": "10.21423/jaawge-v2i1a108"
     },
     {
       "id": 73,
       "title": "Determining our Destination: The Future of Professional Counterspaces for African American Women in Student Affairs",
       "authors": "West et al.",
-      "abstract_views": 541,
-      "galley_views": 1198,
-      "pdf_views": 1198,
+      "abstract_views": 571,
+      "galley_views": 1299,
+      "pdf_views": 1299,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1739,
+      "total_views": 1870,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/73",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a73"
     },
     {
-      "id": 130,
-      "title": "“Safe spaces are built\": How African American Women Discuss Professional Connectedness in Online Doctoral Programs",
-      "authors": "Payne et al.",
-      "abstract_views": 952,
-      "galley_views": 686,
-      "pdf_views": 686,
+      "id": 28,
+      "title": "Writing While Black: The Power of Words and Student’s Self-Empowerment",
+      "authors": "Wright Fields et al.",
+      "abstract_views": 642,
+      "galley_views": 1212,
+      "pdf_views": 1212,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1638,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130",
-      "doi": null
-    },
-    {
-      "id": 154,
-      "title": "For Us, By Us: The Role of Black Feminist Pedagogy in the Education of Black Girls",
-      "authors": "Habtamu",
-      "abstract_views": 696,
-      "galley_views": 896,
-      "pdf_views": 896,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1592,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154",
-      "doi": null
+      "total_views": 1854,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28",
+      "doi": "10.21423/jaawge-v1i1a28"
     },
     {
       "id": 115,
       "title": "Grieving Black Girlhoods: Black Memory Work in Current and (Re)membered Geographies of Black Girls Who've Experienced Loss",
       "authors": "Brown",
-      "abstract_views": 765,
-      "galley_views": 809,
-      "pdf_views": 809,
+      "abstract_views": 834,
+      "galley_views": 899,
+      "pdf_views": 899,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1574,
+      "total_views": 1733,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/115",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a115"
+    },
+    {
+      "id": 130,
+      "title": "“Safe spaces are built\": How African American Women Discuss Professional Connectedness in Online Doctoral Programs",
+      "authors": "Payne et al.",
+      "abstract_views": 991,
+      "galley_views": 733,
+      "pdf_views": 733,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1724,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130",
+      "doi": "10.21423/jaawge-v4i2a130"
+    },
+    {
+      "id": 154,
+      "title": "For Us, By Us: The Role of Black Feminist Pedagogy in the Education of Black Girls",
+      "authors": "Habtamu",
+      "abstract_views": 730,
+      "galley_views": 973,
+      "pdf_views": 973,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1703,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154",
+      "doi": "10.21423/jaawge-v3i1a154"
     },
     {
       "id": 78,
       "title": "A Group of Our Own: Strategies to Support the Black Female Student in the Private School Setting",
       "authors": "Handy et al.",
-      "abstract_views": 595,
-      "galley_views": 934,
-      "pdf_views": 934,
+      "abstract_views": 637,
+      "galley_views": 1061,
+      "pdf_views": 1061,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1529,
+      "total_views": 1698,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/78",
-      "doi": null
-    },
-    {
-      "id": 158,
-      "title": "\"A Speck of Pepper in the Grits”: The Fugitive Lives of Black Women Teachers Staying in K-12",
-      "authors": "Samuels et al.",
-      "abstract_views": 961,
-      "galley_views": 564,
-      "pdf_views": 564,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1525,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158",
-      "doi": null
-    },
-    {
-      "id": 104,
-      "title": "A Conceptual Framework for Positive Black Female Identity Formation",
-      "authors": "Kala Burrell Craft et al.",
-      "abstract_views": 958,
-      "galley_views": 556,
-      "pdf_views": 556,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1514,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104",
-      "doi": null
-    },
-    {
-      "id": 156,
-      "title": "Black Girls Unknown: Sista Scholars Navigating and Countering Misogynoir in an Urban Alternative School",
-      "authors": "Edwards et al.",
-      "abstract_views": 982,
-      "galley_views": 525,
-      "pdf_views": 525,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1507,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156",
-      "doi": null
-    },
-    {
-      "id": 181,
-      "title": "Anchoring STEM Education Research in Black Feminist Epistemology",
-      "authors": "Leggett-Robinson et al.",
-      "abstract_views": 699,
-      "galley_views": 788,
-      "pdf_views": 788,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1487,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181",
-      "doi": null
-    },
-    {
-      "id": 129,
-      "title": "Towards an Understanding of Black Girls’ Digital Activism: What the Black Girls’ Literacy Framework Reveals About the Digital Literacy Practices of Adolescent Black Girls",
-      "authors": "Odlum",
-      "abstract_views": 811,
-      "galley_views": 664,
-      "pdf_views": 664,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1475,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129",
-      "doi": null
-    },
-    {
-      "id": 165,
-      "title": "Black Girls Youth Participatory Action Research & Pedagogies",
-      "authors": "Crenshaw et al.",
-      "abstract_views": 708,
-      "galley_views": 763,
-      "pdf_views": 763,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1471,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165",
-      "doi": null
-    },
-    {
-      "id": 152,
-      "title": "To Mica With Love: Engaging Black Canadian Girls in Educational Research",
-      "authors": "Fearon",
-      "abstract_views": 762,
-      "galley_views": 703,
-      "pdf_views": 703,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1465,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152",
-      "doi": null
-    },
-    {
-      "id": 83,
-      "title": "The Time is Now: (Re)visioning, (Re)assessing, and (Re)storing the State of Educational Research for African American Women and Girls",
-      "authors": "Young et al.",
-      "abstract_views": 496,
-      "galley_views": 965,
-      "pdf_views": 965,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1461,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83",
-      "doi": null
-    },
-    {
-      "id": 19,
-      "title": "Who Cares? Black Women as Contingent Faculty and the Leadership Imperative of Labor Justice",
-      "authors": "Boss et al.",
-      "abstract_views": 603,
-      "galley_views": 849,
-      "pdf_views": 849,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1452,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19",
-      "doi": null
-    },
-    {
-      "id": 25,
-      "title": "Not by Magic: Perspectives on Creating and Facilitating Outreach Programs for Black Girls and Women",
-      "authors": "Jones",
-      "abstract_views": 608,
-      "galley_views": 829,
-      "pdf_views": 829,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1437,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25",
-      "doi": null
-    },
-    {
-      "id": 141,
-      "title": "“My representation is performative”: Black Women's Reflection of Academia Through Collaborative Autoethnographic Poetic Inquiry",
-      "authors": "Turner et al.",
-      "abstract_views": 708,
-      "galley_views": 728,
-      "pdf_views": 728,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1436,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a78"
     },
     {
       "id": 38,
       "title": "Because We're Unique: The Literate Lives of Black Adolescent Girls",
       "authors": "Strong",
-      "abstract_views": 325,
-      "galley_views": 1110,
-      "pdf_views": 1110,
+      "abstract_views": 359,
+      "galley_views": 1295,
+      "pdf_views": 1295,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1435,
+      "total_views": 1654,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/38",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a38"
+    },
+    {
+      "id": 104,
+      "title": "A Conceptual Framework for Positive Black Female Identity Formation",
+      "authors": "Kala Burrell Craft et al.",
+      "abstract_views": 995,
+      "galley_views": 636,
+      "pdf_views": 636,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1631,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104",
+      "doi": "10.21423/jaawge-v2i3a104"
+    },
+    {
+      "id": 158,
+      "title": "\"A Speck of Pepper in the Grits”: The Fugitive Lives of Black Women Teachers Staying in K-12",
+      "authors": "Samuels et al.",
+      "abstract_views": 999,
+      "galley_views": 603,
+      "pdf_views": 603,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1602,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158",
+      "doi": "10.21423/jaawge-v5i2a158"
+    },
+    {
+      "id": 156,
+      "title": "Black Girls Unknown: Sista Scholars Navigating and Countering Misogynoir in an Urban Alternative School",
+      "authors": "Edwards et al.",
+      "abstract_views": 1022,
+      "galley_views": 567,
+      "pdf_views": 567,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1589,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156",
+      "doi": "10.21423/jaawge-v5i2a156"
+    },
+    {
+      "id": 181,
+      "title": "Anchoring STEM Education Research in Black Feminist Epistemology",
+      "authors": "Leggett-Robinson et al.",
+      "abstract_views": 735,
+      "galley_views": 839,
+      "pdf_views": 839,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1574,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181",
+      "doi": "10.21423/jaawge-v5i1a181"
+    },
+    {
+      "id": 165,
+      "title": "Black Girls Youth Participatory Action Research & Pedagogies",
+      "authors": "Crenshaw et al.",
+      "abstract_views": 760,
+      "galley_views": 809,
+      "pdf_views": 809,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1569,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165",
+      "doi": "10.21423/jaawge-v3i2a165"
+    },
+    {
+      "id": 19,
+      "title": "Who Cares? Black Women as Contingent Faculty and the Leadership Imperative of Labor Justice",
+      "authors": "Boss et al.",
+      "abstract_views": 644,
+      "galley_views": 910,
+      "pdf_views": 910,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1554,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19",
+      "doi": "10.21423/jaawge-v1i1a19"
+    },
+    {
+      "id": 129,
+      "title": "Towards an Understanding of Black Girls’ Digital Activism: What the Black Girls’ Literacy Framework Reveals About the Digital Literacy Practices of Adolescent Black Girls",
+      "authors": "Odlum",
+      "abstract_views": 845,
+      "galley_views": 702,
+      "pdf_views": 702,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1547,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129",
+      "doi": "10.21423/jaawge-v4i2a129"
+    },
+    {
+      "id": 83,
+      "title": "The Time is Now: (Re)visioning, (Re)assessing, and (Re)storing the State of Educational Research for African American Women and Girls",
+      "authors": "Young et al.",
+      "abstract_views": 518,
+      "galley_views": 1025,
+      "pdf_views": 1025,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1543,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83",
+      "doi": "10.21423/jaawge-v1i1a83"
+    },
+    {
+      "id": 152,
+      "title": "To Mica With Love: Engaging Black Canadian Girls in Educational Research",
+      "authors": "Fearon",
+      "abstract_views": 796,
+      "galley_views": 737,
+      "pdf_views": 737,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1533,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152",
+      "doi": "10.21423/jaawge-v3i1a152"
     },
     {
       "id": 175,
       "title": "Photovoice at the hooks hub: Black Girls Dissident Definitions of Safe Space at Predominantly White Kentuckian Schools",
       "authors": "Luney et al.",
-      "abstract_views": 765,
-      "galley_views": 670,
-      "pdf_views": 670,
+      "abstract_views": 800,
+      "galley_views": 724,
+      "pdf_views": 724,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1435,
+      "total_views": 1524,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/175",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a175"
+    },
+    {
+      "id": 141,
+      "title": "“My representation is performative”: Black Women's Reflection of Academia Through Collaborative Autoethnographic Poetic Inquiry",
+      "authors": "Turner et al.",
+      "abstract_views": 739,
+      "galley_views": 783,
+      "pdf_views": 783,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1522,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141",
+      "doi": "10.21423/jaawge-v3i1a141"
+    },
+    {
+      "id": 25,
+      "title": "Not by Magic: Perspectives on Creating and Facilitating Outreach Programs for Black Girls and Women",
+      "authors": "Jones",
+      "abstract_views": 650,
+      "galley_views": 867,
+      "pdf_views": 867,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1517,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25",
+      "doi": "10.21423/jaawge-v1i1a25"
     },
     {
       "id": 143,
       "title": "Set Ablaze Yet Not Consumed: Tenure Seeking Blackwomxn and Black Feminist Pedagogical Approaches to Teaching and Mentoring during COVID-19",
       "authors": "Raya Petty et al.",
-      "abstract_views": 740,
-      "galley_views": 684,
-      "pdf_views": 684,
+      "abstract_views": 778,
+      "galley_views": 734,
+      "pdf_views": 734,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1424,
+      "total_views": 1512,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/143",
-      "doi": null
-    },
-    {
-      "id": 142,
-      "title": "Reimagining Academia: Lessons from Black M(other)Scholars during our duel with the dual pandemics",
-      "authors": "Dowie-Chin et al.",
-      "abstract_views": 916,
-      "galley_views": 503,
-      "pdf_views": 503,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1419,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a143"
     },
     {
       "id": 188,
       "title": "All Eyez on Me: Undergraduate Black women student leaders at HBCUs visual reflections on their Leadership Experiences",
       "authors": "Lee-Johnson et al.",
-      "abstract_views": 770,
-      "galley_views": 631,
-      "pdf_views": 631,
+      "abstract_views": 817,
+      "galley_views": 687,
+      "pdf_views": 687,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1401,
+      "total_views": 1504,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/188",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a188"
     },
     {
       "id": 121,
       "title": "The Ford Female Achievement Model for Excellence (F2AME):  Empowering Black Females for Success",
       "authors": "Middleton et al.",
-      "abstract_views": 537,
-      "galley_views": 857,
-      "pdf_views": 857,
+      "abstract_views": 572,
+      "galley_views": 925,
+      "pdf_views": 925,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1394,
+      "total_views": 1497,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/121",
-      "doi": null
-    },
-    {
-      "id": 185,
-      "title": "Promotion of African American Women Scholars After Tenure",
-      "authors": "Young",
-      "abstract_views": 532,
-      "galley_views": 851,
-      "pdf_views": 851,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1383,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185",
-      "doi": null
-    },
-    {
-      "id": 182,
-      "title": "I Be Cookin’ Up My Own Recipe: Black Deaf Women Making Their Way Through HBCUs",
-      "authors": "Ramirez-Stapleton, Ph.D et al.",
-      "abstract_views": 534,
-      "galley_views": 838,
-      "pdf_views": 838,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1372,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a121"
     },
     {
       "id": 88,
       "title": "“I am able to have a different lens and different approach:”  A Critical Examination of how Black Female Engineering Teachers Utilize and Create Counternarratives",
       "authors": "Wright et al.",
-      "abstract_views": 502,
-      "galley_views": 862,
-      "pdf_views": 862,
+      "abstract_views": 536,
+      "galley_views": 952,
+      "pdf_views": 952,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1364,
+      "total_views": 1488,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/88",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a88"
     },
     {
-      "id": 153,
-      "title": "New Suns: Using YPAR with Black girls to combat misogynoiristic educational policies",
-      "authors": "Foster",
-      "abstract_views": 562,
-      "galley_views": 777,
-      "pdf_views": 777,
+      "id": 142,
+      "title": "Reimagining Academia: Lessons from Black M(other)Scholars during our duel with the dual pandemics",
+      "authors": "Dowie-Chin et al.",
+      "abstract_views": 950,
+      "galley_views": 531,
+      "pdf_views": 531,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1339,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153",
-      "doi": null
+      "total_views": 1481,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142",
+      "doi": "10.21423/jaawge-v3i1a142"
     },
     {
-      "id": 193,
-      "title": "I AM! Discovering/Centering Black Women at Historically Black Colleges and Universities",
-      "authors": "Johnson et al.",
-      "abstract_views": 796,
-      "galley_views": 533,
-      "pdf_views": 533,
+      "id": 182,
+      "title": "I Be Cookin’ Up My Own Recipe: Black Deaf Women Making Their Way Through HBCUs",
+      "authors": "Ramirez-Stapleton, Ph.D et al.",
+      "abstract_views": 566,
+      "galley_views": 881,
+      "pdf_views": 881,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1329,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193",
-      "doi": null
+      "total_views": 1447,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182",
+      "doi": "10.21423/jaawge-v5i1a182"
+    },
+    {
+      "id": 185,
+      "title": "Promotion of African American Women Scholars After Tenure",
+      "authors": "Young",
+      "abstract_views": 559,
+      "galley_views": 871,
+      "pdf_views": 871,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1430,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185",
+      "doi": "10.21423/jaawge-v4i2a185"
     },
     {
       "id": 125,
       "title": "(In)Visibility Across Educational Spaces: Centering Mental Health & Wellness for Black Girls & Women",
       "authors": "Byrd et al.",
-      "abstract_views": 561,
-      "galley_views": 753,
-      "pdf_views": 753,
+      "abstract_views": 584,
+      "galley_views": 844,
+      "pdf_views": 844,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1314,
+      "total_views": 1428,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/125",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a125"
+    },
+    {
+      "id": 153,
+      "title": "New Suns: Using YPAR with Black girls to combat misogynoiristic educational policies",
+      "authors": "Foster",
+      "abstract_views": 605,
+      "galley_views": 819,
+      "pdf_views": 819,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1424,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153",
+      "doi": "10.21423/jaawge-v3i1a153"
+    },
+    {
+      "id": 193,
+      "title": "I AM! Discovering/Centering Black Women at Historically Black Colleges and Universities",
+      "authors": "Johnson et al.",
+      "abstract_views": 841,
+      "galley_views": 573,
+      "pdf_views": 573,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1414,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193",
+      "doi": "10.21423/jaawge-v5i1a193"
     },
     {
       "id": 41,
       "title": "A strengths-based qualitative exploration of academic motivation strategies among lower-income Black college women attending PWIs",
       "authors": "Leath et al.",
-      "abstract_views": 385,
-      "galley_views": 924,
-      "pdf_views": 924,
+      "abstract_views": 412,
+      "galley_views": 979,
+      "pdf_views": 979,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1309,
+      "total_views": 1391,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/41",
-      "doi": null
-    },
-    {
-      "id": 33,
-      "title": "Discomfort, Resistance, and Othering: A Poetic Inquiry into Urban Teacher Preparation Program Redesign",
-      "authors": "Favors Welch et al.",
-      "abstract_views": 464,
-      "galley_views": 714,
-      "pdf_views": 714,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1178,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a41"
     },
     {
       "id": 70,
       "title": "Dads Matter, Too: Fathers’ Impact on Physical Activity in Black Women",
       "authors": "Blackshear",
-      "abstract_views": 461,
-      "galley_views": 711,
-      "pdf_views": 711,
+      "abstract_views": 491,
+      "galley_views": 766,
+      "pdf_views": 766,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1172,
+      "total_views": 1257,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/70",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a70"
     },
     {
-      "id": 206,
-      "title": "Peer Review as Collective Care: Building a Caring and Critical Editorial Culture at JAAWGE",
-      "authors": "Young et al.",
-      "abstract_views": 671,
-      "galley_views": 495,
-      "pdf_views": 495,
+      "id": 33,
+      "title": "Discomfort, Resistance, and Othering: A Poetic Inquiry into Urban Teacher Preparation Program Redesign",
+      "authors": "Favors Welch et al.",
+      "abstract_views": 502,
+      "galley_views": 754,
+      "pdf_views": 754,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1166,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206",
-      "doi": null
+      "total_views": 1256,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33",
+      "doi": "10.21423/jaawge-v1i3a33"
     },
     {
       "id": 87,
       "title": "Employing YPAR to Reflect on the Past, Present, and Future Promotes Black Girls to Learn about STEM Fields and Research. : STEM Fields and Research",
       "authors": "Davis",
-      "abstract_views": 413,
-      "galley_views": 751,
-      "pdf_views": 751,
+      "abstract_views": 436,
+      "galley_views": 808,
+      "pdf_views": 808,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1164,
+      "total_views": 1244,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/87",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a87"
     },
     {
       "id": 155,
       "title": "Black Girl Politics : Curricular Interventions for Nurturing Black Girls’ Political Consciousness",
       "authors": "Curtis",
-      "abstract_views": 590,
-      "galley_views": 558,
-      "pdf_views": 558,
+      "abstract_views": 635,
+      "galley_views": 600,
+      "pdf_views": 600,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1148,
+      "total_views": 1235,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/155",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a155"
+    },
+    {
+      "id": 206,
+      "title": "Peer Review as Collective Care: Building a Caring and Critical Editorial Culture at JAAWGE",
+      "authors": "Young et al.",
+      "abstract_views": 700,
+      "galley_views": 527,
+      "pdf_views": 527,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1227,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206",
+      "doi": "10.21423/jaawge-v5i2a206"
     },
     {
       "id": 114,
       "title": "Beyond Bothered: Exploring Identity, Stressors, and Challenges of Black Women Ivy Collegians",
       "authors": "Ayana T. Hardaway et al.",
-      "abstract_views": 497,
-      "galley_views": 640,
-      "pdf_views": 640,
+      "abstract_views": 538,
+      "galley_views": 687,
+      "pdf_views": 687,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1137,
+      "total_views": 1225,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/114",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a114"
     },
     {
       "id": 187,
       "title": "Margins and Political Messaging: A Mixed Methods Exploration of Black Female Students' Mobilization at HBCUs Using Ambitions on the Margin",
       "authors": "Wilkerson et al.",
-      "abstract_views": 575,
-      "galley_views": 547,
-      "pdf_views": 547,
+      "abstract_views": 604,
+      "galley_views": 578,
+      "pdf_views": 578,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1122,
+      "total_views": 1182,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/187",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a187"
     },
     {
       "id": 51,
       "title": "Pushing back against the mammy: Reflections on Teaching Equity Online at a PWI",
       "authors": "Wilson et al.",
-      "abstract_views": 517,
-      "galley_views": 588,
-      "pdf_views": 588,
+      "abstract_views": 553,
+      "galley_views": 625,
+      "pdf_views": 625,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1105,
+      "total_views": 1178,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/51",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a51"
     },
     {
       "id": 144,
       "title": "Tired of Always Grinding: Black Womxn Faculty’s Experiences During COVID-19",
       "authors": "Logwood et al.",
-      "abstract_views": 454,
-      "galley_views": 562,
-      "pdf_views": 562,
+      "abstract_views": 484,
+      "galley_views": 596,
+      "pdf_views": 596,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1016,
+      "total_views": 1080,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/144",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a144"
     },
     {
       "id": 147,
       "title": "You’re Not Burnt Out: They are Setting You on Fire: Addressing Institutional Responses to the Duel American Pandemics",
       "authors": "Brown et al.",
-      "abstract_views": 445,
-      "galley_views": 536,
-      "pdf_views": 536,
+      "abstract_views": 474,
+      "galley_views": 567,
+      "pdf_views": 567,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 981,
+      "total_views": 1041,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/147",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a147"
     },
     {
       "id": 179,
       "title": "Yes We Belong in this Different World: Poetic Renderings of Being a Teacher Educator in an HBCU Space",
       "authors": "Gamble-Lomax",
-      "abstract_views": 264,
-      "galley_views": 387,
-      "pdf_views": 387,
+      "abstract_views": 293,
+      "galley_views": 421,
+      "pdf_views": 421,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 651,
+      "total_views": 714,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/179",
-      "doi": null
-    },
-    {
-      "id": 167,
-      "title": "Conclusion",
-      "authors": "Crenshaw et al.",
-      "abstract_views": 270,
-      "galley_views": 286,
-      "pdf_views": 286,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 556,
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a179"
     },
     {
       "id": 199,
       "title": "Learning from Black Girls' Literacies of Love",
       "authors": "Barrett Rosser",
-      "abstract_views": 70,
-      "galley_views": 299,
-      "pdf_views": 299,
+      "abstract_views": 169,
+      "galley_views": 450,
+      "pdf_views": 450,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 369,
+      "total_views": 619,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/199",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i3a199"
+    },
+    {
+      "id": 167,
+      "title": "Conclusion",
+      "authors": "Crenshaw et al.",
+      "abstract_views": 293,
+      "galley_views": 319,
+      "pdf_views": 319,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 612,
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167",
+      "doi": "10.21423/jaawge-v3i2a167"
     },
     {
       "id": 189,
       "title": "If Not us Then Who: Using Photovoice to Explore Black Women Teachers’ Othermothering and Fictive Kinship",
       "authors": "Wright Fields et al.",
-      "abstract_views": 121,
-      "galley_views": 108,
-      "pdf_views": 108,
+      "abstract_views": 188,
+      "galley_views": 193,
+      "pdf_views": 193,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 229,
+      "total_views": 381,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/189",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i3a189"
     },
     {
       "id": 194,
       "title": "Lifting Me Up or Holding Me Back: Black Women’s Experiences With Support or Lack Thereof in Social Work PhD Programs",
       "authors": "Ward et al.",
-      "abstract_views": 82,
-      "galley_views": 101,
-      "pdf_views": 101,
+      "abstract_views": 174,
+      "galley_views": 183,
+      "pdf_views": 183,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 183,
+      "total_views": 357,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/194",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i3a194"
     },
     {
       "id": 220,
       "title": "Artificial Intelligence in the Editorial Process: Protecting Black Women and Girls, Scholarly Integrity, and Human Judgment",
       "authors": "Young et al.",
-      "abstract_views": 66,
-      "galley_views": 100,
-      "pdf_views": 100,
+      "abstract_views": 138,
+      "galley_views": 187,
+      "pdf_views": 187,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 166,
+      "total_views": 325,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/220",
-      "doi": null
+      "doi": "10.21423/jaawge-v6i1a220"
     },
     {
       "id": 196,
       "title": "Adaptive Leader Development by Black Women Students in Medical School",
       "authors": "Torrez et al.",
-      "abstract_views": 54,
-      "galley_views": 92,
-      "pdf_views": 92,
+      "abstract_views": 121,
+      "galley_views": 162,
+      "pdf_views": 162,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 146,
+      "total_views": 283,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/196",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i3a196"
     },
     {
       "id": 157,
       "title": "The Evolution of Empowerment: Black Women in Counselor Education Programs Before, During, and After the Pandemic",
       "authors": "Williams et al.",
-      "abstract_views": 49,
-      "galley_views": 52,
-      "pdf_views": 52,
+      "abstract_views": 121,
+      "galley_views": 126,
+      "pdf_views": 126,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 101,
+      "total_views": 247,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/157",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i3a157"
     }
   ],
   "issue_stats": [
@@ -3379,9 +3584,9 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 3429,
-      "toc_views": 566,
-      "issue_galley_views": 2863,
+      "total_views": 3542,
+      "toc_views": 585,
+      "issue_galley_views": 2957,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/15"
     },
     {
@@ -3390,8 +3595,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 2028,
-      "toc_views": 2028,
+      "total_views": 2062,
+      "toc_views": 2062,
       "issue_galley_views": 0,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/3"
     },
@@ -3401,9 +3606,9 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1679,
-      "toc_views": 627,
-      "issue_galley_views": 1052,
+      "total_views": 1766,
+      "toc_views": 661,
+      "issue_galley_views": 1105,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/13"
     },
     {
@@ -3412,9 +3617,9 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1358,
-      "toc_views": 549,
-      "issue_galley_views": 809,
+      "total_views": 1581,
+      "toc_views": 587,
+      "issue_galley_views": 994,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/12"
     },
     {
@@ -3423,21 +3628,10 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1297,
-      "toc_views": 354,
-      "issue_galley_views": 943,
+      "total_views": 1345,
+      "toc_views": 377,
+      "issue_galley_views": 968,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/14"
-    },
-    {
-      "id": 7,
-      "identification": "Vol. 1 No. 3 (2021): Fall 2021",
-      "volume": "",
-      "number": "",
-      "year": "",
-      "total_views": 823,
-      "toc_views": 823,
-      "issue_galley_views": 0,
-      "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/7"
     },
     {
       "id": 6,
@@ -3445,10 +3639,21 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 814,
-      "toc_views": 814,
+      "total_views": 855,
+      "toc_views": 855,
       "issue_galley_views": 0,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/6"
+    },
+    {
+      "id": 7,
+      "identification": "Vol. 1 No. 3 (2021): Fall 2021",
+      "volume": "",
+      "number": "",
+      "year": "",
+      "total_views": 852,
+      "toc_views": 852,
+      "issue_galley_views": 0,
+      "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/7"
     },
     {
       "id": 17,
@@ -3456,21 +3661,10 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 808,
-      "toc_views": 808,
+      "total_views": 833,
+      "toc_views": 833,
       "issue_galley_views": 0,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/17"
-    },
-    {
-      "id": 8,
-      "identification": "Vol. 2 No. 1 (2022): Spring 2022",
-      "volume": "",
-      "number": "",
-      "year": "",
-      "total_views": 483,
-      "toc_views": 483,
-      "issue_galley_views": 0,
-      "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/8"
     },
     {
       "id": 9,
@@ -3478,10 +3672,21 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 483,
-      "toc_views": 483,
+      "total_views": 513,
+      "toc_views": 513,
       "issue_galley_views": 0,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/9"
+    },
+    {
+      "id": 8,
+      "identification": "Vol. 2 No. 1 (2022): Spring 2022",
+      "volume": "",
+      "number": "",
+      "year": "",
+      "total_views": 510,
+      "toc_views": 510,
+      "issue_galley_views": 0,
+      "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/8"
     },
     {
       "id": 10,
@@ -3489,8 +3694,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 398,
-      "toc_views": 398,
+      "total_views": 428,
+      "toc_views": 428,
       "issue_galley_views": 0,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/10"
     },
@@ -3500,8 +3705,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 58,
-      "toc_views": 58,
+      "total_views": 132,
+      "toc_views": 132,
       "issue_galley_views": 0,
       "url": "https://jaawge-ojs-tamu.tdl.org/jaawge/issue/view/18"
     }
@@ -3514,13 +3719,13 @@
     "published_submissions": 78,
     "new_issues_in_period": 12,
     "new_submissions_in_period": 195,
-    "total_view_count": 135210,
-    "total_abstract_views": 58443,
-    "total_galley_views": 76767,
-    "total_pdf_views": 76767,
+    "total_view_count": 144388,
+    "total_abstract_views": 62015,
+    "total_galley_views": 82373,
+    "total_pdf_views": 82373,
     "total_html_views": 0,
     "total_other_views": 0,
-    "total_issue_views": 13658,
+    "total_issue_views": 14419,
     "total_users": 533
   }
 }

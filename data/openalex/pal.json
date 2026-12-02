@@ -1,6 +1,6 @@
 {
   "site_name": "pal",
-  "fetched_at": "2026-11-23T13:17:11Z",
+  "fetched_at": "2026-12-02T01:27:08Z",
   "issns": [
     "1947-0037"
   ],
@@ -19,10 +19,10 @@
     "topics": [
       {
         "name": "Library Science and Information Literacy",
-        "count": 57
+        "count": 58
       },
       {
-        "name": "Library Science and Information",
+        "name": "Library Services and Librarianship",
         "count": 49
       },
       {
@@ -42,8 +42,12 @@
         "count": 9
       },
       {
-        "name": "Information Science and Libraries",
+        "name": "Information Science, Archives and Information Policy",
         "count": 6
+      },
+      {
+        "name": "Information Retrieval and Search Behavior",
+        "count": 3
       },
       {
         "name": "Digital and Traditional Archives Management",
@@ -52,10 +56,6 @@
       {
         "name": "Research Data Management Practices",
         "count": 3
-      },
-      {
-        "name": "Libraries and Information Services",
-        "count": 3
       }
     ]
   },
@@ -63,14 +63,14 @@
     "ojs_articles_with_doi": 0,
     "matched_by_doi": 0,
     "unmatched_dois": 0,
-    "openalex_works": 82,
-    "openalex_works_without_ojs_match": 82
+    "openalex_works": 83,
+    "openalex_works_without_ojs_match": 83
   },
   "totals": {
-    "works": 84,
-    "cited_by_count": 228,
+    "works": 85,
+    "cited_by_count": 223,
     "h_index": 8,
-    "i10_index": 8,
+    "i10_index": 6,
     "two_year_mean_citedness": 0.24
   },
   "counts_by_year": [
@@ -90,7 +90,7 @@
       "year": 2013,
       "works_count": 1,
       "oa_works_count": 1,
-      "cited_by_count": 9
+      "cited_by_count": 6
     },
     {
       "year": 2014,
@@ -108,25 +108,25 @@
       "year": 2016,
       "works_count": 4,
       "oa_works_count": 4,
-      "cited_by_count": 11
+      "cited_by_count": 9
     },
     {
       "year": 2017,
       "works_count": 2,
       "oa_works_count": 2,
-      "cited_by_count": 10
+      "cited_by_count": 9
     },
     {
       "year": 2018,
       "works_count": 5,
       "oa_works_count": 5,
-      "cited_by_count": 25
+      "cited_by_count": 23
     },
     {
       "year": 2019,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 23
+      "cited_by_count": 20
     },
     {
       "year": 2020,
@@ -138,13 +138,13 @@
       "year": 2021,
       "works_count": 3,
       "oa_works_count": 3,
-      "cited_by_count": 13
+      "cited_by_count": 14
     },
     {
       "year": 2022,
       "works_count": 5,
       "oa_works_count": 5,
-      "cited_by_count": 14
+      "cited_by_count": 15
     },
     {
       "year": 2023,
@@ -160,15 +160,15 @@
     },
     {
       "year": 2025,
-      "works_count": 11,
-      "oa_works_count": 11,
+      "works_count": 12,
+      "oa_works_count": 12,
       "cited_by_count": 17
     },
     {
       "year": 2026,
       "works_count": 10,
       "oa_works_count": 10,
-      "cited_by_count": 18
+      "cited_by_count": 22
     }
   ],
   "top_topics": [
@@ -177,7 +177,7 @@
       "count": 29
     },
     {
-      "name": "Library Science and Information",
+      "name": "Library Services and Librarianship",
       "count": 18
     },
     {
@@ -197,12 +197,12 @@
       "count": 3
     },
     {
-      "name": "Research Data Management Practices",
+      "name": "Information Retrieval and Search Behavior",
       "count": 2
     },
     {
-      "name": "Information Retrieval and Search Behavior",
-      "count": 1
+      "name": "Research Data Management Practices",
+      "count": 2
     },
     {
       "name": "Web visibility and informetrics",
@@ -220,7 +220,7 @@
     },
     {
       "name": "Computer Science",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Arts and Humanities",
@@ -261,15 +261,15 @@
       "count": 2
     },
     {
+      "name": "Carnegie Mellon University",
+      "count": 2
+    },
+    {
       "name": "Southern Connecticut State University",
       "count": 2
     },
     {
       "name": "Oregon State University",
-      "count": 2
-    },
-    {
-      "name": "Carnegie Mellon University",
       "count": 2
     }
   ],
@@ -280,7 +280,11 @@
     },
     {
       "name": "CA",
-      "count": 4
+      "count": 5
+    },
+    {
+      "name": "BD",
+      "count": 1
     },
     {
       "name": "GH",
@@ -299,7 +303,7 @@
       "title": "‘Where to start?’: Considerations for faculty and librarians in delivering information literacy instruction for graduate students.",
       "year": 2011,
       "type": "article",
-      "cited_by_count": 36,
+      "cited_by_count": 33,
       "oa_status": "diamond",
       "primary_topic": "Library Science and Information Literacy",
       "field": "Social Sciences",
@@ -325,36 +329,10 @@
       "title": "Search Engine Optimization for the Research Librarian: A Case Study Using the Bibliography of U.S. Latina Lesbian History and Culture",
       "year": 2014,
       "type": "article",
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "oa_status": "diamond",
       "primary_topic": "Web visibility and informetrics",
       "field": "Computer Science",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W2593547379",
-      "doi": null,
-      "ojs_id": null,
-      "title": "The Benefits of Local Involvement: Professional Development through State and Regional Library Associations",
-      "year": 2014,
-      "type": "article",
-      "cited_by_count": 12,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Administration",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W2201203673",
-      "doi": null,
-      "ojs_id": null,
-      "title": "Assessing Information Literacy Comprehension in First-Year Students",
-      "year": 2011,
-      "type": "article",
-      "cited_by_count": 11,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Information Literacy",
-      "field": "Social Sciences",
       "in_journal_source": true
     },
     {
@@ -371,15 +349,15 @@
       "in_journal_source": true
     },
     {
-      "openalex_id": "W62913462",
+      "openalex_id": "W2593547379",
       "doi": null,
       "ojs_id": null,
-      "title": "Librarians and statistics: thoughts on a tentative relationship",
-      "year": 2012,
+      "title": "The Benefits of Local Involvement: Professional Development through State and Regional Library Associations",
+      "year": 2014,
       "type": "article",
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information Literacy",
+      "primary_topic": "Library Science and Administration",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -397,6 +375,45 @@
       "in_journal_source": true
     },
     {
+      "openalex_id": "W2201203673",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Assessing Information Literacy Comprehension in First-Year Students",
+      "year": 2011,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Information Literacy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W62913462",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Librarians and statistics: thoughts on a tentative relationship",
+      "year": 2012,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Information Literacy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7217446610",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Study of the Deployment of Institutional Repositories in Colleges and Universities in Connecticut",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Library Services and Librarianship",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
       "openalex_id": "W7113218862",
       "doi": null,
       "ojs_id": null,
@@ -407,19 +424,6 @@
       "oa_status": "diamond",
       "primary_topic": "Information Retrieval and Search Behavior",
       "field": "Computer Science",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W7217446610",
-      "doi": null,
-      "ojs_id": null,
-      "title": "A Study of the Deployment of Institutional Repositories in Colleges and Universities in Connecticut",
-      "year": 2023,
-      "type": "article",
-      "cited_by_count": 7,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
-      "field": "Social Sciences",
       "in_journal_source": true
     },
     {
@@ -444,7 +448,7 @@
       "type": "article",
       "cited_by_count": 6,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -507,6 +511,19 @@
       "title": "Should We Shush about the Stereotype? Examining Student-Generated Images of Librarians",
       "year": 2018,
       "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Information Literacy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2798025598",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Interactive whiteboards in library instruction: Facilitating student engagement and active learning",
+      "year": 2018,
+      "type": "article",
       "cited_by_count": 4,
       "oa_status": "diamond",
       "primary_topic": "Library Science and Information Literacy",
@@ -527,54 +544,15 @@
       "in_journal_source": true
     },
     {
-      "openalex_id": "W2510667781",
+      "openalex_id": "W7218090874",
       "doi": null,
       "ojs_id": null,
-      "title": "Assessing Librarian Expectations Before and After LibGuides Implementation",
-      "year": 2016,
-      "type": "article",
+      "title": "Best Practices for Serving LGBTQ+ Library Users in the 21st Century: A systematic literature review",
+      "year": 2023,
+      "type": "review",
       "cited_by_count": 3,
       "oa_status": "diamond",
-      "primary_topic": "Web and Library Services",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W2209979885",
-      "doi": null,
-      "ojs_id": null,
-      "title": "Brave New Library World: Lending E-Readers and E-Books in an Urban Academic Library",
-      "year": 2012,
-      "type": "article",
-      "cited_by_count": 3,
-      "oa_status": "diamond",
-      "primary_topic": "Library Collection Development and Digital Resources",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W2798025598",
-      "doi": null,
-      "ojs_id": null,
-      "title": "Interactive whiteboards in library instruction: Facilitating student engagement and active learning",
-      "year": 2018,
-      "type": "article",
-      "cited_by_count": 3,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Information Literacy",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W406055626",
-      "doi": "10.13016/m2rc9p",
-      "ojs_id": null,
-      "title": "Library Award for Undergraduate Research: Increasing the Library Profile",
-      "year": 2014,
-      "type": "article",
-      "cited_by_count": 3,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Information Literacy",
+      "primary_topic": "Library Science and Administration",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -618,28 +596,15 @@
       "in_journal_source": true
     },
     {
-      "openalex_id": "W2597788139",
+      "openalex_id": "W2209979885",
       "doi": null,
       "ojs_id": null,
-      "title": "Walking the Walk, Talking the Talk: A learning-centered approach to the design of a workshop on teaching for McGill Librarians",
+      "title": "Brave New Library World: Lending E-Readers and E-Books in an Urban Academic Library",
       "year": 2012,
       "type": "article",
-      "cited_by_count": 3,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Information Literacy",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W7218090874",
-      "doi": null,
-      "ojs_id": null,
-      "title": "Best Practices for Serving LGBTQ+ Library Users in the 21st Century: A systematic literature review",
-      "year": 2023,
-      "type": "review",
       "cited_by_count": 2,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Administration",
+      "primary_topic": "Library Collection Development and Digital Resources",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -654,6 +619,19 @@
       "oa_status": "diamond",
       "primary_topic": "Research Data Management Practices",
       "field": "Computer Science",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W406055626",
+      "doi": "10.13016/m2rc9p",
+      "ojs_id": null,
+      "title": "Library Award for Undergraduate Research: Increasing the Library Profile",
+      "year": 2014,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Information Literacy",
+      "field": "Social Sciences",
       "in_journal_source": true
     },
     {
@@ -696,6 +674,19 @@
       "in_journal_source": true
     },
     {
+      "openalex_id": "W2597788139",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Walking the Walk, Talking the Talk: A learning-centered approach to the design of a workshop on teaching for McGill Librarians",
+      "year": 2012,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Information Literacy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
       "openalex_id": "W7218263753",
       "doi": null,
       "ojs_id": null,
@@ -704,7 +695,7 @@
       "type": "article",
       "cited_by_count": 2,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -722,6 +713,19 @@
       "in_journal_source": true
     },
     {
+      "openalex_id": "W2510667781",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Assessing Librarian Expectations Before and After LibGuides Implementation",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Web and Library Services",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
       "openalex_id": "W7216683109",
       "doi": null,
       "ojs_id": null,
@@ -732,6 +736,19 @@
       "oa_status": "diamond",
       "primary_topic": "Library Science and Information Literacy",
       "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4414016523",
+      "doi": "10.2139/ssrn.5402185",
+      "ojs_id": null,
+      "title": "Better than a Google Search? Effectiveness of Generative AI Chatbots as Information Seeking Tools in Law, Health Sciences, and Library and Information Sciences",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Information Retrieval and Search Behavior",
+      "field": "Computer Science",
       "in_journal_source": true
     },
     {
@@ -774,6 +791,19 @@
       "in_journal_source": true
     },
     {
+      "openalex_id": "W7112740309",
+      "doi": null,
+      "ojs_id": null,
+      "title": "How to Gender Include",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Administration",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
       "openalex_id": "W7217455146",
       "doi": null,
       "ojs_id": null,
@@ -782,7 +812,7 @@
       "type": "article",
       "cited_by_count": 1,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -847,7 +877,7 @@
       "type": "article",
       "cited_by_count": 1,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -925,7 +955,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1042,7 +1072,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1094,7 +1124,7 @@
       "type": "editorial",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1107,7 +1137,7 @@
       "type": "editorial",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1120,7 +1150,7 @@
       "type": "editorial",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1133,7 +1163,7 @@
       "type": "editorial",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1146,20 +1176,7 @@
       "type": "editorial",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W7112740309",
-      "doi": null,
-      "ojs_id": null,
-      "title": "How to Gender Include",
-      "year": 2025,
-      "type": "article",
-      "cited_by_count": 0,
-      "oa_status": "diamond",
-      "primary_topic": "Library Science and Administration",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1185,7 +1202,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1198,7 +1215,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1211,7 +1228,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1224,7 +1241,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1237,7 +1254,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },
@@ -1276,7 +1293,7 @@
       "type": "article",
       "cited_by_count": 0,
       "oa_status": "diamond",
-      "primary_topic": "Library Science and Information",
+      "primary_topic": "Library Services and Librarianship",
       "field": "Social Sciences",
       "in_journal_source": true
     },

@@ -4,7 +4,17 @@
   "site_url": "https://jaawge-ojs-tamu.tdl.org/jaawge",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-01T12:29:41Z",
+  "fetched_at": "2026-12-02T00:47:07Z",
+  "journal": {
+    "online_issn": "2992-9504",
+    "print_issn": null,
+    "issns": [
+      "2992-9504"
+    ],
+    "issn_source": "ojs",
+    "doi_prefix": "10.21423",
+    "dois_enabled": true
+  },
   "issues": [
     {
       "id": 3,
@@ -161,7 +171,8 @@
       "date_submitted": "2026-10-31 12:37:08",
       "date_last_activity": "2026-10-31 12:56:03",
       "last_modified": "2026-10-31 12:56:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/223"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/223",
+      "doi": null
     },
     {
       "id": 222,
@@ -170,9 +181,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-10-28 13:24:41",
-      "date_last_activity": "2026-10-29 15:48:06",
+      "date_last_activity": "2026-11-25 07:56:42",
       "last_modified": "2026-10-28 13:24:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/222"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/222",
+      "doi": null
     },
     {
       "id": 221,
@@ -183,7 +195,8 @@
       "date_submitted": "2026-10-22 11:55:49",
       "date_last_activity": "2026-10-30 08:26:19",
       "last_modified": "2026-10-22 11:55:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/221"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/221",
+      "doi": null
     },
     {
       "id": 219,
@@ -194,7 +207,8 @@
       "date_submitted": "2026-10-13 13:41:22",
       "date_last_activity": "2026-10-21 08:32:40",
       "last_modified": "2026-10-13 13:41:22",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/219"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/219",
+      "doi": null
     },
     {
       "id": 220,
@@ -205,7 +219,8 @@
       "date_submitted": "2026-10-12 17:42:00",
       "date_last_activity": "2026-10-15 21:55:47",
       "last_modified": "2026-10-12 17:42:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/220"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/220",
+      "doi": "10.21423/jaawge-v6i1a220"
     },
     {
       "id": 218,
@@ -214,9 +229,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-08-01 08:31:27",
-      "date_last_activity": "2026-10-29 11:27:22",
+      "date_last_activity": "2026-11-07 00:00:25",
       "last_modified": "2026-08-01 08:31:27",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/218"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/218",
+      "doi": null
     },
     {
       "id": 217,
@@ -225,9 +241,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-07-26 19:36:40",
-      "date_last_activity": "2026-10-29 18:07:59",
+      "date_last_activity": "2026-11-07 06:38:51",
       "last_modified": "2026-07-26 19:36:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/217"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/217",
+      "doi": null
     },
     {
       "id": 216,
@@ -236,9 +253,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-04-29 17:09:40",
-      "date_last_activity": "2026-10-29 15:05:26",
+      "date_last_activity": "2026-11-26 07:15:54",
       "last_modified": "2026-04-29 17:09:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/216"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/216",
+      "doi": null
     },
     {
       "id": 215,
@@ -247,9 +265,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-04-28 09:41:57",
-      "date_last_activity": "2026-10-29 09:16:39",
+      "date_last_activity": "2026-11-24 12:46:44",
       "last_modified": "2026-04-28 09:41:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/215"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/215",
+      "doi": null
     },
     {
       "id": 214,
@@ -260,7 +279,8 @@
       "date_submitted": "2026-03-26 13:28:08",
       "date_last_activity": "2026-07-13 14:53:03",
       "last_modified": "2026-07-10 16:02:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/214"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/214",
+      "doi": null
     },
     {
       "id": 213,
@@ -271,7 +291,8 @@
       "date_submitted": "2026-03-24 09:09:11",
       "date_last_activity": "2026-09-10 09:50:31",
       "last_modified": "2026-09-10 08:26:06",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/213"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/213",
+      "doi": null
     },
     {
       "id": 212,
@@ -280,9 +301,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-03-20 10:56:18",
-      "date_last_activity": "2026-10-30 15:46:25",
+      "date_last_activity": "2026-11-09 18:23:32",
       "last_modified": "2026-10-29 12:31:52",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/212"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/212",
+      "doi": null
     },
     {
       "id": 211,
@@ -293,7 +315,8 @@
       "date_submitted": "2026-03-14 18:51:31",
       "date_last_activity": "2026-10-21 09:10:01",
       "last_modified": "2026-03-14 18:51:31",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/211"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/211",
+      "doi": null
     },
     {
       "id": 210,
@@ -304,7 +327,8 @@
       "date_submitted": "2026-03-12 13:34:28",
       "date_last_activity": "2026-08-05 09:34:14",
       "last_modified": "2026-07-10 15:14:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/210"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/210",
+      "doi": null
     },
     {
       "id": 209,
@@ -315,7 +339,8 @@
       "date_submitted": "2026-03-07 17:03:02",
       "date_last_activity": "2026-09-10 15:09:00",
       "last_modified": "2026-09-10 14:51:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/209"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/209",
+      "doi": null
     },
     {
       "id": 208,
@@ -326,7 +351,8 @@
       "date_submitted": "2026-02-26 14:10:34",
       "date_last_activity": "2026-10-29 11:55:05",
       "last_modified": "2026-09-10 14:32:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/208"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/208",
+      "doi": null
     },
     {
       "id": 207,
@@ -335,9 +361,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-02-08 21:06:37",
-      "date_last_activity": "2026-10-29 14:27:05",
+      "date_last_activity": "2026-11-24 11:32:52",
       "last_modified": "2026-10-29 14:27:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/207"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/207",
+      "doi": null
     },
     {
       "id": 206,
@@ -348,7 +375,8 @@
       "date_submitted": "2025-12-23 16:54:11",
       "date_last_activity": "2025-12-31 15:15:36",
       "last_modified": "2025-12-23 16:54:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206",
+      "doi": "10.21423/jaawge-v5i2a206"
     },
     {
       "id": 205,
@@ -357,9 +385,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2025-12-20 08:32:31",
-      "date_last_activity": "2026-10-29 15:28:46",
+      "date_last_activity": "2026-11-07 00:00:18",
       "last_modified": "2026-10-29 15:17:43",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/205"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/205",
+      "doi": null
     },
     {
       "id": 204,
@@ -370,7 +399,8 @@
       "date_submitted": "2025-09-15 00:31:44",
       "date_last_activity": "2026-10-21 09:22:49",
       "last_modified": "2026-07-10 14:20:20",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/204"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/204",
+      "doi": null
     },
     {
       "id": 203,
@@ -381,7 +411,8 @@
       "date_submitted": "2025-08-29 13:59:20",
       "date_last_activity": "2026-10-21 09:15:37",
       "last_modified": "2026-04-23 17:14:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/203"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/203",
+      "doi": null
     },
     {
       "id": 202,
@@ -392,7 +423,8 @@
       "date_submitted": "2025-08-19 10:12:48",
       "date_last_activity": "2025-08-19 10:12:55",
       "last_modified": "2025-08-19 10:12:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/202"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/202",
+      "doi": null
     },
     {
       "id": 201,
@@ -403,7 +435,8 @@
       "date_submitted": "2025-07-24 11:02:25",
       "date_last_activity": "2026-10-12 16:44:46",
       "last_modified": "2026-05-21 10:06:35",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/201"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/201",
+      "doi": null
     },
     {
       "id": 200,
@@ -414,7 +447,8 @@
       "date_submitted": "2025-07-23 17:56:09",
       "date_last_activity": "2026-10-30 15:38:06",
       "last_modified": "2026-04-23 16:55:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/200"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/200",
+      "doi": null
     },
     {
       "id": 199,
@@ -425,7 +459,8 @@
       "date_submitted": "2025-05-13 23:05:23",
       "date_last_activity": "2026-10-15 21:55:47",
       "last_modified": "2025-05-13 23:05:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/199"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/199",
+      "doi": "10.21423/jaawge-v5i3a199"
     },
     {
       "id": 198,
@@ -436,7 +471,8 @@
       "date_submitted": "2025-05-07 19:09:51",
       "date_last_activity": "2025-08-11 15:13:50",
       "last_modified": "2025-05-07 19:09:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/198"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/198",
+      "doi": null
     },
     {
       "id": 197,
@@ -447,7 +483,8 @@
       "date_submitted": "2025-04-08 15:17:53",
       "date_last_activity": "2026-05-21 11:49:34",
       "last_modified": "2026-02-16 11:41:55",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/197"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/197",
+      "doi": null
     },
     {
       "id": 196,
@@ -458,7 +495,8 @@
       "date_submitted": "2025-04-03 11:37:41",
       "date_last_activity": "2026-10-15 21:55:48",
       "last_modified": "2025-09-02 15:20:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/196"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/196",
+      "doi": "10.21423/jaawge-v5i3a196"
     },
     {
       "id": 195,
@@ -469,7 +507,8 @@
       "date_submitted": "2025-03-24 14:39:32",
       "date_last_activity": "2026-10-21 09:46:29",
       "last_modified": "2026-10-21 09:46:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/195"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/195",
+      "doi": null
     },
     {
       "id": 194,
@@ -480,7 +519,8 @@
       "date_submitted": "2025-03-18 12:12:39",
       "date_last_activity": "2026-10-15 21:55:48",
       "last_modified": "2025-03-18 12:12:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/194"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/194",
+      "doi": "10.21423/jaawge-v5i3a194"
     },
     {
       "id": 178,
@@ -491,7 +531,8 @@
       "date_submitted": "2025-03-05 16:57:17",
       "date_last_activity": "2025-03-05 16:57:21",
       "last_modified": "2025-03-05 16:57:17",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/178"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/178",
+      "doi": null
     },
     {
       "id": 192,
@@ -502,7 +543,8 @@
       "date_submitted": "2025-03-05 16:50:42",
       "date_last_activity": "2025-03-05 16:50:46",
       "last_modified": "2025-03-05 16:50:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/192"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/192",
+      "doi": null
     },
     {
       "id": 193,
@@ -513,7 +555,8 @@
       "date_submitted": "2025-02-12 15:25:53",
       "date_last_activity": "2025-04-22 22:00:29",
       "last_modified": "2025-02-12 15:25:53",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193",
+      "doi": "10.21423/jaawge-v5i1a193"
     },
     {
       "id": 191,
@@ -524,7 +567,8 @@
       "date_submitted": "2025-02-03 14:17:04",
       "date_last_activity": "2025-02-03 14:17:09",
       "last_modified": "2025-02-03 14:17:04",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/191"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/191",
+      "doi": null
     },
     {
       "id": 190,
@@ -535,7 +579,8 @@
       "date_submitted": "2025-02-03 11:13:54",
       "date_last_activity": "2025-02-03 11:14:01",
       "last_modified": "2025-02-03 11:13:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/190"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/190",
+      "doi": null
     },
     {
       "id": 189,
@@ -546,7 +591,8 @@
       "date_submitted": "2024-12-05 15:31:56",
       "date_last_activity": "2026-10-20 08:08:18",
       "last_modified": "2024-12-05 15:31:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/189"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/189",
+      "doi": "10.21423/jaawge-v5i3a189"
     },
     {
       "id": 188,
@@ -557,7 +603,8 @@
       "date_submitted": "2024-11-26 09:53:29",
       "date_last_activity": "2025-04-22 22:00:31",
       "last_modified": "2024-11-26 09:53:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/188"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/188",
+      "doi": "10.21423/jaawge-v5i1a188"
     },
     {
       "id": 187,
@@ -568,7 +615,8 @@
       "date_submitted": "2024-11-21 19:54:40",
       "date_last_activity": "2025-04-22 22:00:31",
       "last_modified": "2024-11-21 19:54:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/187"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/187",
+      "doi": "10.21423/jaawge-v5i1a187"
     },
     {
       "id": 186,
@@ -579,7 +627,8 @@
       "date_submitted": "2024-10-31 11:46:27",
       "date_last_activity": "2025-03-17 14:50:47",
       "last_modified": "2024-12-17 10:06:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/186"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/186",
+      "doi": null
     },
     {
       "id": 185,
@@ -590,7 +639,8 @@
       "date_submitted": "2024-10-30 10:34:15",
       "date_last_activity": "2024-10-31 10:02:38",
       "last_modified": "2024-10-30 10:34:15",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185",
+      "doi": "10.21423/jaawge-v4i2a185"
     },
     {
       "id": 184,
@@ -601,7 +651,8 @@
       "date_submitted": "2024-10-14 21:53:20",
       "date_last_activity": "2025-04-29 17:29:16",
       "last_modified": "2024-10-14 21:53:20",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/184"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/184",
+      "doi": "10.21423/jaawge-v5i1a184"
     },
     {
       "id": 183,
@@ -612,7 +663,8 @@
       "date_submitted": "2024-10-12 08:25:39",
       "date_last_activity": "2025-04-29 09:38:42",
       "last_modified": "2024-10-12 08:25:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/183"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/183",
+      "doi": "10.21423/jaawge-v5i1a183"
     },
     {
       "id": 182,
@@ -623,7 +675,8 @@
       "date_submitted": "2024-10-10 23:19:08",
       "date_last_activity": "2025-04-22 22:00:34",
       "last_modified": "2024-10-10 23:19:08",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182",
+      "doi": "10.21423/jaawge-v5i1a182"
     },
     {
       "id": 181,
@@ -634,7 +687,8 @@
       "date_submitted": "2024-10-08 11:10:12",
       "date_last_activity": "2025-04-22 22:00:35",
       "last_modified": "2024-10-08 11:10:12",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181",
+      "doi": "10.21423/jaawge-v5i1a181"
     },
     {
       "id": 99,
@@ -645,7 +699,8 @@
       "date_submitted": "2024-10-03 12:28:00",
       "date_last_activity": "2024-10-03 12:28:04",
       "last_modified": "2024-10-03 12:28:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/99"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/99",
+      "doi": null
     },
     {
       "id": 159,
@@ -656,7 +711,8 @@
       "date_submitted": "2024-10-03 12:21:46",
       "date_last_activity": "2024-10-03 12:21:50",
       "last_modified": "2024-10-03 12:21:46",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/159"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/159",
+      "doi": null
     },
     {
       "id": 164,
@@ -667,7 +723,8 @@
       "date_submitted": "2024-10-03 12:20:18",
       "date_last_activity": "2024-10-03 12:20:21",
       "last_modified": "2024-10-03 12:20:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/164"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/164",
+      "doi": null
     },
     {
       "id": 91,
@@ -678,7 +735,8 @@
       "date_submitted": "2024-10-03 12:18:03",
       "date_last_activity": "2024-10-03 12:18:07",
       "last_modified": "2024-10-03 12:18:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/91"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/91",
+      "doi": null
     },
     {
       "id": 179,
@@ -689,7 +747,8 @@
       "date_submitted": "2024-10-02 14:55:50",
       "date_last_activity": "2025-04-22 22:00:35",
       "last_modified": "2024-10-02 14:55:50",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/179"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/179",
+      "doi": "10.21423/jaawge-v5i1a179"
     },
     {
       "id": 177,
@@ -700,7 +759,8 @@
       "date_submitted": "2024-08-09 07:26:30",
       "date_last_activity": "2024-08-20 10:10:26",
       "last_modified": "2024-08-09 07:26:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/177"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/177",
+      "doi": null
     },
     {
       "id": 175,
@@ -711,7 +771,8 @@
       "date_submitted": "2024-07-11 09:54:31",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2024-07-11 09:54:31",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/175"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/175",
+      "doi": "10.21423/jaawge-v5i2a175"
     },
     {
       "id": 174,
@@ -722,7 +783,8 @@
       "date_submitted": "2024-06-25 18:29:35",
       "date_last_activity": "2024-06-25 18:29:40",
       "last_modified": "2024-06-25 18:29:35",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/174"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/174",
+      "doi": null
     },
     {
       "id": 173,
@@ -733,7 +795,8 @@
       "date_submitted": "2024-05-23 02:22:08",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2024-06-05 21:00:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/173"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/173",
+      "doi": "10.21423/jaawge-v5i2a173"
     },
     {
       "id": 172,
@@ -744,7 +807,8 @@
       "date_submitted": "2024-05-14 15:21:44",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2024-08-15 10:52:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/172"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/172",
+      "doi": "10.21423/jaawge-v5i2a172"
     },
     {
       "id": 171,
@@ -755,7 +819,8 @@
       "date_submitted": "2024-04-04 16:38:42",
       "date_last_activity": "2024-05-05 21:20:31",
       "last_modified": "2024-04-04 16:38:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/171"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/171",
+      "doi": null
     },
     {
       "id": 170,
@@ -766,7 +831,8 @@
       "date_submitted": "2024-04-03 19:07:01",
       "date_last_activity": "2024-08-15 11:04:23",
       "last_modified": "2024-08-15 11:04:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/170"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/170",
+      "doi": null
     },
     {
       "id": 169,
@@ -777,7 +843,8 @@
       "date_submitted": "2024-03-19 22:37:48",
       "date_last_activity": "2024-05-05 21:23:20",
       "last_modified": "2024-03-19 22:37:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/169"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/169",
+      "doi": null
     },
     {
       "id": 168,
@@ -788,7 +855,8 @@
       "date_submitted": "2024-03-12 18:43:34",
       "date_last_activity": "2025-12-31 15:15:37",
       "last_modified": "2025-01-15 14:29:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/168"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/168",
+      "doi": "10.21423/jaawge-v5i2a168"
     },
     {
       "id": 167,
@@ -799,7 +867,8 @@
       "date_submitted": "2024-02-22 22:14:54",
       "date_last_activity": "2024-03-28 19:10:51",
       "last_modified": "2024-02-22 22:14:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167",
+      "doi": "10.21423/jaawge-v3i2a167"
     },
     {
       "id": 166,
@@ -810,7 +879,8 @@
       "date_submitted": "2024-02-16 05:44:45",
       "date_last_activity": "2026-01-20 17:36:17",
       "last_modified": "2026-01-20 17:36:17",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/166"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/166",
+      "doi": null
     },
     {
       "id": 165,
@@ -821,7 +891,8 @@
       "date_submitted": "2024-02-15 18:56:29",
       "date_last_activity": "2024-03-28 19:10:51",
       "last_modified": "2024-02-15 18:56:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165",
+      "doi": "10.21423/jaawge-v3i2a165"
     },
     {
       "id": 163,
@@ -832,7 +903,8 @@
       "date_submitted": "2024-02-14 16:28:22",
       "date_last_activity": "2024-03-14 14:09:27",
       "last_modified": "2024-02-14 16:28:22",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/163"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/163",
+      "doi": null
     },
     {
       "id": 162,
@@ -843,7 +915,8 @@
       "date_submitted": "2023-12-28 14:37:02",
       "date_last_activity": "2025-01-15 12:07:02",
       "last_modified": "2024-03-28 21:34:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/162"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/162",
+      "doi": null
     },
     {
       "id": 160,
@@ -854,7 +927,8 @@
       "date_submitted": "2023-12-05 02:46:44",
       "date_last_activity": "2024-02-06 23:10:56",
       "last_modified": "2023-12-05 02:46:44",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/160"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/160",
+      "doi": null
     },
     {
       "id": 158,
@@ -865,7 +939,8 @@
       "date_submitted": "2023-11-03 00:07:18",
       "date_last_activity": "2025-12-31 15:15:38",
       "last_modified": "2024-02-23 20:15:07",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158",
+      "doi": "10.21423/jaawge-v5i2a158"
     },
     {
       "id": 157,
@@ -876,7 +951,8 @@
       "date_submitted": "2023-10-31 02:35:55",
       "date_last_activity": "2026-10-15 21:55:49",
       "last_modified": "2024-10-28 10:37:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/157"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/157",
+      "doi": "10.21423/jaawge-v5i3a157"
     },
     {
       "id": 156,
@@ -887,7 +963,8 @@
       "date_submitted": "2023-10-12 15:17:32",
       "date_last_activity": "2026-01-09 10:37:47",
       "last_modified": "2024-02-05 15:55:50",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156",
+      "doi": "10.21423/jaawge-v5i2a156"
     },
     {
       "id": 155,
@@ -898,7 +975,8 @@
       "date_submitted": "2023-10-06 21:02:00",
       "date_last_activity": "2024-09-30 17:17:56",
       "last_modified": "2023-10-06 21:02:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/155"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/155",
+      "doi": "10.21423/jaawge-v3i1a155"
     },
     {
       "id": 154,
@@ -909,7 +987,8 @@
       "date_submitted": "2023-10-05 19:27:56",
       "date_last_activity": "2024-03-28 19:10:54",
       "last_modified": "2023-10-05 19:27:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154",
+      "doi": "10.21423/jaawge-v3i1a154"
     },
     {
       "id": 152,
@@ -920,7 +999,8 @@
       "date_submitted": "2023-10-05 14:33:23",
       "date_last_activity": "2024-03-28 19:10:55",
       "last_modified": "2023-10-05 14:33:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152",
+      "doi": "10.21423/jaawge-v3i1a152"
     },
     {
       "id": 153,
@@ -931,7 +1011,8 @@
       "date_submitted": "2023-10-05 12:59:04",
       "date_last_activity": "2024-03-28 19:10:56",
       "last_modified": "2023-10-05 12:59:04",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153",
+      "doi": "10.21423/jaawge-v3i1a153"
     },
     {
       "id": 151,
@@ -942,7 +1023,8 @@
       "date_submitted": "2023-10-04 21:43:44",
       "date_last_activity": "2024-03-28 19:10:56",
       "last_modified": "2023-10-04 21:43:44",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/151"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/151",
+      "doi": "10.21423/jaawge-v3i2a151"
     },
     {
       "id": 150,
@@ -953,7 +1035,8 @@
       "date_submitted": "2023-10-04 08:17:21",
       "date_last_activity": "2024-03-11 19:04:09",
       "last_modified": "2023-10-04 08:17:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/150"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/150",
+      "doi": null
     },
     {
       "id": 149,
@@ -964,7 +1047,8 @@
       "date_submitted": "2023-09-26 17:33:51",
       "date_last_activity": "2025-01-15 12:20:42",
       "last_modified": "2024-10-28 11:38:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/149"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/149",
+      "doi": null
     },
     {
       "id": 148,
@@ -975,7 +1059,8 @@
       "date_submitted": "2023-09-22 18:11:38",
       "date_last_activity": "2025-06-04 10:01:05",
       "last_modified": "2023-09-22 18:11:38",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/148"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/148",
+      "doi": "10.21423/jaawge-v3i1a148"
     },
     {
       "id": 147,
@@ -986,7 +1071,8 @@
       "date_submitted": "2023-09-20 19:41:54",
       "date_last_activity": "2024-03-12 19:04:53",
       "last_modified": "2023-09-20 19:41:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/147"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/147",
+      "doi": "10.21423/jaawge-v3i1a147"
     },
     {
       "id": 146,
@@ -997,7 +1083,8 @@
       "date_submitted": "2023-09-14 20:32:57",
       "date_last_activity": "2024-03-12 19:04:54",
       "last_modified": "2023-09-14 20:32:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/146"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/146",
+      "doi": "10.21423/jaawge-v3i1a146"
     },
     {
       "id": 145,
@@ -1008,7 +1095,8 @@
       "date_submitted": "2023-09-14 06:50:09",
       "date_last_activity": "2024-03-11 18:59:31",
       "last_modified": "2023-09-14 06:50:09",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/145"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/145",
+      "doi": null
     },
     {
       "id": 144,
@@ -1019,7 +1107,8 @@
       "date_submitted": "2023-09-13 16:11:51",
       "date_last_activity": "2024-03-12 19:04:56",
       "last_modified": "2023-09-13 16:11:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/144"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/144",
+      "doi": "10.21423/jaawge-v3i1a144"
     },
     {
       "id": 143,
@@ -1030,7 +1119,8 @@
       "date_submitted": "2023-09-06 20:13:29",
       "date_last_activity": "2024-03-12 19:05:06",
       "last_modified": "2023-09-06 20:13:29",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/143"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/143",
+      "doi": "10.21423/jaawge-v3i1a143"
     },
     {
       "id": 142,
@@ -1041,7 +1131,8 @@
       "date_submitted": "2023-09-06 19:26:39",
       "date_last_activity": "2024-03-12 19:05:08",
       "last_modified": "2023-09-06 19:26:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142",
+      "doi": "10.21423/jaawge-v3i1a142"
     },
     {
       "id": 141,
@@ -1052,7 +1143,8 @@
       "date_submitted": "2023-09-06 16:28:39",
       "date_last_activity": "2024-03-12 19:05:10",
       "last_modified": "2023-09-06 16:28:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141",
+      "doi": "10.21423/jaawge-v3i1a141"
     },
     {
       "id": 139,
@@ -1063,7 +1155,8 @@
       "date_submitted": "2023-08-18 14:21:56",
       "date_last_activity": "2024-06-07 16:11:09",
       "last_modified": "2024-02-23 18:48:33",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/139"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/139",
+      "doi": null
     },
     {
       "id": 138,
@@ -1074,7 +1167,8 @@
       "date_submitted": "2023-08-16 19:28:19",
       "date_last_activity": "2026-02-16 18:48:36",
       "last_modified": "2024-02-23 18:45:28",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/138"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/138",
+      "doi": null
     },
     {
       "id": 137,
@@ -1085,7 +1179,8 @@
       "date_submitted": "2023-07-28 02:25:56",
       "date_last_activity": "2023-11-08 18:13:32",
       "last_modified": "2023-07-28 02:25:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/137"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/137",
+      "doi": "10.21423/jaawge-v2i3a137"
     },
     {
       "id": 136,
@@ -1096,7 +1191,8 @@
       "date_submitted": "2023-07-11 18:54:57",
       "date_last_activity": "2023-07-12 15:38:00",
       "last_modified": "2023-07-11 18:54:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/136"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/136",
+      "doi": null
     },
     {
       "id": 135,
@@ -1107,7 +1203,8 @@
       "date_submitted": "2023-07-09 14:19:41",
       "date_last_activity": "2025-03-05 16:22:18",
       "last_modified": "2024-07-15 13:20:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/135"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/135",
+      "doi": null
     },
     {
       "id": 134,
@@ -1118,7 +1215,8 @@
       "date_submitted": "2023-07-04 16:35:11",
       "date_last_activity": "2024-10-03 09:59:58",
       "last_modified": "2024-02-06 23:20:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/134"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/134",
+      "doi": null
     },
     {
       "id": 133,
@@ -1129,7 +1227,8 @@
       "date_submitted": "2023-06-13 17:31:30",
       "date_last_activity": "2024-05-14 01:41:57",
       "last_modified": "2024-05-14 00:07:37",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/133"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/133",
+      "doi": null
     },
     {
       "id": 132,
@@ -1140,7 +1239,8 @@
       "date_submitted": "2023-05-28 21:46:07",
       "date_last_activity": "2024-05-14 18:21:30",
       "last_modified": "2024-02-23 19:25:01",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/132"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/132",
+      "doi": null
     },
     {
       "id": 130,
@@ -1151,7 +1251,8 @@
       "date_submitted": "2023-04-02 20:02:00",
       "date_last_activity": "2024-10-31 10:02:39",
       "last_modified": "2024-01-20 01:49:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130",
+      "doi": "10.21423/jaawge-v4i2a130"
     },
     {
       "id": 129,
@@ -1162,7 +1263,8 @@
       "date_submitted": "2023-03-01 04:34:43",
       "date_last_activity": "2024-10-31 10:02:40",
       "last_modified": "2024-05-08 16:31:43",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129",
+      "doi": "10.21423/jaawge-v4i2a129"
     },
     {
       "id": 128,
@@ -1173,7 +1275,8 @@
       "date_submitted": "2023-02-10 19:32:35",
       "date_last_activity": "2024-02-07 19:45:16",
       "last_modified": "2024-02-07 19:42:45",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/128"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/128",
+      "doi": null
     },
     {
       "id": 127,
@@ -1184,7 +1287,8 @@
       "date_submitted": "2023-01-02 12:39:26",
       "date_last_activity": "2024-01-20 01:47:32",
       "last_modified": "2024-01-20 01:16:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/127"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/127",
+      "doi": null
     },
     {
       "id": 126,
@@ -1195,7 +1299,8 @@
       "date_submitted": "2022-12-14 02:37:54",
       "date_last_activity": "2023-01-24 22:47:02",
       "last_modified": "2022-12-14 02:37:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/126"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/126",
+      "doi": null
     },
     {
       "id": 125,
@@ -1206,7 +1311,8 @@
       "date_submitted": "2022-11-17 22:05:25",
       "date_last_activity": "2022-11-23 01:09:08",
       "last_modified": "2022-11-17 22:05:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/125"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/125",
+      "doi": "10.21423/jaawge-v2i2a125"
     },
     {
       "id": 124,
@@ -1217,7 +1323,8 @@
       "date_submitted": "2022-10-14 19:30:14",
       "date_last_activity": "2024-05-13 15:59:08",
       "last_modified": "2023-10-27 19:13:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/124"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/124",
+      "doi": null
     },
     {
       "id": 122,
@@ -1228,7 +1335,8 @@
       "date_submitted": "2022-09-20 15:05:53",
       "date_last_activity": "2024-05-14 01:04:42",
       "last_modified": "2024-01-19 23:36:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/122"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/122",
+      "doi": null
     },
     {
       "id": 123,
@@ -1239,7 +1347,8 @@
       "date_submitted": "2022-09-17 20:23:21",
       "date_last_activity": "2022-11-08 18:10:02",
       "last_modified": "2022-09-17 20:23:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/123"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/123",
+      "doi": null
     },
     {
       "id": 121,
@@ -1250,7 +1359,8 @@
       "date_submitted": "2022-08-31 22:17:28",
       "date_last_activity": "2022-11-23 01:09:09",
       "last_modified": "2022-08-31 22:17:28",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/121"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/121",
+      "doi": "10.21423/jaawge-v2i2a121"
     },
     {
       "id": 120,
@@ -1261,7 +1371,8 @@
       "date_submitted": "2022-08-31 15:07:45",
       "date_last_activity": "2024-10-31 10:02:41",
       "last_modified": "2023-12-30 17:31:26",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/120"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/120",
+      "doi": "10.21423/jaawge-v4i2a120"
     },
     {
       "id": 118,
@@ -1272,7 +1383,8 @@
       "date_submitted": "2022-08-23 07:51:05",
       "date_last_activity": "2022-11-23 01:09:15",
       "last_modified": "2022-08-23 07:51:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/118"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/118",
+      "doi": "10.21423/jaawge-v2i2a118"
     },
     {
       "id": 117,
@@ -1283,7 +1395,8 @@
       "date_submitted": "2022-08-22 17:34:06",
       "date_last_activity": "2022-11-23 01:09:20",
       "last_modified": "2022-08-22 17:34:06",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/117"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/117",
+      "doi": "10.21423/jaawge-v2i2a117"
     },
     {
       "id": 116,
@@ -1294,7 +1407,8 @@
       "date_submitted": "2022-08-22 15:33:58",
       "date_last_activity": "2022-11-23 01:09:23",
       "last_modified": "2022-08-22 15:33:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/116"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/116",
+      "doi": "10.21423/jaawge-v2i2a116"
     },
     {
       "id": 115,
@@ -1305,7 +1419,8 @@
       "date_submitted": "2022-08-22 14:39:00",
       "date_last_activity": "2022-11-23 01:09:24",
       "last_modified": "2022-08-22 14:39:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/115"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/115",
+      "doi": "10.21423/jaawge-v2i2a115"
     },
     {
       "id": 114,
@@ -1316,7 +1431,8 @@
       "date_submitted": "2022-08-22 05:51:13",
       "date_last_activity": "2022-11-23 01:09:26",
       "last_modified": "2022-08-22 05:51:13",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/114"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/114",
+      "doi": "10.21423/jaawge-v2i2a114"
     },
     {
       "id": 113,
@@ -1327,7 +1443,8 @@
       "date_submitted": "2022-08-17 03:04:01",
       "date_last_activity": "2022-11-23 01:09:29",
       "last_modified": "2022-08-17 03:04:01",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113",
+      "doi": "10.21423/jaawge-v2i2a113"
     },
     {
       "id": 112,
@@ -1338,7 +1455,8 @@
       "date_submitted": "2022-06-16 23:17:01",
       "date_last_activity": "2024-10-31 10:02:42",
       "last_modified": "2022-08-30 20:05:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112",
+      "doi": "10.21423/jaawge-v4i2a112"
     },
     {
       "id": 110,
@@ -1349,7 +1467,8 @@
       "date_submitted": "2022-06-02 11:53:37",
       "date_last_activity": "2023-12-12 22:27:52",
       "last_modified": "2022-08-30 20:01:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/110"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/110",
+      "doi": null
     },
     {
       "id": 109,
@@ -1360,7 +1479,8 @@
       "date_submitted": "2022-06-01 12:58:06",
       "date_last_activity": "2024-05-13 16:01:06",
       "last_modified": "2022-11-08 16:35:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/109"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/109",
+      "doi": null
     },
     {
       "id": 108,
@@ -1371,7 +1491,8 @@
       "date_submitted": "2022-05-31 05:17:47",
       "date_last_activity": "2022-05-31 16:06:52",
       "last_modified": "2022-05-31 05:17:47",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108",
+      "doi": "10.21423/jaawge-v2i1a108"
     },
     {
       "id": 106,
@@ -1382,7 +1503,8 @@
       "date_submitted": "2022-05-04 20:28:32",
       "date_last_activity": "2024-05-28 16:55:21",
       "last_modified": "2022-11-08 16:35:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/106"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/106",
+      "doi": null
     },
     {
       "id": 105,
@@ -1393,7 +1515,8 @@
       "date_submitted": "2022-04-22 19:17:20",
       "date_last_activity": "2024-01-19 23:24:16",
       "last_modified": "2024-01-19 23:20:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/105"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/105",
+      "doi": null
     },
     {
       "id": 104,
@@ -1404,7 +1527,8 @@
       "date_submitted": "2022-04-16 23:19:46",
       "date_last_activity": "2023-07-12 15:38:02",
       "last_modified": "2022-11-08 16:31:20",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104",
+      "doi": "10.21423/jaawge-v2i3a104"
     },
     {
       "id": 103,
@@ -1415,7 +1539,8 @@
       "date_submitted": "2022-04-16 04:28:50",
       "date_last_activity": "2024-10-03 10:08:36",
       "last_modified": "2024-01-19 19:14:09",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/103"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/103",
+      "doi": null
     },
     {
       "id": 102,
@@ -1426,7 +1551,8 @@
       "date_submitted": "2022-04-16 01:39:19",
       "date_last_activity": "2024-01-19 19:10:35",
       "last_modified": "2024-01-19 18:58:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/102"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/102",
+      "doi": null
     },
     {
       "id": 101,
@@ -1437,7 +1563,8 @@
       "date_submitted": "2022-02-03 18:22:40",
       "date_last_activity": "2023-10-05 15:43:52",
       "last_modified": "2023-09-29 17:14:56",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/101"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/101",
+      "doi": null
     },
     {
       "id": 97,
@@ -1448,7 +1575,8 @@
       "date_submitted": "2021-12-13 16:11:41",
       "date_last_activity": "2021-12-28 18:32:04",
       "last_modified": "2021-12-13 16:11:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97",
+      "doi": "10.21423/jaawge-v1i3a97"
     },
     {
       "id": 98,
@@ -1459,7 +1587,8 @@
       "date_submitted": "2021-12-08 12:48:13",
       "date_last_activity": "2023-06-30 02:03:30",
       "last_modified": "2021-12-08 12:48:13",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/98"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/98",
+      "doi": null
     },
     {
       "id": 96,
@@ -1470,7 +1599,8 @@
       "date_submitted": "2021-09-17 16:46:54",
       "date_last_activity": "2021-12-28 18:22:17",
       "last_modified": "2021-09-17 16:46:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/96"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/96",
+      "doi": null
     },
     {
       "id": 95,
@@ -1481,7 +1611,8 @@
       "date_submitted": "2021-09-14 17:02:05",
       "date_last_activity": "2023-07-12 15:38:03",
       "last_modified": "2021-10-12 16:12:00",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/95"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/95",
+      "doi": "10.21423/jaawge-v2i3a95"
     },
     {
       "id": 93,
@@ -1492,7 +1623,8 @@
       "date_submitted": "2021-08-12 20:59:05",
       "date_last_activity": "2021-08-18 01:56:16",
       "last_modified": "2021-08-12 20:59:05",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93",
+      "doi": "10.21423/jaawge-v1i2a93"
     },
     {
       "id": 92,
@@ -1503,7 +1635,8 @@
       "date_submitted": "2021-08-09 01:00:26",
       "date_last_activity": "2024-10-03 10:18:03",
       "last_modified": "2022-04-13 20:45:08",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/92"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/92",
+      "doi": "10.21423/jaawge-v3i1a92"
     },
     {
       "id": 89,
@@ -1514,7 +1647,8 @@
       "date_submitted": "2021-04-13 19:51:19",
       "date_last_activity": "2021-08-18 01:56:18",
       "last_modified": "2021-04-13 19:51:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89",
+      "doi": "10.21423/jaawge-v1i2a89"
     },
     {
       "id": 88,
@@ -1525,7 +1659,8 @@
       "date_submitted": "2021-04-12 13:15:03",
       "date_last_activity": "2021-08-18 01:56:18",
       "last_modified": "2021-04-12 13:15:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/88"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/88",
+      "doi": "10.21423/jaawge-v1i2a88"
     },
     {
       "id": 87,
@@ -1536,7 +1671,8 @@
       "date_submitted": "2021-04-08 16:50:45",
       "date_last_activity": "2021-08-18 01:56:19",
       "last_modified": "2021-04-08 16:50:45",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/87"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/87",
+      "doi": "10.21423/jaawge-v1i2a87"
     },
     {
       "id": 86,
@@ -1547,7 +1683,8 @@
       "date_submitted": "2021-04-07 20:36:41",
       "date_last_activity": "2021-08-18 01:56:20",
       "last_modified": "2021-04-07 20:36:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/86"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/86",
+      "doi": "10.21423/jaawge-v1i2a86"
     },
     {
       "id": 85,
@@ -1558,7 +1695,8 @@
       "date_submitted": "2021-04-07 19:00:48",
       "date_last_activity": "2021-08-18 01:56:21",
       "last_modified": "2021-04-07 19:00:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/85"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/85",
+      "doi": "10.21423/jaawge-v1i2a85"
     },
     {
       "id": 83,
@@ -1569,7 +1707,8 @@
       "date_submitted": "2021-03-01 16:49:24",
       "date_last_activity": "2021-03-09 15:45:29",
       "last_modified": "2021-03-01 16:49:24",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83",
+      "doi": "10.21423/jaawge-v1i1a83"
     },
     {
       "id": 82,
@@ -1580,7 +1719,8 @@
       "date_submitted": "2021-01-12 02:28:15",
       "date_last_activity": "2021-01-27 23:28:23",
       "last_modified": "2021-01-12 02:28:15",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/82"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/82",
+      "doi": null
     },
     {
       "id": 81,
@@ -1591,7 +1731,8 @@
       "date_submitted": "2020-11-09 17:53:50",
       "date_last_activity": "2023-11-08 18:20:32",
       "last_modified": "2021-01-16 00:59:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/81"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/81",
+      "doi": "10.21423/jaawge-v2i3a81"
     },
     {
       "id": 80,
@@ -1602,7 +1743,8 @@
       "date_submitted": "2020-09-15 04:02:10",
       "date_last_activity": "2022-04-13 22:24:41",
       "last_modified": "2021-06-14 18:08:21",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/80"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/80",
+      "doi": null
     },
     {
       "id": 79,
@@ -1613,7 +1755,8 @@
       "date_submitted": "2020-04-10 20:54:10",
       "date_last_activity": "2022-10-26 19:21:38",
       "last_modified": "2021-04-21 15:43:42",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/79"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/79",
+      "doi": null
     },
     {
       "id": 78,
@@ -1624,7 +1767,8 @@
       "date_submitted": "2020-02-10 19:37:19",
       "date_last_activity": "2022-05-31 16:06:54",
       "last_modified": "2020-04-30 17:44:47",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/78"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/78",
+      "doi": "10.21423/jaawge-v2i1a78"
     },
     {
       "id": 77,
@@ -1635,7 +1779,8 @@
       "date_submitted": "2020-02-09 15:47:35",
       "date_last_activity": "2021-03-16 21:15:45",
       "last_modified": "2020-02-24 17:16:13",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/77"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/77",
+      "doi": null
     },
     {
       "id": 76,
@@ -1646,7 +1791,8 @@
       "date_submitted": "2020-01-18 03:17:00",
       "date_last_activity": "2021-01-16 18:18:05",
       "last_modified": "2020-05-06 19:11:15",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/76"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/76",
+      "doi": null
     },
     {
       "id": 74,
@@ -1657,7 +1803,8 @@
       "date_submitted": "2019-11-05 17:23:29",
       "date_last_activity": "2019-11-05 18:41:26",
       "last_modified": "2019-11-05 18:41:26",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/74"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/74",
+      "doi": null
     },
     {
       "id": 73,
@@ -1668,7 +1815,8 @@
       "date_submitted": "2019-09-18 17:25:36",
       "date_last_activity": "2021-03-16 17:03:00",
       "last_modified": "2020-08-28 15:43:46",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/73"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/73",
+      "doi": "10.21423/jaawge-v1i1a73"
     },
     {
       "id": 72,
@@ -1679,7 +1827,8 @@
       "date_submitted": "2019-08-26 15:47:55",
       "date_last_activity": "2021-01-27 17:15:32",
       "last_modified": "2020-08-14 23:43:22",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/72"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/72",
+      "doi": null
     },
     {
       "id": 71,
@@ -1690,7 +1839,8 @@
       "date_submitted": "2019-08-23 16:14:33",
       "date_last_activity": "2021-03-16 22:18:56",
       "last_modified": "2020-09-27 16:18:24",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/71"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/71",
+      "doi": null
     },
     {
       "id": 70,
@@ -1701,7 +1851,8 @@
       "date_submitted": "2019-08-07 18:07:31",
       "date_last_activity": "2021-12-28 18:32:05",
       "last_modified": "2020-05-06 19:38:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/70"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/70",
+      "doi": "10.21423/jaawge-v1i3a70"
     },
     {
       "id": 69,
@@ -1712,7 +1863,8 @@
       "date_submitted": "2019-07-20 02:43:03",
       "date_last_activity": "2021-12-28 18:32:06",
       "last_modified": "2020-07-15 14:55:58",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69",
+      "doi": "10.21423/jaawge-v1i3a69"
     },
     {
       "id": 68,
@@ -1723,7 +1875,8 @@
       "date_submitted": "2019-07-16 20:38:28",
       "date_last_activity": "2019-10-12 14:37:27",
       "last_modified": "2019-10-12 14:37:27",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/68"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/68",
+      "doi": null
     },
     {
       "id": 65,
@@ -1734,7 +1887,8 @@
       "date_submitted": "2019-05-16 16:04:56",
       "date_last_activity": "2021-01-27 18:49:47",
       "last_modified": "2020-03-02 16:44:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/65"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/65",
+      "doi": null
     },
     {
       "id": 64,
@@ -1745,7 +1899,8 @@
       "date_submitted": "2019-05-16 12:51:43",
       "date_last_activity": "2019-11-05 18:14:59",
       "last_modified": "2019-11-05 18:14:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/64"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/64",
+      "doi": null
     },
     {
       "id": 63,
@@ -1756,7 +1911,8 @@
       "date_submitted": "2019-05-16 12:22:04",
       "date_last_activity": "2020-03-02 21:28:18",
       "last_modified": "2020-03-02 21:28:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/63"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/63",
+      "doi": null
     },
     {
       "id": 62,
@@ -1767,7 +1923,8 @@
       "date_submitted": "2019-05-16 09:07:52",
       "date_last_activity": "2019-11-05 18:17:54",
       "last_modified": "2019-11-05 18:17:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/62"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/62",
+      "doi": null
     },
     {
       "id": 60,
@@ -1778,7 +1935,8 @@
       "date_submitted": "2019-05-16 06:37:22",
       "date_last_activity": "2020-09-27 16:21:11",
       "last_modified": "2020-09-27 16:21:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/60"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/60",
+      "doi": null
     },
     {
       "id": 43,
@@ -1789,7 +1947,8 @@
       "date_submitted": "2019-05-16 04:35:40",
       "date_last_activity": "2022-05-31 16:06:55",
       "last_modified": "2021-03-22 23:30:23",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/43"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/43",
+      "doi": "10.21423/jaawge-v2i1a43"
     },
     {
       "id": 59,
@@ -1800,7 +1959,8 @@
       "date_submitted": "2019-05-16 04:33:56",
       "date_last_activity": "2019-11-05 18:19:54",
       "last_modified": "2019-11-05 18:19:54",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/59"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/59",
+      "doi": null
     },
     {
       "id": 55,
@@ -1811,7 +1971,8 @@
       "date_submitted": "2019-05-16 04:02:12",
       "date_last_activity": "2021-03-16 21:18:09",
       "last_modified": "2021-03-16 21:17:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/55"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/55",
+      "doi": null
     },
     {
       "id": 51,
@@ -1822,7 +1983,8 @@
       "date_submitted": "2019-05-16 03:54:48",
       "date_last_activity": "2021-12-28 18:32:06",
       "last_modified": "2020-05-06 19:41:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/51"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/51",
+      "doi": "10.21423/jaawge-v1i3a51"
     },
     {
       "id": 58,
@@ -1833,7 +1995,8 @@
       "date_submitted": "2019-05-16 03:49:49",
       "date_last_activity": "2021-01-27 21:11:50",
       "last_modified": "2020-08-28 15:56:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/58"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/58",
+      "doi": null
     },
     {
       "id": 56,
@@ -1844,7 +2007,8 @@
       "date_submitted": "2019-05-16 03:48:15",
       "date_last_activity": "2021-03-22 16:38:54",
       "last_modified": "2020-05-02 16:03:17",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/56"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/56",
+      "doi": null
     },
     {
       "id": 54,
@@ -1855,7 +2019,8 @@
       "date_submitted": "2019-05-16 03:20:30",
       "date_last_activity": "2022-01-23 23:35:35",
       "last_modified": "2021-03-01 22:48:51",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/54"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/54",
+      "doi": "10.21423/jaawge-v1i3a54"
     },
     {
       "id": 53,
@@ -1866,7 +2031,8 @@
       "date_submitted": "2019-05-16 02:55:26",
       "date_last_activity": "2019-11-05 18:21:37",
       "last_modified": "2019-11-05 18:21:37",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/53"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/53",
+      "doi": null
     },
     {
       "id": 49,
@@ -1877,7 +2043,8 @@
       "date_submitted": "2019-05-16 02:27:49",
       "date_last_activity": "2021-03-16 21:13:14",
       "last_modified": "2020-05-06 19:13:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/49"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/49",
+      "doi": null
     },
     {
       "id": 47,
@@ -1888,7 +2055,8 @@
       "date_submitted": "2019-05-16 02:05:24",
       "date_last_activity": "2019-11-26 04:53:57",
       "last_modified": "2019-11-26 04:53:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/47"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/47",
+      "doi": null
     },
     {
       "id": 46,
@@ -1899,7 +2067,8 @@
       "date_submitted": "2019-05-16 00:48:27",
       "date_last_activity": "2019-11-26 04:34:41",
       "last_modified": "2019-11-26 04:34:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/46"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/46",
+      "doi": null
     },
     {
       "id": 30,
@@ -1910,7 +2079,8 @@
       "date_submitted": "2019-05-16 00:41:00",
       "date_last_activity": "2021-03-16 16:54:42",
       "last_modified": "2020-08-28 17:25:02",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/30"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/30",
+      "doi": "10.21423/jaawge-v1i1a30"
     },
     {
       "id": 44,
@@ -1921,7 +2091,8 @@
       "date_submitted": "2019-05-16 00:20:38",
       "date_last_activity": "2019-10-26 14:36:24",
       "last_modified": "2019-10-26 14:36:24",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/44"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/44",
+      "doi": null
     },
     {
       "id": 45,
@@ -1932,7 +2103,8 @@
       "date_submitted": "2019-05-15 23:17:25",
       "date_last_activity": "2019-11-16 15:59:43",
       "last_modified": "2019-11-16 15:59:43",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/45"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/45",
+      "doi": null
     },
     {
       "id": 23,
@@ -1943,7 +2115,8 @@
       "date_submitted": "2019-05-15 23:12:30",
       "date_last_activity": "2021-01-29 15:07:12",
       "last_modified": "2020-11-14 21:02:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/23"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/23",
+      "doi": null
     },
     {
       "id": 42,
@@ -1954,7 +2127,8 @@
       "date_submitted": "2019-05-15 21:27:20",
       "date_last_activity": "2019-11-05 18:24:55",
       "last_modified": "2019-11-05 18:24:55",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/42"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/42",
+      "doi": null
     },
     {
       "id": 41,
@@ -1965,7 +2139,8 @@
       "date_submitted": "2019-05-15 19:56:00",
       "date_last_activity": "2021-12-28 18:32:07",
       "last_modified": "2021-07-15 14:52:57",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/41"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/41",
+      "doi": "10.21423/jaawge-v1i3a41"
     },
     {
       "id": 29,
@@ -1976,7 +2151,8 @@
       "date_submitted": "2019-05-15 19:35:07",
       "date_last_activity": "2019-11-05 18:27:07",
       "last_modified": "2019-11-05 18:27:07",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/29"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/29",
+      "doi": null
     },
     {
       "id": 40,
@@ -1987,7 +2163,8 @@
       "date_submitted": "2019-05-15 19:17:59",
       "date_last_activity": "2019-11-26 05:13:36",
       "last_modified": "2019-11-26 05:13:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/40"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/40",
+      "doi": null
     },
     {
       "id": 39,
@@ -1998,7 +2175,8 @@
       "date_submitted": "2019-05-15 19:13:56",
       "date_last_activity": "2019-11-05 18:30:36",
       "last_modified": "2019-11-05 18:30:36",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/39"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/39",
+      "doi": null
     },
     {
       "id": 38,
@@ -2009,7 +2187,8 @@
       "date_submitted": "2019-05-15 18:16:40",
       "date_last_activity": "2022-05-31 16:06:55",
       "last_modified": "2020-08-28 17:17:18",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/38"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/38",
+      "doi": "10.21423/jaawge-v2i1a38"
     },
     {
       "id": 37,
@@ -2020,7 +2199,8 @@
       "date_submitted": "2019-05-15 18:08:23",
       "date_last_activity": "2022-05-31 16:06:55",
       "last_modified": "2020-05-06 18:47:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37",
+      "doi": "10.21423/jaawge-v2i1a37"
     },
     {
       "id": 36,
@@ -2031,7 +2211,8 @@
       "date_submitted": "2019-05-15 17:48:39",
       "date_last_activity": "2022-05-31 18:17:09",
       "last_modified": "2020-05-06 18:24:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/36"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/36",
+      "doi": "10.21423/jaawge-v2i1a36"
     },
     {
       "id": 35,
@@ -2042,7 +2223,8 @@
       "date_submitted": "2019-05-15 15:48:07",
       "date_last_activity": "2019-11-05 18:35:53",
       "last_modified": "2019-11-05 18:35:53",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/35"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/35",
+      "doi": null
     },
     {
       "id": 28,
@@ -2053,7 +2235,8 @@
       "date_submitted": "2019-05-15 14:29:34",
       "date_last_activity": "2021-03-25 15:53:57",
       "last_modified": "2020-08-28 17:22:49",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28",
+      "doi": "10.21423/jaawge-v1i1a28"
     },
     {
       "id": 22,
@@ -2064,7 +2247,8 @@
       "date_submitted": "2019-05-15 13:55:52",
       "date_last_activity": "2019-11-05 18:38:39",
       "last_modified": "2019-11-05 18:38:39",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/22"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/22",
+      "doi": null
     },
     {
       "id": 34,
@@ -2075,7 +2259,8 @@
       "date_submitted": "2019-05-15 13:54:08",
       "date_last_activity": "2019-11-05 18:41:11",
       "last_modified": "2019-11-05 18:41:11",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/34"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/34",
+      "doi": null
     },
     {
       "id": 32,
@@ -2086,7 +2271,8 @@
       "date_submitted": "2019-05-15 01:48:54",
       "date_last_activity": "2025-05-20 15:36:03",
       "last_modified": "2025-05-20 15:36:03",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/32"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/32",
+      "doi": null
     },
     {
       "id": 33,
@@ -2097,7 +2283,8 @@
       "date_submitted": "2019-05-15 01:35:17",
       "date_last_activity": "2021-12-28 18:32:08",
       "last_modified": "2020-05-02 16:59:48",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33",
+      "doi": "10.21423/jaawge-v1i3a33"
     },
     {
       "id": 31,
@@ -2108,7 +2295,8 @@
       "date_submitted": "2019-05-15 01:15:20",
       "date_last_activity": "2021-03-16 21:19:00",
       "last_modified": "2020-05-06 19:16:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/31"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/31",
+      "doi": null
     },
     {
       "id": 27,
@@ -2119,7 +2307,8 @@
       "date_submitted": "2019-05-14 21:09:32",
       "date_last_activity": "2019-11-16 18:00:14",
       "last_modified": "2019-11-16 18:00:14",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/27"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/27",
+      "doi": null
     },
     {
       "id": 25,
@@ -2130,7 +2319,8 @@
       "date_submitted": "2019-05-12 11:30:13",
       "date_last_activity": "2021-03-16 17:11:40",
       "last_modified": "2020-08-28 17:24:12",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25",
+      "doi": "10.21423/jaawge-v1i1a25"
     },
     {
       "id": 24,
@@ -2141,7 +2331,8 @@
       "date_submitted": "2019-05-11 23:50:29",
       "date_last_activity": "2019-11-05 18:44:32",
       "last_modified": "2019-11-05 18:44:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/24"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/24",
+      "doi": null
     },
     {
       "id": 21,
@@ -2152,7 +2343,8 @@
       "date_submitted": "2019-05-11 23:29:06",
       "date_last_activity": "2021-01-27 21:58:11",
       "last_modified": "2019-11-16 19:40:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/21"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/21",
+      "doi": null
     },
     {
       "id": 20,
@@ -2163,7 +2355,8 @@
       "date_submitted": "2019-05-08 23:53:45",
       "date_last_activity": "2025-05-20 15:30:33",
       "last_modified": "2025-05-20 15:30:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/20"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/20",
+      "doi": null
     },
     {
       "id": 19,
@@ -2174,7 +2367,8 @@
       "date_submitted": "2019-05-08 20:19:17",
       "date_last_activity": "2021-03-16 17:06:07",
       "last_modified": "2020-08-28 17:21:06",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19",
+      "doi": "10.21423/jaawge-v1i1a19"
     },
     {
       "id": 18,
@@ -2185,7 +2379,8 @@
       "date_submitted": "2019-05-08 18:45:01",
       "date_last_activity": "2019-11-05 18:39:25",
       "last_modified": "2019-11-05 18:39:25",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/18"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/18",
+      "doi": null
     },
     {
       "id": 17,
@@ -2196,7 +2391,8 @@
       "date_submitted": "2019-05-08 17:00:38",
       "date_last_activity": "2019-11-05 18:35:30",
       "last_modified": "2019-11-05 18:35:30",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/17"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/17",
+      "doi": null
     },
     {
       "id": 14,
@@ -2207,7 +2403,8 @@
       "date_submitted": "2019-04-29 17:24:24",
       "date_last_activity": "2025-05-20 15:32:59",
       "last_modified": "2025-05-20 15:32:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/14"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/14",
+      "doi": null
     },
     {
       "id": 12,
@@ -2218,7 +2415,8 @@
       "date_submitted": "2019-04-08 22:20:02",
       "date_last_activity": "2019-11-05 18:28:09",
       "last_modified": "2019-11-05 18:28:09",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/12"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/12",
+      "doi": null
     },
     {
       "id": 11,
@@ -2229,7 +2427,8 @@
       "date_submitted": "2019-04-06 02:15:22",
       "date_last_activity": "2021-01-29 19:45:59",
       "last_modified": "2019-06-13 20:52:32",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/11"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/11",
+      "doi": null
     },
     {
       "id": 10,
@@ -2240,7 +2439,8 @@
       "date_submitted": "2019-03-29 23:17:37",
       "date_last_activity": "2019-11-26 04:08:41",
       "last_modified": "2019-11-26 04:08:41",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/10"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/10",
+      "doi": null
     },
     {
       "id": 9,
@@ -2251,7 +2451,8 @@
       "date_submitted": "2019-03-19 02:04:21",
       "date_last_activity": "2019-11-05 18:18:40",
       "last_modified": "2019-11-05 18:18:40",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/9"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/9",
+      "doi": null
     },
     {
       "id": 6,
@@ -2262,7 +2463,8 @@
       "date_submitted": "2019-03-16 01:29:03",
       "date_last_activity": "2019-11-16 17:50:19",
       "last_modified": "2019-11-16 17:50:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/6"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/6",
+      "doi": null
     },
     {
       "id": 5,
@@ -2273,7 +2475,8 @@
       "date_submitted": "2019-02-20 19:41:21",
       "date_last_activity": "2025-05-20 15:24:45",
       "last_modified": "2020-10-30 12:07:34",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/5"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/5",
+      "doi": null
     },
     {
       "id": 4,
@@ -2284,7 +2487,8 @@
       "date_submitted": "2019-02-19 09:52:35",
       "date_last_activity": "2019-11-26 03:41:19",
       "last_modified": "2019-11-26 03:41:19",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/4"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/4",
+      "doi": null
     },
     {
       "id": 3,
@@ -2295,7 +2499,8 @@
       "date_submitted": "2019-01-02 00:32:55",
       "date_last_activity": "2019-11-05 18:03:59",
       "last_modified": "2019-11-05 18:03:59",
-      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/3"
+      "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/3",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
@@ -2338,7 +2543,7 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 192
+      "value": 193
     },
     {
       "id": 4096,
@@ -2368,7 +2573,7 @@
       "other_views": 0,
       "total_views": 1242,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/43",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a43"
     },
     {
       "id": 69,
@@ -2381,7 +2586,7 @@
       "other_views": 0,
       "total_views": 1133,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/69",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a69"
     },
     {
       "id": 112,
@@ -2394,7 +2599,7 @@
       "other_views": 0,
       "total_views": 1120,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/112",
-      "doi": null
+      "doi": "10.21423/jaawge-v4i2a112"
     },
     {
       "id": 97,
@@ -2407,7 +2612,7 @@
       "other_views": 0,
       "total_views": 974,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/97",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a97"
     },
     {
       "id": 117,
@@ -2420,7 +2625,7 @@
       "other_views": 0,
       "total_views": 926,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/117",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a117"
     },
     {
       "id": 137,
@@ -2433,7 +2638,7 @@
       "other_views": 0,
       "total_views": 925,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/137",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a137"
     },
     {
       "id": 151,
@@ -2446,7 +2651,7 @@
       "other_views": 0,
       "total_views": 911,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/151",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i2a151"
     },
     {
       "id": 136,
@@ -2472,7 +2677,7 @@
       "other_views": 0,
       "total_views": 890,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/118",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a118"
     },
     {
       "id": 95,
@@ -2485,7 +2690,7 @@
       "other_views": 0,
       "total_views": 887,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/95",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a95"
     },
     {
       "id": 113,
@@ -2498,7 +2703,7 @@
       "other_views": 0,
       "total_views": 867,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/113",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a113"
     },
     {
       "id": 182,
@@ -2511,7 +2716,7 @@
       "other_views": 0,
       "total_views": 819,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/182",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a182"
     },
     {
       "id": 184,
@@ -2524,7 +2729,7 @@
       "other_views": 0,
       "total_views": 813,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/184",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a184"
     },
     {
       "id": 81,
@@ -2537,7 +2742,7 @@
       "other_views": 0,
       "total_views": 752,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/81",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a81"
     },
     {
       "id": 93,
@@ -2550,7 +2755,7 @@
       "other_views": 0,
       "total_views": 743,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/93",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a93"
     },
     {
       "id": 85,
@@ -2563,7 +2768,7 @@
       "other_views": 0,
       "total_views": 730,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/85",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a85"
     },
     {
       "id": 130,
@@ -2576,7 +2781,7 @@
       "other_views": 0,
       "total_views": 714,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/130",
-      "doi": null
+      "doi": "10.21423/jaawge-v4i2a130"
     },
     {
       "id": 148,
@@ -2589,7 +2794,7 @@
       "other_views": 0,
       "total_views": 477,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/148",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a148"
     },
     {
       "id": 116,
@@ -2602,7 +2807,7 @@
       "other_views": 0,
       "total_views": 663,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/116",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a116"
     },
     {
       "id": 193,
@@ -2615,7 +2820,7 @@
       "other_views": 0,
       "total_views": 660,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/193",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a193"
     },
     {
       "id": 129,
@@ -2628,7 +2833,7 @@
       "other_views": 0,
       "total_views": 619,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/129",
-      "doi": null
+      "doi": "10.21423/jaawge-v4i2a129"
     },
     {
       "id": 188,
@@ -2641,7 +2846,7 @@
       "other_views": 0,
       "total_views": 616,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/188",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a188"
     },
     {
       "id": 183,
@@ -2654,7 +2859,7 @@
       "other_views": 0,
       "total_views": 592,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/183",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a183"
     },
     {
       "id": 36,
@@ -2667,7 +2872,7 @@
       "other_views": 0,
       "total_views": 589,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/36",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a36"
     },
     {
       "id": 89,
@@ -2680,7 +2885,7 @@
       "other_views": 0,
       "total_views": 584,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/89",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a89"
     },
     {
       "id": 146,
@@ -2693,7 +2898,7 @@
       "other_views": 0,
       "total_views": 582,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/146",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a146"
     },
     {
       "id": 120,
@@ -2706,7 +2911,7 @@
       "other_views": 0,
       "total_views": 578,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/120",
-      "doi": null
+      "doi": "10.21423/jaawge-v4i2a120"
     },
     {
       "id": 187,
@@ -2719,7 +2924,7 @@
       "other_views": 0,
       "total_views": 577,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/187",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a187"
     },
     {
       "id": 142,
@@ -2732,7 +2937,7 @@
       "other_views": 0,
       "total_views": 569,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/142",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a142"
     },
     {
       "id": 104,
@@ -2745,7 +2950,7 @@
       "other_views": 0,
       "total_views": 569,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/104",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i3a104"
     },
     {
       "id": 181,
@@ -2758,7 +2963,7 @@
       "other_views": 0,
       "total_views": 567,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/181",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a181"
     },
     {
       "id": 54,
@@ -2771,7 +2976,7 @@
       "other_views": 0,
       "total_views": 567,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/54",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a54"
     },
     {
       "id": 37,
@@ -2784,7 +2989,7 @@
       "other_views": 0,
       "total_views": 556,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/37",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a37"
     },
     {
       "id": 152,
@@ -2797,7 +3002,7 @@
       "other_views": 0,
       "total_views": 551,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/152",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a152"
     },
     {
       "id": 121,
@@ -2810,7 +3015,7 @@
       "other_views": 0,
       "total_views": 548,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/121",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a121"
     },
     {
       "id": 143,
@@ -2823,7 +3028,7 @@
       "other_views": 0,
       "total_views": 527,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/143",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a143"
     },
     {
       "id": 125,
@@ -2836,7 +3041,7 @@
       "other_views": 0,
       "total_views": 523,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/125",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a125"
     },
     {
       "id": 165,
@@ -2849,7 +3054,7 @@
       "other_views": 0,
       "total_views": 511,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/165",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i2a165"
     },
     {
       "id": 154,
@@ -2862,7 +3067,7 @@
       "other_views": 0,
       "total_views": 492,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/154",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a154"
     },
     {
       "id": 73,
@@ -2875,7 +3080,7 @@
       "other_views": 0,
       "total_views": 489,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/73",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a73"
     },
     {
       "id": 30,
@@ -2888,7 +3093,7 @@
       "other_views": 0,
       "total_views": 485,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/30",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a30"
     },
     {
       "id": 153,
@@ -2901,7 +3106,7 @@
       "other_views": 0,
       "total_views": 482,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/153",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a153"
     },
     {
       "id": 86,
@@ -2914,7 +3119,7 @@
       "other_views": 0,
       "total_views": 479,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/86",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a86"
     },
     {
       "id": 185,
@@ -2927,7 +3132,7 @@
       "other_views": 0,
       "total_views": 462,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/185",
-      "doi": null
+      "doi": "10.21423/jaawge-v4i2a185"
     },
     {
       "id": 78,
@@ -2940,7 +3145,7 @@
       "other_views": 0,
       "total_views": 453,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/78",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a78"
     },
     {
       "id": 115,
@@ -2953,7 +3158,7 @@
       "other_views": 0,
       "total_views": 450,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/115",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a115"
     },
     {
       "id": 28,
@@ -2966,7 +3171,7 @@
       "other_views": 0,
       "total_views": 449,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/28",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a28"
     },
     {
       "id": 141,
@@ -2979,7 +3184,7 @@
       "other_views": 0,
       "total_views": 446,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/141",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a141"
     },
     {
       "id": 38,
@@ -2992,7 +3197,7 @@
       "other_views": 0,
       "total_views": 437,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/38",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a38"
     },
     {
       "id": 108,
@@ -3005,7 +3210,7 @@
       "other_views": 0,
       "total_views": 432,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/108",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i1a108"
     },
     {
       "id": 114,
@@ -3018,7 +3223,7 @@
       "other_views": 0,
       "total_views": 416,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/114",
-      "doi": null
+      "doi": "10.21423/jaawge-v2i2a114"
     },
     {
       "id": 19,
@@ -3031,7 +3236,7 @@
       "other_views": 0,
       "total_views": 413,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/19",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a19"
     },
     {
       "id": 41,
@@ -3044,7 +3249,7 @@
       "other_views": 0,
       "total_views": 407,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/41",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a41"
     },
     {
       "id": 147,
@@ -3057,7 +3262,7 @@
       "other_views": 0,
       "total_views": 357,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/147",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a147"
     },
     {
       "id": 144,
@@ -3070,7 +3275,7 @@
       "other_views": 0,
       "total_views": 348,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/144",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a144"
     },
     {
       "id": 155,
@@ -3083,7 +3288,7 @@
       "other_views": 0,
       "total_views": 342,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/155",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i1a155"
     },
     {
       "id": 88,
@@ -3096,7 +3301,7 @@
       "other_views": 0,
       "total_views": 331,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/88",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a88"
     },
     {
       "id": 179,
@@ -3109,7 +3314,7 @@
       "other_views": 0,
       "total_views": 330,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/179",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i1a179"
     },
     {
       "id": 83,
@@ -3122,7 +3327,7 @@
       "other_views": 0,
       "total_views": 325,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/83",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a83"
     },
     {
       "id": 51,
@@ -3135,7 +3340,7 @@
       "other_views": 0,
       "total_views": 317,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/51",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a51"
     },
     {
       "id": 25,
@@ -3148,7 +3353,7 @@
       "other_views": 0,
       "total_views": 313,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/25",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i1a25"
     },
     {
       "id": 33,
@@ -3161,7 +3366,7 @@
       "other_views": 0,
       "total_views": 310,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/33",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a33"
     },
     {
       "id": 70,
@@ -3174,7 +3379,7 @@
       "other_views": 0,
       "total_views": 281,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/70",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i3a70"
     },
     {
       "id": 87,
@@ -3187,7 +3392,7 @@
       "other_views": 0,
       "total_views": 270,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/87",
-      "doi": null
+      "doi": "10.21423/jaawge-v1i2a87"
     },
     {
       "id": 167,
@@ -3200,7 +3405,7 @@
       "other_views": 0,
       "total_views": 181,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/167",
-      "doi": null
+      "doi": "10.21423/jaawge-v3i2a167"
     },
     {
       "id": 172,
@@ -3213,7 +3418,7 @@
       "other_views": 0,
       "total_views": 14,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/172",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a172"
     },
     {
       "id": 206,
@@ -3226,7 +3431,7 @@
       "other_views": 0,
       "total_views": 11,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/206",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a206"
     },
     {
       "id": 175,
@@ -3239,7 +3444,7 @@
       "other_views": 0,
       "total_views": 10,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/175",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a175"
     },
     {
       "id": 158,
@@ -3252,7 +3457,7 @@
       "other_views": 0,
       "total_views": 9,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/158",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a158"
     },
     {
       "id": 168,
@@ -3265,7 +3470,7 @@
       "other_views": 0,
       "total_views": 7,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/168",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a168"
     },
     {
       "id": 173,
@@ -3278,7 +3483,7 @@
       "other_views": 0,
       "total_views": 6,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/173",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a173"
     },
     {
       "id": 156,
@@ -3291,7 +3496,7 @@
       "other_views": 0,
       "total_views": 4,
       "url_published": "https://jaawge-ojs-tamu.tdl.org/jaawge/article/view/156",
-      "doi": null
+      "doi": "10.21423/jaawge-v5i2a156"
     }
   ],
   "issue_stats": [

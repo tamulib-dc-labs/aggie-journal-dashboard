@@ -1,24 +1,1576 @@
 {
   "site_name": "jfse",
-  "fetched_at": "2026-11-23T12:23:13Z",
-  "issns": [],
-  "source": null,
+  "fetched_at": "2026-12-02T01:27:07Z",
+  "issns": [
+    "2641-8533"
+  ],
+  "source": {
+    "openalex_id": "S7407061797",
+    "url": "https://openalex.org/S7407061797",
+    "display_name": "The Journal of Forensic Science Education",
+    "issn_l": "2641-8533",
+    "issn": [
+      "2641-8533"
+    ],
+    "host_organization": null,
+    "homepage_url": "https://jfse-ojs-tamu.tdl.org/jfse",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "topics": [
+      {
+        "name": "Various Chemistry Research Topics",
+        "count": 24
+      },
+      {
+        "name": "Science Education and Pedagogy",
+        "count": 20
+      },
+      {
+        "name": "Innovative Teaching Methodologies in Social Sciences",
+        "count": 16
+      },
+      {
+        "name": "Experimental Learning in Engineering",
+        "count": 13
+      },
+      {
+        "name": "Innovative Teaching Methods",
+        "count": 13
+      },
+      {
+        "name": "Education during COVID-19 pandemic",
+        "count": 12
+      },
+      {
+        "name": "Forensic Anthropology and Bioarchaeology Studies",
+        "count": 9
+      },
+      {
+        "name": "Problem and Project Based Learning",
+        "count": 9
+      },
+      {
+        "name": "Forensic Entomology and Diptera Studies",
+        "count": 8
+      },
+      {
+        "name": "Online and Blended Learning",
+        "count": 7
+      }
+    ]
+  },
   "coverage": {
     "ojs_articles_with_doi": 0,
     "matched_by_doi": 0,
     "unmatched_dois": 0,
-    "openalex_works": 0,
-    "openalex_works_without_ojs_match": 0
+    "openalex_works": 99,
+    "openalex_works_without_ojs_match": 99
   },
   "totals": {
-    "works": 0,
-    "cited_by_count": 0
+    "works": 102,
+    "cited_by_count": 160,
+    "h_index": 7,
+    "i10_index": 2,
+    "two_year_mean_citedness": 0.3
   },
-  "counts_by_year": [],
-  "top_topics": [],
-  "top_fields": [],
-  "top_institutions": [],
-  "top_countries": [],
-  "works": [],
+  "counts_by_year": [
+    {
+      "year": 2019,
+      "works_count": 9,
+      "oa_works_count": 9,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2020,
+      "works_count": 14,
+      "oa_works_count": 14,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2021,
+      "works_count": 12,
+      "oa_works_count": 12,
+      "cited_by_count": 15
+    },
+    {
+      "year": 2022,
+      "works_count": 13,
+      "oa_works_count": 13,
+      "cited_by_count": 41
+    },
+    {
+      "year": 2023,
+      "works_count": 18,
+      "oa_works_count": 18,
+      "cited_by_count": 18
+    },
+    {
+      "year": 2024,
+      "works_count": 15,
+      "oa_works_count": 15,
+      "cited_by_count": 30
+    },
+    {
+      "year": 2025,
+      "works_count": 16,
+      "oa_works_count": 16,
+      "cited_by_count": 30
+    },
+    {
+      "year": 2026,
+      "works_count": 5,
+      "oa_works_count": 5,
+      "cited_by_count": 26
+    }
+  ],
+  "top_topics": [
+    {
+      "name": "Various Chemistry Research Topics",
+      "count": 10
+    },
+    {
+      "name": "Education during COVID-19 pandemic",
+      "count": 7
+    },
+    {
+      "name": "Forensic Anthropology and Bioarchaeology Studies",
+      "count": 7
+    },
+    {
+      "name": "Science Education and Pedagogy",
+      "count": 7
+    },
+    {
+      "name": "Higher Education and Employability",
+      "count": 6
+    },
+    {
+      "name": "Innovative Teaching Methodologies in Social Sciences",
+      "count": 4
+    },
+    {
+      "name": "Experimental Learning in Engineering",
+      "count": 3
+    },
+    {
+      "name": "Online and Blended Learning",
+      "count": 3
+    },
+    {
+      "name": "Career Development and Diversity",
+      "count": 3
+    },
+    {
+      "name": "Innovative Teaching Methods",
+      "count": 3
+    }
+  ],
+  "top_fields": [
+    {
+      "name": "Social Sciences",
+      "count": 66
+    },
+    {
+      "name": "Arts and Humanities",
+      "count": 9
+    },
+    {
+      "name": "Psychology",
+      "count": 6
+    },
+    {
+      "name": "Medicine",
+      "count": 3
+    },
+    {
+      "name": "Biochemistry, Genetics and Molecular Biology",
+      "count": 3
+    },
+    {
+      "name": "Agricultural and Biological Sciences",
+      "count": 2
+    },
+    {
+      "name": "Computer Science",
+      "count": 2
+    },
+    {
+      "name": "Chemistry",
+      "count": 2
+    },
+    {
+      "name": "Health Professions",
+      "count": 2
+    },
+    {
+      "name": "Business, Management and Accounting",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "name": "Towson University",
+      "count": 16
+    },
+    {
+      "name": "Texas A&M University",
+      "count": 6
+    },
+    {
+      "name": "Cedar Crest College",
+      "count": 6
+    },
+    {
+      "name": "University of Central Florida",
+      "count": 5
+    },
+    {
+      "name": "University of New Haven",
+      "count": 4
+    },
+    {
+      "name": "Coppin State University",
+      "count": 4
+    },
+    {
+      "name": "University of Central Oklahoma",
+      "count": 4
+    },
+    {
+      "name": "Eastern Kentucky University",
+      "count": 2
+    },
+    {
+      "name": "Oklahoma State University Center for Health Sciences",
+      "count": 2
+    },
+    {
+      "name": "Indian Institute of Science Education and Research, Tirupati",
+      "count": 2
+    }
+  ],
+  "top_countries": [
+    {
+      "name": "US",
+      "count": 76
+    },
+    {
+      "name": "GB",
+      "count": 5
+    },
+    {
+      "name": "IN",
+      "count": 2
+    },
+    {
+      "name": "CA",
+      "count": 2
+    },
+    {
+      "name": "SG",
+      "count": 1
+    },
+    {
+      "name": "HK",
+      "count": 1
+    },
+    {
+      "name": "MY",
+      "count": 1
+    },
+    {
+      "name": "ZA",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "openalex_id": "W3172958423",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Extraction and Analysis of Eugenol from Cloves",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 14,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3166038683",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Perceptions of a program approach to virtual laboratory provision for analytical and bioanalytical sciences",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Experimental Learning in Engineering",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3181455795",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Approaches for teaching forensic body fluids analysis for remote learning",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3152410336",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Fostering Small Group Discussion in an Online Instrumental Analysis Course using Google Docs",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Online and Blended Learning",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3047195528",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Case Studies and Methods for Teaching Professional Ethics for Forensic Science Students",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Ethics in Business and Education",
+      "field": "Business, Management and Accounting",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3155258978",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Crafting an Effective Virtual Classroom in the COVID-19 Pandemic",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220583436",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Review of Existing Forensic Laboratory Education Research and Needs Assessment: Existing Forensic Laboratory Education Research and Needs Assessment",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Innovations in Medical Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220634147",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Appropriate Education Alters Perceptions of Forensic Science and Guides Career Selection",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education and Employability",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3175859529",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Break from the Zoom - Using a Students Home Environment to Teach Forensic Science Interpretation during the Covid-19 pandemic: None",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220517985",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Engaging Students in Forensic Anthropology Learning: A Comprehensive Pedagogical Model",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3148941257",
+      "doi": null,
+      "ojs_id": null,
+      "title": "How COVID has Transformed the Landscape of Forensic Science Education",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3156384606",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Integrating course-based undergraduate research experiences (CUREs) in advanced forensic science curriculum as an active learning strategy",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3150965835",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Remotely teaching a large enrollment introduction to forensic science course.",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220585448",
+      "doi": null,
+      "ojs_id": null,
+      "title": "The power of out of school engagements: Developing high school students’ identities as forensic scientists",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Career Development and Diversity",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3032976786",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Towards understanding how to instruct students in dichotomous identification keys in a mixed STEM forensic science education environment.",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2994750453",
+      "doi": null,
+      "ojs_id": null,
+      "title": "An Engaging Lesson Model for Biological Evidence Collection Training for DNA",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220624920",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Authentic Assessment: Using Authentic Assessment to Foster and Improve Learning Through a Mock Crime Scene Final Exam in a High School and College Level Forensic Science Course",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Student Assessment and Feedback",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3033222956",
+      "doi": null,
+      "ojs_id": null,
+      "title": "FauxDIS: A Searchable Forensic DNA Database to Support Experiential Learning",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic and Genetic Research",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220494357",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Fostering Engagement and Learning in a Forensic Science Course",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methods",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3176174851",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Key to the forensically important beetle (Insecta: Coleoptera) families of North America",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3032952659",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Simulation of population sampling and allele frequency, linkage equilibrium, and random match probability calculations",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic and Genetic Research",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220599561",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Transitioning a mock crime scene for remote learning",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220569231",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Alternatives to in-person mock trials in forensic science education",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methodologies in Social Sciences",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3153208386",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Cold case review & analysis: Constructivist learning in forensic science through collaboration with law enforcement agencies.",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methodologies in Social Sciences",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220605537",
+      "doi": null,
+      "ojs_id": null,
+      "title": "DiamondTM Nucleic Acid Dye demonstration to visualize DNA on nonporous surfaces of simulated evidence",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Fingerprint Detection Methods",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220583573",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Experiential Learning in Forensic Science at the University of Toronto Mississauga: The Merits of a Forensic Crime Scene House",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Experimental Learning in Engineering",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220504833",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Forensic Dental Education and Training in Singapore - An Evolution Over the Past Two Decades: Forensic Dental Education and Training in Singapore",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220504391",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Forensic Science Information Seeking Behaviors",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Library Science and Information Literacy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220540750",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Review of grounded theory-mixed methods analysis and potential application to forensic science education research and practice",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Qualitative Research Methods and Applications",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220516948",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Student preparation, perceptions, and persistence in a newly accredited undergraduate forensic science program",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education and Employability",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220613848",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Collaborative Model to Standardize Forensic DNA Education and Training in the Academic and Professional Environment",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Educational Assessment and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220512193",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Comparative Study of Self-Confidence and Future Outlook among Forensic Science Students",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education and Employability",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220548745",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Study of Data Sharing by Authors Published in Scientific Journals",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Research Data Management Practices",
+      "field": "Computer Science",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220550719",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Chemical imaging of latent fingerprints, paint chips, and fibers using µ-FTIR: An experiment for forensic chemistry and instrumental analysis courses",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220546715",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Construction and Characterization of an Inexpensive Electrostatic Lifter",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220627970",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Enrichment of Forensic Science Employability Skills through a Turing Placement Opportunity in Brazil",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education and Employability",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220490864",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Forensic method validation: piloting a new course to increase student skills for the forensic science workforce",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220540068",
+      "doi": null,
+      "ojs_id": null,
+      "title": "From Simulation to Capstone: Implementing Virtual Autopsy Software in Forensic Science Education",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Simulation-Based Education in Healthcare",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220641326",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Personal identification and ethical values",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Autopsy Techniques and Outcomes",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220508735",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Pivoting remote: techniques for teaching forensic science utilizing virtual student-led case studies in a blend flex mode",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Online and Blended Learning",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220554869",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Real or Replicated: The use of human remains as pedagogic resources in forensic anthropology higher education",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3145549338",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Scholarship in Times of Crisis",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "University Challenges and Reforms",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220503627",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Strategies for teaching an online forensic science course during the pandemic",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Education during COVID-19 pandemic",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220567403",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Utilization of a Mock Forensic Biology Case to Advance Learning and Skill Development in the Undergraduate Classroom",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methodologies in Social Sciences",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220583106",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Utilization of the ‘World of Guns’ in Firearms Examination Courses",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Educational Games and Gamification",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220533493",
+      "doi": null,
+      "ojs_id": null,
+      "title": "What Every Forensic Provider Should Know that Few Academic Programs Teach",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Legal Education and Practice Innovations",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220479650",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A Modular Course in Art Forgery: Interdisciplinary Approaches in Forensic Science Education",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Art Education and Development",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220607895",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A flipped classroom approach: Enhancing critical thinking with Poll Everywhere and question dissection techniques in undergraduate forensic science education",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Education and Critical Thinking Development",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220542191",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A laboratory stations activity provides a rigorous, hands-on introduction to concepts and techniques in forensic anthropology in an introductory forensic science course",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220527183",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A review of forensic science peer-reviewed primary literature: A guide for students and professionals",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "scientometrics and bibliometrics research",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220597347",
+      "doi": null,
+      "ojs_id": null,
+      "title": "A virtual or in-person infrared spectroscopy laboratory activity for the analysis of fibers and understanding of spectral library searches",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220562067",
+      "doi": null,
+      "ojs_id": null,
+      "title": "AI Tools in Forensic Education",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Artificial Intelligence in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220616385",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Accelerator-based techniques: A multidisciplinary addition to revolutionize forensic science curricula for social justice?",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Spectroscopy and Chemometric Analyses",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220618666",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Advancing Forensics Pedagogy: A Pathway to Quality Matters Course Certification",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Online and Blended Learning",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220637903",
+      "doi": null,
+      "ojs_id": null,
+      "title": "An Objective and Statistical Approach to Microscopic Human Hair Comparison: A Laboratory Exercise for the Forensic Science Undergraduate and Graduate Student",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Statistics Education and Methodologies",
+      "field": "Mathematics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220496924",
+      "doi": null,
+      "ojs_id": null,
+      "title": "An Undergraduate Experiment for Identifying Cotinine in Simulated Urine Using ELISA Screening and GC-MS Confirmation",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220545911",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Approaching AI in Teaching and Learning",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Artificial Intelligence in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220515287",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Beyond the body farm: Building a campus-based outdoor forensic lab",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methodologies in Social Sciences",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2995484047",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Cognitive Miscues Call For Investigative Precautions",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Deception detection and forensic psychology",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220588909",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Continuing education at professional association meetings",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Innovations in Medical Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3033290017",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Continuing to be Connected",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Media and Digital Communication",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220516507",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Creating, Implementing, and Evaluating Forensics Activities Kits in a Remote Learning Modality",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Experimental Learning in Engineering",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220571622",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Demonstrating internal ballistics principles using a DIY airgun: An educational laboratory experiment",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Experimental and Theoretical Physics Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220581121",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Electronic notebooks in a classroom setting: Results from a senior-level forensic chemistry course",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2997629363",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Errata: Construction and Characterization of an Inexpensive Electrostatic Lifter",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Fingerprint Detection Methods",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220515352",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Evaluation of a Relay-Style Format for Experiments in an Undergraduate Trace Evidence Laboratory Course",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching and Learning Methods",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220508772",
+      "doi": null,
+      "ojs_id": null,
+      "title": "FauxDIS: an Interactive Online Forensic DNA Profile Database",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic and Genetic Research",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220539576",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Forensic Science Education and Training in Hong Kong – Opportunities and Potential Challenges",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education and Employability",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7130910840",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Forensic biological laboratory teaching practices in the UK Higher Education sector: human, animal or something else?",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220644119",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Fostering Diversity and Access in Forensic Science",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Career Development and Diversity",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220548372",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Future-Proofing Forensic Science Education: Enhancing Student Experience Through Course Redesign and Industry-Driven Learning",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education and Employability",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220527284",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Grossed out to Engrossed: Experiential Learning Shifts Student Attitudes on Forensic Entomology",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Entomology and Diptera Studies",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220634655",
+      "doi": null,
+      "ojs_id": null,
+      "title": "How to Get Away with Murder: An Inquiry Driven Interdisciplinary Approach to Teaching Bone Decomposition in the High School Classroom",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220525272",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Inclusion of LGBTQ+ topics in Forensic Science Education",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Gender, Sexuality, and Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220496799",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Laboratory Curriculum for a Survey of Forensic Chemistry",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220503502",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Laboratory Procedure for Microchemical Crystal Tests of Inorganic Ions",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220537271",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Lebanese Women and the Scientific Profession: Social Challenges and Criminal Prospects",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Career Development and Diversity",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220519701",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Letter from the Editors",
+      "year": 2019,
+      "type": "editorial",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": null,
+      "field": null,
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220554582",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Linking the Forensic Biology classroom to the courtroom",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220565794",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Martha Goddard: The woman who revolutionized sexual assault forensics",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Sexual Assault and Victimization Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220614082",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Morphoscopic Examination to Estimate Sex in Forensic Anthropology: An Approach in Laboratory Teaching",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220492783",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Mutual gains in STEM classrooms: Assessing learning assistant (LA) integration in forensic chemistry education",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methods",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2995133589",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Nuclear Forensics: History, Selected Cases, Curriculum, Internship and Training Opportunities and Expert Witness Testimony",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Radioactive element chemistry and processing",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220501509",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Open Access Journals and Publishing",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Publishing and Scholarly Communication",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220547331",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Optimized Forensic Laboratory Analyses of Painted Art",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Cultural Heritage Materials Analysis",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220491340",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Our Community Continues to Grow",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Innovative Teaching Methods",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220624016",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Pseudo-clandestine grave identification and excavation laboratory project",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220517764",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Quantitative Analysis of 4-Benzyloxybenzoic Acid in Simulated Urine: An Undergraduate Forensic Analysis Experiment",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Toxicology and Drug Analysis",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220626578",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Seeking Lab Experiments for General Forensic Science Courses",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Various Chemistry Research Topics",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2995593520",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Skin Biology for the Forensic Scientist",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Anthropology and Bioarchaeology Studies",
+      "field": "Arts and Humanities",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3033679394",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Thawing Cold Cases in the Classroom",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Problem and Project Based Learning",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220631814",
+      "doi": null,
+      "ojs_id": null,
+      "title": "The Growing Field of Veterinary Forensics: Who is Teaching it, Where is it Headed, and Why Should You Care",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Veterinary Practice and Education Studies",
+      "field": "Health Professions",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2995749689",
+      "doi": null,
+      "ojs_id": null,
+      "title": "The Staten Island Tech Nutshell Studies: Using Content-Rich Project Based Learning in an Introductory Forensic Science Class",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Problem and Project Based Learning",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220603144",
+      "doi": null,
+      "ojs_id": null,
+      "title": "The value and importance of conducting forensic science research with undergraduate students",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education Practises and Engagement",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220606600",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Veterinary Forensic Investigations: A Novel Introductory Forensics Course Designed for Veterinary Students Preparing to Enter General Clinical Practice",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Veterinary Practice and Education Studies",
+      "field": "Health Professions",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220502889",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Virtual Reality in Higher Education",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Virtual Reality Applications and Impacts",
+      "field": "Computer Science",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3155759003",
+      "doi": null,
+      "ojs_id": null,
+      "title": "What is the CURE for limited DNA? A forensic science course focused on NGS",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220518412",
+      "doi": null,
+      "ojs_id": null,
+      "title": "When the Items Fail the Test: Prevalence of Item-writing Flaws in Multiple-choice Questions used in Introductory Forensic Science Courses",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Educational Assessment and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7220623478",
+      "doi": null,
+      "ojs_id": null,
+      "title": "Whodunnit? Increasing student and community engagement with a Murder Mystery event",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Service-Learning and Community Engagement",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    }
+  ],
   "unmatched_articles": []
 }

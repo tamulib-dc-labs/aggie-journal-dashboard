@@ -4,7 +4,17 @@
   "site_url": "https://jfe-ojs-tamu.tdl.org/jfe",
   "date_start": null,
   "date_end": null,
-  "fetched_at": "2026-11-01T12:30:05Z",
+  "fetched_at": "2026-12-02T00:47:20Z",
+  "journal": {
+    "online_issn": "3068-9864",
+    "print_issn": null,
+    "issns": [
+      "3068-9864"
+    ],
+    "issn_source": "ojs",
+    "doi_prefix": "10.63586",
+    "dois_enabled": true
+  },
   "issues": [
     {
       "id": 2,
@@ -57,15 +67,28 @@
   ],
   "submissions": [
     {
-      "id": 39,
+      "id": 40,
       "status": 1,
       "status_label": "Draft",
+      "stage_id": 3,
+      "stage_label": "Copyediting",
+      "date_submitted": "2026-11-20 05:21:34",
+      "date_last_activity": "2026-11-30 09:48:12",
+      "last_modified": "2026-11-20 05:21:34",
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/40",
+      "doi": null
+    },
+    {
+      "id": 39,
+      "status": 4,
+      "status_label": "Declined",
       "stage_id": 1,
       "stage_label": "Submission",
       "date_submitted": "2026-08-29 09:41:30",
       "date_last_activity": "2026-09-15 10:23:19",
       "last_modified": "2026-08-29 09:41:30",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/39"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/39",
+      "doi": null
     },
     {
       "id": 33,
@@ -76,7 +99,8 @@
       "date_submitted": "2026-03-06 09:13:15",
       "date_last_activity": "2026-03-06 09:13:20",
       "last_modified": "2026-03-06 09:13:15",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/33"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/33",
+      "doi": null
     },
     {
       "id": 35,
@@ -87,7 +111,8 @@
       "date_submitted": "2026-03-06 09:09:22",
       "date_last_activity": "2026-03-17 19:37:24",
       "last_modified": "2026-03-06 09:09:22",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/35"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/35",
+      "doi": null
     },
     {
       "id": 38,
@@ -98,7 +123,8 @@
       "date_submitted": "2026-01-25 16:17:43",
       "date_last_activity": "2026-03-04 13:32:25",
       "last_modified": "2026-01-25 16:17:43",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/38"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/38",
+      "doi": null
     },
     {
       "id": 37,
@@ -109,7 +135,8 @@
       "date_submitted": "2025-12-31 05:09:12",
       "date_last_activity": "2026-03-02 10:38:03",
       "last_modified": "2025-12-31 05:09:12",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/37"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/37",
+      "doi": null
     },
     {
       "id": 36,
@@ -118,9 +145,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2025-12-28 20:53:15",
-      "date_last_activity": "2026-07-25 00:00:22",
+      "date_last_activity": "2026-12-01 11:51:58",
       "last_modified": "2025-12-28 20:53:15",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/36"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/36",
+      "doi": null
     },
     {
       "id": 34,
@@ -131,7 +159,8 @@
       "date_submitted": "2025-09-02 09:51:47",
       "date_last_activity": "2025-09-02 10:15:31",
       "last_modified": "2025-09-02 09:51:47",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/34"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/34",
+      "doi": null
     },
     {
       "id": 32,
@@ -142,7 +171,8 @@
       "date_submitted": "2025-08-28 10:53:58",
       "date_last_activity": "2025-10-01 09:20:03",
       "last_modified": "2025-08-28 10:53:58",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/32"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/32",
+      "doi": null
     },
     {
       "id": 31,
@@ -153,7 +183,8 @@
       "date_submitted": "2025-05-27 09:56:32",
       "date_last_activity": "2025-05-27 09:56:37",
       "last_modified": "2025-05-27 09:56:32",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/31"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/31",
+      "doi": null
     },
     {
       "id": 30,
@@ -164,7 +195,8 @@
       "date_submitted": "2025-04-07 17:04:48",
       "date_last_activity": "2025-10-07 10:11:16",
       "last_modified": "2025-04-07 17:04:48",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/30"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/30",
+      "doi": "10.63586/ryx0zt57"
     },
     {
       "id": 29,
@@ -175,7 +207,8 @@
       "date_submitted": "2024-12-31 21:24:41",
       "date_last_activity": "2025-10-01 13:29:35",
       "last_modified": "2025-03-04 08:00:20",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/29"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/29",
+      "doi": "10.63586/zy8zme79"
     },
     {
       "id": 28,
@@ -186,7 +219,8 @@
       "date_submitted": "2024-12-31 13:05:44",
       "date_last_activity": "2025-10-01 12:06:23",
       "last_modified": "2024-12-31 13:05:44",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/28"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/28",
+      "doi": "10.63586/fn6sjw92"
     },
     {
       "id": 27,
@@ -197,7 +231,8 @@
       "date_submitted": "2024-12-06 01:34:34",
       "date_last_activity": "2024-12-06 01:34:39",
       "last_modified": "2024-12-06 01:34:34",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/27"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/27",
+      "doi": null
     },
     {
       "id": 26,
@@ -208,7 +243,8 @@
       "date_submitted": "2024-11-21 13:24:58",
       "date_last_activity": "2024-12-28 09:31:10",
       "last_modified": "2024-11-21 13:24:58",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/26"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/26",
+      "doi": null
     },
     {
       "id": 25,
@@ -219,7 +255,8 @@
       "date_submitted": "2024-10-09 10:15:50",
       "date_last_activity": "2024-10-09 10:26:53",
       "last_modified": "2024-10-09 10:15:50",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/25"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/25",
+      "doi": null
     },
     {
       "id": 24,
@@ -230,7 +267,8 @@
       "date_submitted": "2024-06-05 03:10:39",
       "date_last_activity": "2024-10-09 09:42:48",
       "last_modified": "2024-06-05 03:10:39",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/24"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/24",
+      "doi": null
     },
     {
       "id": 23,
@@ -241,7 +279,8 @@
       "date_submitted": "2024-03-08 06:15:33",
       "date_last_activity": "2025-10-01 14:22:52",
       "last_modified": "2024-10-09 09:33:54",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/23"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/23",
+      "doi": "10.63586/rztvdd83"
     },
     {
       "id": 22,
@@ -252,7 +291,8 @@
       "date_submitted": "2023-11-02 17:42:16",
       "date_last_activity": "2025-09-02 07:31:20",
       "last_modified": "2024-01-19 16:34:45",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/22"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/22",
+      "doi": "10.63586/5cyawe92"
     },
     {
       "id": 21,
@@ -263,7 +303,8 @@
       "date_submitted": "2023-10-26 16:53:48",
       "date_last_activity": "2025-05-02 08:07:25",
       "last_modified": "2024-10-09 09:44:42",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/21"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/21",
+      "doi": null
     },
     {
       "id": 20,
@@ -274,7 +315,8 @@
       "date_submitted": "2023-10-09 15:00:59",
       "date_last_activity": "2024-04-01 22:28:04",
       "last_modified": "2024-01-19 16:43:15",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/20"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/20",
+      "doi": null
     },
     {
       "id": 18,
@@ -285,7 +327,8 @@
       "date_submitted": "2023-09-26 10:01:39",
       "date_last_activity": "2025-09-02 07:31:19",
       "last_modified": "2024-10-09 10:25:32",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/18"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/18",
+      "doi": "10.63586/j0azae57"
     },
     {
       "id": 17,
@@ -296,7 +339,8 @@
       "date_submitted": "2023-07-19 17:42:46",
       "date_last_activity": "2025-03-13 12:02:53",
       "last_modified": "2024-12-28 09:43:04",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/17"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/17",
+      "doi": null
     },
     {
       "id": 16,
@@ -307,7 +351,8 @@
       "date_submitted": "2023-06-08 22:30:43",
       "date_last_activity": "2025-09-02 07:31:19",
       "last_modified": "2024-10-09 10:25:52",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/16"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/16",
+      "doi": "10.63586/1q2vt688"
     },
     {
       "id": 15,
@@ -318,7 +363,8 @@
       "date_submitted": "2023-03-13 06:31:50",
       "date_last_activity": "2025-01-22 15:24:42",
       "last_modified": "2024-10-09 09:34:42",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/15"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/15",
+      "doi": null
     },
     {
       "id": 14,
@@ -329,7 +375,8 @@
       "date_submitted": "2023-03-06 21:48:22",
       "date_last_activity": "2024-12-28 10:09:43",
       "last_modified": "2024-12-28 10:07:07",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/14"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/14",
+      "doi": null
     },
     {
       "id": 13,
@@ -340,7 +387,8 @@
       "date_submitted": "2023-01-28 20:48:12",
       "date_last_activity": "2025-09-04 12:11:51",
       "last_modified": "2023-01-28 20:48:12",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/13"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/13",
+      "doi": null
     },
     {
       "id": 12,
@@ -351,7 +399,8 @@
       "date_submitted": "2023-01-16 17:25:16",
       "date_last_activity": "2025-08-29 12:51:38",
       "last_modified": "2023-08-14 15:33:41",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/12"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/12",
+      "doi": "10.63586/tf322988"
     },
     {
       "id": 11,
@@ -362,7 +411,8 @@
       "date_submitted": "2023-01-09 23:20:30",
       "date_last_activity": "2025-08-29 12:51:37",
       "last_modified": "2023-08-14 15:31:57",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/11"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/11",
+      "doi": "10.63586/dkvg9n04"
     },
     {
       "id": 10,
@@ -373,7 +423,8 @@
       "date_submitted": "2022-10-18 02:46:19",
       "date_last_activity": "2025-10-01 14:03:39",
       "last_modified": "2025-01-13 08:44:43",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/10"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/10",
+      "doi": "10.63586/qa3crq72"
     },
     {
       "id": 9,
@@ -384,7 +435,8 @@
       "date_submitted": "2022-06-01 22:50:45",
       "date_last_activity": "2024-12-28 09:55:15",
       "last_modified": "2022-06-02 12:32:03",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/9"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/9",
+      "doi": null
     },
     {
       "id": 8,
@@ -395,7 +447,8 @@
       "date_submitted": "2022-02-16 13:27:49",
       "date_last_activity": "2022-02-21 17:36:10",
       "last_modified": "2022-02-16 13:27:49",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/8"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/8",
+      "doi": null
     },
     {
       "id": 7,
@@ -406,7 +459,8 @@
       "date_submitted": "2022-02-05 22:56:34",
       "date_last_activity": "2025-10-07 11:53:45",
       "last_modified": "2022-05-31 12:40:18",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/7"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/7",
+      "doi": "10.63586/83ewez16"
     },
     {
       "id": 6,
@@ -417,7 +471,8 @@
       "date_submitted": "2022-02-05 22:43:39",
       "date_last_activity": "2025-08-29 12:51:36",
       "last_modified": "2022-02-05 22:43:39",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/6"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/6",
+      "doi": "10.63586/86q0dq60"
     },
     {
       "id": 5,
@@ -428,7 +483,8 @@
       "date_submitted": "2022-02-05 22:18:23",
       "date_last_activity": "2023-12-22 00:27:36",
       "last_modified": "2022-02-05 22:21:07",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/5"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/5",
+      "doi": "10.63586/qs1kw088"
     },
     {
       "id": 4,
@@ -439,7 +495,8 @@
       "date_submitted": "2022-02-05 22:11:55",
       "date_last_activity": "2025-08-26 08:48:21",
       "last_modified": "2022-03-21 16:42:45",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/4"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/4",
+      "doi": "10.63586/rbktv280"
     },
     {
       "id": 3,
@@ -450,7 +507,8 @@
       "date_submitted": "2021-11-30 14:14:12",
       "date_last_activity": "2022-02-25 20:14:08",
       "last_modified": "2022-02-25 18:36:28",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/3"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/3",
+      "doi": null
     },
     {
       "id": 2,
@@ -461,7 +519,8 @@
       "date_submitted": "2021-10-04 12:09:46",
       "date_last_activity": "2025-08-29 07:49:59",
       "last_modified": "2021-10-04 12:09:46",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/2"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/2",
+      "doi": "10.63586/p5094z48"
     },
     {
       "id": 1,
@@ -472,24 +531,25 @@
       "date_submitted": "2021-08-25 17:44:44",
       "date_last_activity": "2025-08-29 07:49:57",
       "last_modified": "2022-02-14 18:05:31",
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/1"
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/1",
+      "doi": "10.63586/kzz7aj53"
     }
   ],
   "submission_status_breakdown": {
     "Draft": 4,
-    "Declined": 15,
+    "Declined": 16,
     "Published": 19
   },
   "submission_stage_breakdown": {
+    "Copyediting": 14,
     "Submission": 6,
-    "Copyediting": 13,
     "Published": 19
   },
   "user_stats": [
     {
       "id": "total",
       "name": "All Users",
-      "value": 89
+      "value": 92
     },
     {
       "id": 1,
@@ -514,17 +574,17 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 35
+      "value": 36
     },
     {
       "id": 4096,
       "name": "Reviewer",
-      "value": 49
+      "value": 51
     },
     {
       "id": 1048576,
       "name": "Reader",
-      "value": 46
+      "value": 47
     },
     {
       "id": 2097152,
@@ -537,220 +597,220 @@
       "id": 2,
       "title": "From Crime Scene to Court: How Should Future Research Address the Current Limitations in Forensic Entomology?",
       "authors": "Barnes et al.",
-      "abstract_views": 4903,
-      "galley_views": 2541,
-      "pdf_views": 2541,
+      "abstract_views": 5068,
+      "galley_views": 2597,
+      "pdf_views": 2597,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 7444,
+      "total_views": 7665,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/2",
-      "doi": null
+      "doi": "10.63586/p5094z48"
     },
     {
       "id": 7,
       "title": "Forensically important sap beetles (Coleoptera: Nitidulidae) of North America",
       "authors": "Powell et al.",
-      "abstract_views": 2197,
-      "galley_views": 1421,
-      "pdf_views": 1421,
+      "abstract_views": 2286,
+      "galley_views": 1475,
+      "pdf_views": 1475,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3618,
+      "total_views": 3761,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/7",
-      "doi": null
+      "doi": "10.63586/83ewez16"
     },
     {
       "id": 18,
       "title": "The use of blowfly larvae for offender identification during death investigations with non-consensual sexual contact",
       "authors": "Clarke et al.",
-      "abstract_views": 2488,
-      "galley_views": 1086,
-      "pdf_views": 1086,
+      "abstract_views": 2576,
+      "galley_views": 1115,
+      "pdf_views": 1115,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3574,
+      "total_views": 3691,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/18",
-      "doi": null
+      "doi": "10.63586/j0azae57"
     },
     {
       "id": 12,
       "title": "Lucilia coeruleiviridis (Diptera: Calliphoridae) larval growth rates at three constant temperatures",
       "authors": "Evan Lampert et al.",
-      "abstract_views": 1454,
-      "galley_views": 1525,
-      "pdf_views": 1525,
+      "abstract_views": 1534,
+      "galley_views": 1586,
+      "pdf_views": 1586,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2979,
+      "total_views": 3120,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/12",
-      "doi": null
+      "doi": "10.63586/tf322988"
     },
     {
       "id": 6,
       "title": "Rearing container size impacts immature development time of Phormia regina (Meigen) (Diptera: Calliphoridae) and time of colonization estimations",
       "authors": "Owings et al.",
-      "abstract_views": 1669,
-      "galley_views": 1197,
-      "pdf_views": 1197,
+      "abstract_views": 1717,
+      "galley_views": 1257,
+      "pdf_views": 1257,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2866,
+      "total_views": 2974,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/6",
-      "doi": null
+      "doi": "10.63586/86q0dq60"
     },
     {
       "id": 10,
       "title": "Impact of submergence on the survival of the later immature stages of the forensically significant blow fly Calliphora vicina R.-D. (Diptera: Calliphoridae)",
       "authors": "Yung et al.",
-      "abstract_views": 1913,
-      "galley_views": 655,
-      "pdf_views": 655,
+      "abstract_views": 2036,
+      "galley_views": 700,
+      "pdf_views": 700,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2568,
+      "total_views": 2736,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/10",
-      "doi": null
+      "doi": "10.63586/qa3crq72"
     },
     {
       "id": 4,
       "title": "Comparing baited versus non-baited subterranean insect traps for sampling forensically important soil fauna in an urban graveyard during early autumn",
       "authors": "Monzon et al.",
-      "abstract_views": 1397,
-      "galley_views": 1139,
-      "pdf_views": 1139,
+      "abstract_views": 1513,
+      "galley_views": 1193,
+      "pdf_views": 1193,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2536,
+      "total_views": 2706,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/4",
-      "doi": null
+      "doi": "10.63586/rbktv280"
     },
     {
       "id": 1,
       "title": "Entomological Specimens Obtained from Human Remains offer a Faster Option for DNA Identification",
       "authors": "Harrod",
-      "abstract_views": 1337,
-      "galley_views": 1056,
-      "pdf_views": 1056,
+      "abstract_views": 1413,
+      "galley_views": 1094,
+      "pdf_views": 1094,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2393,
+      "total_views": 2507,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/1",
-      "doi": null
+      "doi": "10.63586/kzz7aj53"
     },
     {
       "id": 16,
       "title": "The effect of methanol and ethylene glycol on the development and survival of Cochliomyia macellaria (Fabricius; Diptera: Calliphoridae)",
       "authors": "Elena G. Wilson et al.",
-      "abstract_views": 1625,
-      "galley_views": 625,
-      "pdf_views": 625,
+      "abstract_views": 1681,
+      "galley_views": 651,
+      "pdf_views": 651,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2250,
+      "total_views": 2332,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/16",
-      "doi": null
+      "doi": "10.63586/1q2vt688"
     },
     {
       "id": 28,
       "title": "Seasonal variation and the abiotic influences on blow fly (Diptera: Calliphoridae) community composition in a forested preserve in central Oklahoma, USA",
       "authors": "Kara A. Earnest et al.",
-      "abstract_views": 1401,
-      "galley_views": 487,
-      "pdf_views": 487,
+      "abstract_views": 1529,
+      "galley_views": 529,
+      "pdf_views": 529,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1888,
+      "total_views": 2058,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/28",
-      "doi": null
-    },
-    {
-      "id": 5,
-      "title": "A reference database for the DNA-based identification of North American Calliphorinae.",
-      "authors": "Picard et al.",
-      "abstract_views": 1104,
-      "galley_views": 697,
-      "pdf_views": 697,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1801,
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/5",
-      "doi": null
+      "doi": "10.63586/fn6sjw92"
     },
     {
       "id": 22,
       "title": "The impact of relative humidity on Phormia regina (Diptera Calliphoridae) oviposition",
       "authors": "Moctar et al.",
-      "abstract_views": 726,
-      "galley_views": 1048,
-      "pdf_views": 1048,
+      "abstract_views": 799,
+      "galley_views": 1107,
+      "pdf_views": 1107,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1774,
+      "total_views": 1906,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/22",
-      "doi": null
+      "doi": "10.63586/5cyawe92"
     },
     {
-      "id": 11,
-      "title": "Tracking Dermestid Beetles to Carrion: A Case Study: A Case Study",
-      "authors": "Wonhof",
-      "abstract_views": 1061,
-      "galley_views": 664,
-      "pdf_views": 664,
+      "id": 5,
+      "title": "A reference database for the DNA-based identification of North American Calliphorinae.",
+      "authors": "Picard et al.",
+      "abstract_views": 1158,
+      "galley_views": 733,
+      "pdf_views": 733,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1725,
-      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/11",
-      "doi": null
+      "total_views": 1891,
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/5",
+      "doi": "10.63586/qs1kw088"
     },
     {
       "id": 30,
       "title": "Initial Observations of Fly Color Preference at a Decomposition Scene in Nebraska",
       "authors": "Fleetwood et al.",
-      "abstract_views": 1094,
-      "galley_views": 604,
-      "pdf_views": 604,
+      "abstract_views": 1211,
+      "galley_views": 639,
+      "pdf_views": 639,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1698,
+      "total_views": 1850,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/30",
-      "doi": null
+      "doi": "10.63586/ryx0zt57"
+    },
+    {
+      "id": 11,
+      "title": "Tracking Dermestid Beetles to Carrion: A Case Study: A Case Study",
+      "authors": "Wonhof",
+      "abstract_views": 1120,
+      "galley_views": 700,
+      "pdf_views": 700,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1820,
+      "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/11",
+      "doi": "10.63586/dkvg9n04"
     },
     {
       "id": 29,
       "title": "Increasing casework and research congruency for RNA-based assays using two different transcripts from <i>Chrysomya megacephala</i> (Diptera: Calliphoridae)",
       "authors": "Smith",
-      "abstract_views": 971,
-      "galley_views": 465,
-      "pdf_views": 465,
+      "abstract_views": 1068,
+      "galley_views": 500,
+      "pdf_views": 500,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1436,
+      "total_views": 1568,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/29",
-      "doi": null
+      "doi": "10.63586/zy8zme79"
     },
     {
       "id": 23,
       "title": "Abnormal eggs laid by blow flies (Diptera, Calliphoridae) during a high-temperature experiment: A communication",
       "authors": "Monzon",
-      "abstract_views": 776,
-      "galley_views": 420,
-      "pdf_views": 420,
+      "abstract_views": 849,
+      "galley_views": 480,
+      "pdf_views": 480,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1196,
+      "total_views": 1329,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/23",
-      "doi": null
+      "doi": "10.63586/rztvdd83"
     },
     {
       "id": 8,
       "title": "Early View: The Journal of Forensic Entomology - From the Editors",
       "authors": "Picard et al.",
-      "abstract_views": 282,
-      "galley_views": 363,
-      "pdf_views": 363,
+      "abstract_views": 297,
+      "galley_views": 378,
+      "pdf_views": 378,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 645,
+      "total_views": 675,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/8",
       "doi": null
     },
@@ -758,12 +818,12 @@
       "id": 25,
       "title": "From the Editor's Desk:  The Future is Bright",
       "authors": "Brundage",
-      "abstract_views": 224,
-      "galley_views": 418,
-      "pdf_views": 418,
+      "abstract_views": 232,
+      "galley_views": 426,
+      "pdf_views": 426,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 642,
+      "total_views": 658,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/25",
       "doi": null
     },
@@ -771,12 +831,12 @@
       "id": 13,
       "title": "From the Editors: JFE Volume 1 (2023)",
       "authors": "Brundage et al.",
-      "abstract_views": 293,
-      "galley_views": 295,
-      "pdf_views": 295,
+      "abstract_views": 308,
+      "galley_views": 304,
+      "pdf_views": 304,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 588,
+      "total_views": 612,
       "url_published": "https://jfe-ojs-tamu.tdl.org/jfe/article/view/13",
       "doi": null
     }
@@ -788,8 +848,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 2411,
-      "toc_views": 2411,
+      "total_views": 2440,
+      "toc_views": 2440,
       "issue_galley_views": 0,
       "url": "https://jfe-ojs-tamu.tdl.org/jfe/issue/view/5"
     },
@@ -799,8 +859,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1408,
-      "toc_views": 1408,
+      "total_views": 1438,
+      "toc_views": 1438,
       "issue_galley_views": 0,
       "url": "https://jfe-ojs-tamu.tdl.org/jfe/issue/view/2"
     },
@@ -810,8 +870,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1171,
-      "toc_views": 1171,
+      "total_views": 1269,
+      "toc_views": 1269,
       "issue_galley_views": 0,
       "url": "https://jfe-ojs-tamu.tdl.org/jfe/issue/view/7"
     },
@@ -821,8 +881,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1028,
-      "toc_views": 1028,
+      "total_views": 1056,
+      "toc_views": 1056,
       "issue_galley_views": 0,
       "url": "https://jfe-ojs-tamu.tdl.org/jfe/issue/view/6"
     }
@@ -831,17 +891,17 @@
     "total_issues": 4,
     "published_issues": 4,
     "unpublished_issues": 0,
-    "total_submissions": 38,
+    "total_submissions": 39,
     "published_submissions": 19,
     "new_issues_in_period": 4,
-    "new_submissions_in_period": 38,
-    "total_view_count": 43621,
-    "total_abstract_views": 26915,
-    "total_galley_views": 16706,
-    "total_pdf_views": 16706,
+    "new_submissions_in_period": 39,
+    "total_view_count": 45859,
+    "total_abstract_views": 28395,
+    "total_galley_views": 17464,
+    "total_pdf_views": 17464,
     "total_html_views": 0,
     "total_other_views": 0,
-    "total_issue_views": 6018,
-    "total_users": 89
+    "total_issue_views": 6203,
+    "total_users": 92
   }
 }

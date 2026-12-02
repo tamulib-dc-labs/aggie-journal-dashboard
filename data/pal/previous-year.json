@@ -4,7 +4,7 @@
   "site_url": "https://pal-ojs-tamu.tdl.org/pal",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-23T13:04:35Z",
+  "fetched_at": "2026-12-02T00:52:00Z",
   "journal": {
     "online_issn": "1947-0037",
     "print_issn": null,
@@ -3490,7 +3490,7 @@
     {
       "id": "total",
       "name": "All Users",
-      "value": 469
+      "value": 470
     },
     {
       "id": 1,
@@ -3525,7 +3525,7 @@
     {
       "id": 1048576,
       "name": "Reader",
-      "value": 332
+      "value": 333
     },
     {
       "id": 2097152,
@@ -4728,6 +4728,6 @@
     "total_html_views": 0,
     "total_other_views": 0,
     "total_issue_views": 3060,
-    "total_users": 469
+    "total_users": 470
   }
 }

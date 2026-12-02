@@ -1,6 +1,6 @@
 {
   "site_name": "dlrapj",
-  "fetched_at": "2026-11-23T13:11:12Z",
+  "fetched_at": "2026-12-02T01:27:05Z",
   "issns": [
     "2375-2777"
   ],
@@ -114,7 +114,7 @@
       "year": 2024,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 14
+      "cited_by_count": 13
     },
     {
       "year": 2025,
@@ -126,7 +126,7 @@
       "year": 2026,
       "works_count": 0,
       "oa_works_count": 0,
-      "cited_by_count": 7
+      "cited_by_count": 8
     }
   ],
   "top_topics": [
@@ -245,7 +245,7 @@
       "title": "Using Virtual Exchange to Foster Global Competence and Collaborative Leadership in Teacher Education",
       "year": 2021,
       "type": "article",
-      "cited_by_count": 18,
+      "cited_by_count": 17,
       "oa_status": "diamond",
       "primary_topic": "Global Education and Multiculturalism",
       "field": "Social Sciences",
@@ -271,7 +271,7 @@
       "title": "Technology-Enhanced Language Education Revisited: A Developmental Perspective",
       "year": 2021,
       "type": "article",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "oa_status": "diamond",
       "primary_topic": "English Language Learning and Teaching",
       "field": "Social Sciences",

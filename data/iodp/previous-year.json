@@ -4,7 +4,17 @@
   "site_url": "https://iodp-ojs-tamu.tdl.org/iodp",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-01T12:45:19Z",
+  "fetched_at": "2026-12-02T00:57:06Z",
+  "journal": {
+    "online_issn": "2377-3189",
+    "print_issn": null,
+    "issns": [
+      "2377-3189"
+    ],
+    "issn_source": "ojs",
+    "doi_prefix": "10.14379",
+    "dois_enabled": true
+  },
   "issues": [
     {
       "id": 1,
@@ -21,6 +31,18 @@
   ],
   "submissions": [
     {
+      "id": 199,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 3,
+      "stage_label": "Copyediting",
+      "date_submitted": "2026-11-12 08:55:30",
+      "date_last_activity": "2026-11-30 06:17:47",
+      "last_modified": "2026-11-12 08:55:30",
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/199",
+      "doi": null
+    },
+    {
       "id": 198,
       "status": 1,
       "status_label": "Draft",
@@ -29,7 +51,8 @@
       "date_submitted": "2026-08-05 16:52:03",
       "date_last_activity": "2026-08-05 17:13:14",
       "last_modified": "2026-08-05 16:52:03",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/198"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/198",
+      "doi": null
     },
     {
       "id": 197,
@@ -40,7 +63,8 @@
       "date_submitted": "2026-07-31 05:15:33",
       "date_last_activity": "2026-09-15 12:57:21",
       "last_modified": "2026-07-31 05:15:33",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/197"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/197",
+      "doi": "10.14379/"
     },
     {
       "id": 196,
@@ -51,18 +75,20 @@
       "date_submitted": "2026-07-17 17:43:51",
       "date_last_activity": "2026-10-28 12:58:49",
       "last_modified": "2026-07-17 17:43:51",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/196"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/196",
+      "doi": "10.14379/"
     },
     {
       "id": 195,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 3,
-      "stage_label": "Copyediting",
+      "status": 5,
+      "status_label": "Stalled",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-07-17 17:04:05",
-      "date_last_activity": "2026-10-05 15:34:29",
+      "date_last_activity": "2026-11-16 07:19:19",
       "last_modified": "2026-09-10 14:35:24",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/195"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/195",
+      "doi": null
     },
     {
       "id": 194,
@@ -71,9 +97,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-07-17 06:32:21",
-      "date_last_activity": "2026-10-28 08:49:07",
+      "date_last_activity": "2026-11-30 10:11:26",
       "last_modified": "2026-07-17 06:32:21",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/194"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/194",
+      "doi": null
     },
     {
       "id": 193,
@@ -84,7 +111,8 @@
       "date_submitted": "2026-07-09 09:41:38",
       "date_last_activity": "2026-09-04 14:43:10",
       "last_modified": "2026-07-09 09:41:38",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/193"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/193",
+      "doi": null
     },
     {
       "id": 192,
@@ -95,7 +123,8 @@
       "date_submitted": "2026-06-17 03:35:57",
       "date_last_activity": "2026-10-02 12:11:29",
       "last_modified": "2026-07-20 11:17:05",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/192"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/192",
+      "doi": "10.14379/"
     },
     {
       "id": 191,
@@ -106,7 +135,8 @@
       "date_submitted": "2026-04-29 22:22:26",
       "date_last_activity": "2026-08-10 06:22:14",
       "last_modified": "2026-04-29 22:22:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/191"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/191",
+      "doi": "10.14379/"
     },
     {
       "id": 190,
@@ -115,9 +145,10 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-04-13 18:34:29",
-      "date_last_activity": "2026-10-11 15:14:24",
+      "date_last_activity": "2026-11-26 20:33:06",
       "last_modified": "2026-04-13 18:34:29",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/190"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/190",
+      "doi": null
     },
     {
       "id": 189,
@@ -128,7 +159,8 @@
       "date_submitted": "2026-03-24 22:05:16",
       "date_last_activity": "2026-08-04 08:41:15",
       "last_modified": "2026-03-24 22:05:16",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/189"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/189",
+      "doi": "10.14379/"
     },
     {
       "id": 188,
@@ -139,7 +171,8 @@
       "date_submitted": "2026-02-07 11:26:45",
       "date_last_activity": "2026-06-09 06:41:18",
       "last_modified": "2026-02-07 11:26:45",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/188"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/188",
+      "doi": "10.14379/"
     },
     {
       "id": 187,
@@ -150,7 +183,8 @@
       "date_submitted": "2026-01-30 15:01:01",
       "date_last_activity": "2026-08-11 08:34:53",
       "last_modified": "2026-01-30 15:01:01",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/187"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/187",
+      "doi": "10.14379/"
     },
     {
       "id": 186,
@@ -161,7 +195,8 @@
       "date_submitted": "2026-01-20 11:52:19",
       "date_last_activity": "2026-04-06 13:58:18",
       "last_modified": "2026-01-20 11:52:19",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/186"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/186",
+      "doi": "10.14379/"
     },
     {
       "id": 185,
@@ -172,7 +207,8 @@
       "date_submitted": "2026-01-09 10:14:39",
       "date_last_activity": "2026-05-12 13:08:12",
       "last_modified": "2026-01-09 10:14:39",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/185"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/185",
+      "doi": "10.14379/"
     },
     {
       "id": 182,
@@ -183,7 +219,8 @@
       "date_submitted": "2026-01-06 18:04:39",
       "date_last_activity": "2026-10-05 06:57:15",
       "last_modified": "2026-01-06 18:04:39",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/182"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/182",
+      "doi": "10.14379/"
     },
     {
       "id": 183,
@@ -194,7 +231,8 @@
       "date_submitted": "2026-01-02 15:30:15",
       "date_last_activity": "2026-02-18 12:17:20",
       "last_modified": "2026-01-02 15:30:15",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/183"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/183",
+      "doi": "10.14379/"
     },
     {
       "id": 181,
@@ -205,7 +243,8 @@
       "date_submitted": "2025-10-25 06:07:43",
       "date_last_activity": "2026-02-05 12:15:19",
       "last_modified": "2025-10-25 06:07:43",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/181"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/181",
+      "doi": "10.14379/"
     },
     {
       "id": 149,
@@ -216,7 +255,8 @@
       "date_submitted": "2025-10-06 09:19:17",
       "date_last_activity": "2025-10-06 09:19:17",
       "last_modified": "2025-10-06 09:19:17",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/149"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/149",
+      "doi": null
     },
     {
       "id": 117,
@@ -227,7 +267,8 @@
       "date_submitted": "2025-10-06 09:18:07",
       "date_last_activity": "2025-10-06 09:18:08",
       "last_modified": "2025-10-06 09:18:07",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/117"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/117",
+      "doi": null
     },
     {
       "id": 179,
@@ -238,7 +279,8 @@
       "date_submitted": "2025-10-06 09:15:47",
       "date_last_activity": "2025-10-06 09:15:49",
       "last_modified": "2025-10-06 09:15:47",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/179"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/179",
+      "doi": null
     },
     {
       "id": 180,
@@ -249,7 +291,8 @@
       "date_submitted": "2025-10-06 09:13:50",
       "date_last_activity": "2025-10-06 09:13:52",
       "last_modified": "2025-10-06 09:13:50",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/180"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/180",
+      "doi": null
     },
     {
       "id": 178,
@@ -260,7 +303,8 @@
       "date_submitted": "2025-09-25 17:49:09",
       "date_last_activity": "2025-09-25 17:49:11",
       "last_modified": "2025-09-25 17:49:10",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/178"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/178",
+      "doi": null
     },
     {
       "id": 177,
@@ -271,7 +315,8 @@
       "date_submitted": "2025-09-12 15:10:59",
       "date_last_activity": "2025-12-11 14:55:32",
       "last_modified": "2025-09-12 15:10:59",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/177"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/177",
+      "doi": "10.14379/"
     },
     {
       "id": 176,
@@ -282,7 +327,8 @@
       "date_submitted": "2025-08-22 11:59:19",
       "date_last_activity": "2025-08-22 11:59:23",
       "last_modified": "2025-08-22 11:59:19",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/176"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/176",
+      "doi": null
     },
     {
       "id": 175,
@@ -293,7 +339,8 @@
       "date_submitted": "2025-08-12 11:20:27",
       "date_last_activity": "2025-10-09 11:07:27",
       "last_modified": "2025-08-12 11:20:27",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/175"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/175",
+      "doi": "10.14379/"
     },
     {
       "id": 174,
@@ -304,7 +351,8 @@
       "date_submitted": "2025-08-11 06:38:42",
       "date_last_activity": "2025-08-11 06:43:12",
       "last_modified": "2025-08-11 06:38:42",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/174"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/174",
+      "doi": null
     },
     {
       "id": 173,
@@ -315,7 +363,8 @@
       "date_submitted": "2025-07-31 14:44:37",
       "date_last_activity": "2025-10-10 10:12:53",
       "last_modified": "2025-08-20 13:24:52",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/173"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/173",
+      "doi": "10.14379/"
     },
     {
       "id": 172,
@@ -326,7 +375,8 @@
       "date_submitted": "2025-07-03 17:46:57",
       "date_last_activity": "2025-10-09 06:15:59",
       "last_modified": "2025-08-01 03:36:00",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/172"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/172",
+      "doi": "10.14379/"
     },
     {
       "id": 171,
@@ -337,7 +387,8 @@
       "date_submitted": "2025-07-01 14:50:34",
       "date_last_activity": "2025-12-01 12:18:14",
       "last_modified": "2025-08-04 15:17:55",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/171"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/171",
+      "doi": "10.14379/"
     },
     {
       "id": 170,
@@ -348,7 +399,8 @@
       "date_submitted": "2025-06-21 03:49:25",
       "date_last_activity": "2025-11-05 07:05:04",
       "last_modified": "2025-06-21 03:49:25",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/170"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/170",
+      "doi": "10.14379/"
     },
     {
       "id": 169,
@@ -359,7 +411,8 @@
       "date_submitted": "2025-06-20 14:15:08",
       "date_last_activity": "2025-10-06 07:48:14",
       "last_modified": "2025-06-20 14:15:08",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/169"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/169",
+      "doi": "10.14379/"
     },
     {
       "id": 168,
@@ -370,7 +423,8 @@
       "date_submitted": "2025-06-20 10:00:37",
       "date_last_activity": "2025-10-20 08:21:09",
       "last_modified": "2025-06-20 10:00:37",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/168"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/168",
+      "doi": "10.14379/"
     },
     {
       "id": 167,
@@ -381,7 +435,8 @@
       "date_submitted": "2025-06-04 11:54:18",
       "date_last_activity": "2025-07-17 07:03:26",
       "last_modified": "2025-06-04 11:54:18",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/167"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/167",
+      "doi": "10.14379/"
     },
     {
       "id": 164,
@@ -392,7 +447,8 @@
       "date_submitted": "2025-05-26 08:52:30",
       "date_last_activity": "2025-10-20 06:18:55",
       "last_modified": "2025-05-26 08:52:30",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/164"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/164",
+      "doi": "10.14379/"
     },
     {
       "id": 166,
@@ -403,7 +459,8 @@
       "date_submitted": "2025-05-23 23:19:45",
       "date_last_activity": "2025-08-11 08:25:03",
       "last_modified": "2025-05-23 23:19:45",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/166"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/166",
+      "doi": "10.14379/"
     },
     {
       "id": 165,
@@ -414,7 +471,8 @@
       "date_submitted": "2025-05-20 17:20:23",
       "date_last_activity": "2025-08-12 14:08:34",
       "last_modified": "2025-05-20 17:20:23",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/165"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/165",
+      "doi": "10.14379/"
     },
     {
       "id": 163,
@@ -425,7 +483,8 @@
       "date_submitted": "2025-05-20 13:14:36",
       "date_last_activity": "2026-01-22 13:18:35",
       "last_modified": "2025-05-20 13:14:36",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/163"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/163",
+      "doi": "10.14379/"
     },
     {
       "id": 162,
@@ -436,7 +495,8 @@
       "date_submitted": "2025-02-09 10:08:10",
       "date_last_activity": "2025-04-14 11:43:51",
       "last_modified": "2025-02-09 10:08:10",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/162"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/162",
+      "doi": "10.14379/"
     },
     {
       "id": 161,
@@ -447,7 +507,8 @@
       "date_submitted": "2024-12-29 14:37:45",
       "date_last_activity": "2025-02-20 13:41:10",
       "last_modified": "2024-12-29 14:37:45",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/161"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/161",
+      "doi": "10.14379/"
     },
     {
       "id": 160,
@@ -458,7 +519,8 @@
       "date_submitted": "2024-12-12 10:59:52",
       "date_last_activity": "2025-06-09 09:23:36",
       "last_modified": "2024-12-12 10:59:52",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/160"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/160",
+      "doi": "10.14379/"
     },
     {
       "id": 159,
@@ -469,7 +531,8 @@
       "date_submitted": "2024-11-21 10:54:32",
       "date_last_activity": "2025-03-10 11:08:46",
       "last_modified": "2025-01-14 08:46:01",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/159"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/159",
+      "doi": "10.14379/"
     },
     {
       "id": 158,
@@ -480,7 +543,8 @@
       "date_submitted": "2024-10-14 13:25:59",
       "date_last_activity": "2024-10-14 13:26:01",
       "last_modified": "2024-10-14 13:25:59",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/158"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/158",
+      "doi": null
     },
     {
       "id": 157,
@@ -491,7 +555,8 @@
       "date_submitted": "2024-10-14 13:17:50",
       "date_last_activity": "2024-10-14 13:18:59",
       "last_modified": "2024-10-14 13:17:50",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/157"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/157",
+      "doi": null
     },
     {
       "id": 156,
@@ -502,7 +567,8 @@
       "date_submitted": "2024-10-14 12:03:12",
       "date_last_activity": "2024-10-14 12:03:14",
       "last_modified": "2024-10-14 12:03:12",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/156"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/156",
+      "doi": null
     },
     {
       "id": 155,
@@ -513,7 +579,8 @@
       "date_submitted": "2024-10-14 11:30:44",
       "date_last_activity": "2024-10-14 11:30:46",
       "last_modified": "2024-10-14 11:30:44",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/155"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/155",
+      "doi": null
     },
     {
       "id": 154,
@@ -524,7 +591,8 @@
       "date_submitted": "2024-10-14 11:25:55",
       "date_last_activity": "2024-10-14 11:25:58",
       "last_modified": "2024-10-14 11:25:55",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/154"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/154",
+      "doi": null
     },
     {
       "id": 153,
@@ -535,7 +603,8 @@
       "date_submitted": "2024-10-11 07:33:57",
       "date_last_activity": "2024-10-11 07:36:27",
       "last_modified": "2024-10-11 07:33:57",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/153"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/153",
+      "doi": null
     },
     {
       "id": 152,
@@ -546,7 +615,8 @@
       "date_submitted": "2024-10-11 07:14:01",
       "date_last_activity": "2024-10-11 07:14:04",
       "last_modified": "2024-10-11 07:14:01",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/152"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/152",
+      "doi": null
     },
     {
       "id": 151,
@@ -557,7 +627,8 @@
       "date_submitted": "2024-10-01 10:04:08",
       "date_last_activity": "2025-02-27 13:51:40",
       "last_modified": "2024-10-09 11:02:00",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/151"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/151",
+      "doi": "10.14379/"
     },
     {
       "id": 150,
@@ -568,7 +639,8 @@
       "date_submitted": "2024-09-18 06:12:03",
       "date_last_activity": "2024-09-18 06:12:08",
       "last_modified": "2024-09-18 06:12:03",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/150"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/150",
+      "doi": null
     },
     {
       "id": 148,
@@ -579,7 +651,8 @@
       "date_submitted": "2024-09-04 01:30:52",
       "date_last_activity": "2024-11-13 06:11:42",
       "last_modified": "2024-09-04 01:30:52",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/148"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/148",
+      "doi": "10.14379/"
     },
     {
       "id": 147,
@@ -590,7 +663,8 @@
       "date_submitted": "2024-08-12 15:11:46",
       "date_last_activity": "2024-09-11 09:58:23",
       "last_modified": "2024-08-12 15:11:46",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/147"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/147",
+      "doi": "10.14379/"
     },
     {
       "id": 146,
@@ -601,7 +675,8 @@
       "date_submitted": "2024-08-08 05:16:31",
       "date_last_activity": "2025-02-07 10:37:33",
       "last_modified": "2024-08-08 05:16:31",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/146"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/146",
+      "doi": "10.14379/"
     },
     {
       "id": 145,
@@ -612,7 +687,8 @@
       "date_submitted": "2024-08-04 13:33:05",
       "date_last_activity": "2025-01-10 13:43:49",
       "last_modified": "2024-08-04 13:33:05",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/145"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/145",
+      "doi": null
     },
     {
       "id": 144,
@@ -623,7 +699,8 @@
       "date_submitted": "2024-07-29 09:08:33",
       "date_last_activity": "2025-03-17 15:12:59",
       "last_modified": "2024-07-29 09:08:33",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/144"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/144",
+      "doi": "10.14379/"
     },
     {
       "id": 132,
@@ -634,7 +711,8 @@
       "date_submitted": "2024-06-12 15:27:25",
       "date_last_activity": "2024-09-18 15:08:08",
       "last_modified": "2024-06-12 15:27:25",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/132"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/132",
+      "doi": "10.14379/"
     },
     {
       "id": 127,
@@ -645,7 +723,8 @@
       "date_submitted": "2024-05-20 08:20:16",
       "date_last_activity": "2024-05-20 10:19:06",
       "last_modified": "2024-05-20 08:20:16",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/127"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/127",
+      "doi": "10.14379/"
     },
     {
       "id": 126,
@@ -656,7 +735,8 @@
       "date_submitted": "2024-05-14 13:44:43",
       "date_last_activity": "2024-05-20 10:20:21",
       "last_modified": "2024-05-14 13:44:43",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/126"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/126",
+      "doi": "10.14379/"
     },
     {
       "id": 125,
@@ -667,7 +747,8 @@
       "date_submitted": "2024-05-14 13:38:01",
       "date_last_activity": "2024-06-14 09:56:01",
       "last_modified": "2024-05-14 13:38:01",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/125"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/125",
+      "doi": null
     },
     {
       "id": 121,
@@ -678,7 +759,8 @@
       "date_submitted": "2024-05-08 13:36:03",
       "date_last_activity": "2024-05-08 13:48:30",
       "last_modified": "2024-05-08 13:36:03",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/121"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/121",
+      "doi": null
     },
     {
       "id": 120,
@@ -689,7 +771,8 @@
       "date_submitted": "2024-05-08 06:51:21",
       "date_last_activity": "2024-05-13 07:19:51",
       "last_modified": "2024-05-08 06:51:21",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/120"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/120",
+      "doi": "10.14379/"
     },
     {
       "id": 119,
@@ -700,7 +783,8 @@
       "date_submitted": "2024-05-07 14:34:13",
       "date_last_activity": "2024-05-08 13:56:32",
       "last_modified": "2024-05-07 14:34:13",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/119"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/119",
+      "doi": null
     },
     {
       "id": 118,
@@ -711,7 +795,8 @@
       "date_submitted": "2024-05-07 14:17:26",
       "date_last_activity": "2024-05-13 07:13:17",
       "last_modified": "2024-05-07 14:17:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/118"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/118",
+      "doi": null
     },
     {
       "id": 109,
@@ -722,7 +807,8 @@
       "date_submitted": "2024-04-26 12:10:59",
       "date_last_activity": "2024-11-04 05:54:04",
       "last_modified": "2024-04-26 12:10:59",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/109"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/109",
+      "doi": "10.14379/"
     },
     {
       "id": 107,
@@ -733,7 +819,8 @@
       "date_submitted": "2024-02-20 13:17:18",
       "date_last_activity": "2024-04-04 19:32:06",
       "last_modified": "2024-03-06 21:48:08",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/107"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/107",
+      "doi": null
     },
     {
       "id": 105,
@@ -744,7 +831,8 @@
       "date_submitted": "2024-02-01 05:21:47",
       "date_last_activity": "2024-04-10 12:55:35",
       "last_modified": "2024-02-13 21:04:17",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/105"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/105",
+      "doi": null
     },
     {
       "id": 103,
@@ -755,7 +843,8 @@
       "date_submitted": "2024-01-25 10:55:38",
       "date_last_activity": "2024-02-20 14:20:35",
       "last_modified": "2024-01-25 20:14:49",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/103"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/103",
+      "doi": null
     },
     {
       "id": 102,
@@ -766,7 +855,8 @@
       "date_submitted": "2024-01-11 20:45:32",
       "date_last_activity": "2024-07-15 10:44:43",
       "last_modified": "2024-07-02 06:06:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/102"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/102",
+      "doi": "10.14379/"
     },
     {
       "id": 101,
@@ -777,7 +867,8 @@
       "date_submitted": "2023-12-13 19:17:04",
       "date_last_activity": "2024-02-13 19:52:51",
       "last_modified": "2024-01-19 12:27:23",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/101"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/101",
+      "doi": null
     },
     {
       "id": 100,
@@ -788,7 +879,8 @@
       "date_submitted": "2023-11-25 17:06:34",
       "date_last_activity": "2025-01-10 11:17:09",
       "last_modified": "2023-12-01 14:03:10",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/100"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/100",
+      "doi": "10.14379/"
     },
     {
       "id": 99,
@@ -799,7 +891,8 @@
       "date_submitted": "2023-11-03 14:48:35",
       "date_last_activity": "2024-08-07 07:14:08",
       "last_modified": "2024-05-24 07:59:42",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/99"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/99",
+      "doi": "10.14379/"
     },
     {
       "id": 91,
@@ -810,7 +903,8 @@
       "date_submitted": "2023-10-18 21:34:18",
       "date_last_activity": "2024-07-01 06:18:33",
       "last_modified": "2023-11-07 13:55:08",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/91"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/91",
+      "doi": null
     },
     {
       "id": 98,
@@ -821,7 +915,8 @@
       "date_submitted": "2023-10-16 09:13:08",
       "date_last_activity": "2024-01-10 14:19:42",
       "last_modified": "2023-11-13 18:07:56",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/98"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/98",
+      "doi": null
     },
     {
       "id": 97,
@@ -832,7 +927,8 @@
       "date_submitted": "2023-10-15 02:19:14",
       "date_last_activity": "2024-01-09 20:26:52",
       "last_modified": "2023-11-10 15:09:59",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/97"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/97",
+      "doi": null
     },
     {
       "id": 96,
@@ -843,7 +939,8 @@
       "date_submitted": "2023-10-14 11:35:44",
       "date_last_activity": "2024-01-31 12:14:25",
       "last_modified": "2023-11-08 20:54:05",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/96"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/96",
+      "doi": null
     },
     {
       "id": 95,
@@ -854,7 +951,8 @@
       "date_submitted": "2023-10-13 22:13:55",
       "date_last_activity": "2024-01-16 18:21:43",
       "last_modified": "2023-11-08 14:57:10",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/95"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/95",
+      "doi": null
     },
     {
       "id": 94,
@@ -865,7 +963,8 @@
       "date_submitted": "2023-10-13 15:12:46",
       "date_last_activity": "2024-01-16 16:11:21",
       "last_modified": "2023-11-08 14:59:05",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/94"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/94",
+      "doi": null
     },
     {
       "id": 93,
@@ -876,7 +975,8 @@
       "date_submitted": "2023-10-13 13:41:12",
       "date_last_activity": "2024-01-09 19:49:26",
       "last_modified": "2023-10-31 17:15:54",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/93"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/93",
+      "doi": null
     },
     {
       "id": 92,
@@ -887,7 +987,8 @@
       "date_submitted": "2023-10-12 22:16:45",
       "date_last_activity": "2024-01-09 12:10:14",
       "last_modified": "2023-10-31 17:17:49",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/92"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/92",
+      "doi": null
     },
     {
       "id": 90,
@@ -898,7 +999,8 @@
       "date_submitted": "2023-09-19 21:50:32",
       "date_last_activity": "2024-07-01 06:55:14",
       "last_modified": "2024-05-08 12:57:32",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/90"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/90",
+      "doi": "10.14379/"
     },
     {
       "id": 89,
@@ -909,7 +1011,8 @@
       "date_submitted": "2023-09-06 19:43:09",
       "date_last_activity": "2024-07-01 06:14:27",
       "last_modified": "2023-10-26 18:47:38",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/89"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/89",
+      "doi": null
     },
     {
       "id": 88,
@@ -920,7 +1023,8 @@
       "date_submitted": "2023-09-05 15:41:18",
       "date_last_activity": "2024-07-01 06:14:03",
       "last_modified": "2023-10-18 17:47:56",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/88"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/88",
+      "doi": null
     },
     {
       "id": 87,
@@ -931,7 +1035,8 @@
       "date_submitted": "2023-08-25 05:46:13",
       "date_last_activity": "2024-10-22 14:23:55",
       "last_modified": "2023-10-13 14:54:03",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/87"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/87",
+      "doi": null
     },
     {
       "id": 85,
@@ -942,7 +1047,8 @@
       "date_submitted": "2023-06-10 02:21:07",
       "date_last_activity": "2025-07-15 18:46:43",
       "last_modified": "2023-08-01 19:49:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/85"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/85",
+      "doi": "10.14379/"
     },
     {
       "id": 84,
@@ -953,7 +1059,8 @@
       "date_submitted": "2023-03-31 14:40:20",
       "date_last_activity": "2024-01-04 20:46:09",
       "last_modified": "2023-08-01 13:17:29",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/84"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/84",
+      "doi": null
     },
     {
       "id": 83,
@@ -964,7 +1071,8 @@
       "date_submitted": "2023-02-21 12:49:05",
       "date_last_activity": "2023-04-04 19:06:15",
       "last_modified": "2023-02-27 19:15:25",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/83"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/83",
+      "doi": null
     },
     {
       "id": 82,
@@ -975,7 +1083,8 @@
       "date_submitted": "2023-01-10 06:04:08",
       "date_last_activity": "2023-04-11 13:34:02",
       "last_modified": "2023-02-20 14:53:49",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/82"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/82",
+      "doi": null
     },
     {
       "id": 81,
@@ -986,7 +1095,8 @@
       "date_submitted": "2022-12-08 14:02:13",
       "date_last_activity": "2023-02-01 21:05:07",
       "last_modified": "2023-01-08 23:00:57",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/81"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/81",
+      "doi": null
     },
     {
       "id": 80,
@@ -997,7 +1107,8 @@
       "date_submitted": "2022-09-08 05:42:14",
       "date_last_activity": "2022-11-29 14:55:56",
       "last_modified": "2022-09-20 15:09:16",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/80"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/80",
+      "doi": null
     },
     {
       "id": 79,
@@ -1008,7 +1119,8 @@
       "date_submitted": "2022-08-10 12:37:24",
       "date_last_activity": "2022-10-21 13:28:03",
       "last_modified": "2022-09-02 04:07:11",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/79"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/79",
+      "doi": null
     },
     {
       "id": 78,
@@ -1019,7 +1131,8 @@
       "date_submitted": "2022-08-02 09:07:55",
       "date_last_activity": "2023-01-06 14:13:27",
       "last_modified": "2022-12-01 13:51:02",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/78"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/78",
+      "doi": null
     },
     {
       "id": 77,
@@ -1030,7 +1143,8 @@
       "date_submitted": "2022-07-24 19:23:04",
       "date_last_activity": "2023-03-21 17:50:14",
       "last_modified": "2022-12-08 17:18:06",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/77"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/77",
+      "doi": null
     },
     {
       "id": 76,
@@ -1041,7 +1155,8 @@
       "date_submitted": "2022-06-09 11:09:48",
       "date_last_activity": "2022-09-15 19:02:21",
       "last_modified": "2022-07-14 15:52:00",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/76"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/76",
+      "doi": null
     },
     {
       "id": 75,
@@ -1052,7 +1167,8 @@
       "date_submitted": "2022-06-07 01:22:46",
       "date_last_activity": "2022-08-29 13:43:38",
       "last_modified": "2022-06-29 16:35:21",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/75"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/75",
+      "doi": "10.14379/iodp.proc.367368.204.2022"
     },
     {
       "id": 74,
@@ -1063,7 +1179,8 @@
       "date_submitted": "2022-05-03 23:50:23",
       "date_last_activity": "2022-10-10 19:16:19",
       "last_modified": "2022-06-07 14:28:09",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/74"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/74",
+      "doi": "10.14379/iodp.proc.354.204.2022"
     },
     {
       "id": 73,
@@ -1074,7 +1191,8 @@
       "date_submitted": "2022-04-12 16:45:18",
       "date_last_activity": "2022-06-14 09:06:02",
       "last_modified": "2022-05-02 15:07:07",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/73"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/73",
+      "doi": null
     },
     {
       "id": 72,
@@ -1085,7 +1203,8 @@
       "date_submitted": "2022-03-15 18:25:19",
       "date_last_activity": "2022-06-28 13:20:44",
       "last_modified": "2022-03-18 07:55:54",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/72"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/72",
+      "doi": null
     },
     {
       "id": 71,
@@ -1096,7 +1215,8 @@
       "date_submitted": "2022-02-19 14:46:31",
       "date_last_activity": "2022-04-15 11:18:47",
       "last_modified": "2022-03-10 11:09:37",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/71"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/71",
+      "doi": null
     },
     {
       "id": 70,
@@ -1107,7 +1227,8 @@
       "date_submitted": "2022-02-19 14:39:09",
       "date_last_activity": "2022-04-15 11:24:21",
       "last_modified": "2022-03-10 11:07:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/70"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/70",
+      "doi": null
     },
     {
       "id": 68,
@@ -1118,7 +1239,8 @@
       "date_submitted": "2022-02-01 10:35:48",
       "date_last_activity": "2022-05-04 15:15:06",
       "last_modified": "2022-03-09 12:47:47",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/68"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/68",
+      "doi": null
     },
     {
       "id": 67,
@@ -1129,7 +1251,8 @@
       "date_submitted": "2022-01-13 14:31:30",
       "date_last_activity": "2022-03-04 14:57:27",
       "last_modified": "2022-01-13 14:31:30",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/67"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/67",
+      "doi": null
     },
     {
       "id": 66,
@@ -1140,7 +1263,8 @@
       "date_submitted": "2021-12-20 16:16:20",
       "date_last_activity": "2022-01-06 09:28:01",
       "last_modified": "2021-12-20 16:16:20",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/66"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/66",
+      "doi": null
     },
     {
       "id": 65,
@@ -1151,7 +1275,8 @@
       "date_submitted": "2021-12-19 21:53:58",
       "date_last_activity": "2022-04-25 13:39:47",
       "last_modified": "2022-01-20 15:29:55",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/65"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/65",
+      "doi": null
     },
     {
       "id": 64,
@@ -1162,7 +1287,8 @@
       "date_submitted": "2021-12-11 03:44:01",
       "date_last_activity": "2022-02-22 10:48:39",
       "last_modified": "2022-01-03 14:45:00",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/64"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/64",
+      "doi": null
     },
     {
       "id": 62,
@@ -1173,7 +1299,8 @@
       "date_submitted": "2021-08-31 17:02:05",
       "date_last_activity": "2022-01-20 13:43:38",
       "last_modified": "2021-10-14 14:49:44",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/62"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/62",
+      "doi": null
     },
     {
       "id": 61,
@@ -1184,7 +1311,8 @@
       "date_submitted": "2021-06-22 12:32:19",
       "date_last_activity": "2022-01-20 14:47:37",
       "last_modified": "2021-07-27 13:51:19",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/61"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/61",
+      "doi": null
     },
     {
       "id": 56,
@@ -1195,7 +1323,8 @@
       "date_submitted": "2021-05-17 17:25:07",
       "date_last_activity": "2021-10-04 09:05:31",
       "last_modified": "2021-06-07 11:17:11",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/56"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/56",
+      "doi": null
     },
     {
       "id": 59,
@@ -1206,7 +1335,8 @@
       "date_submitted": "2021-05-03 18:18:53",
       "date_last_activity": "2022-02-02 09:07:41",
       "last_modified": "2021-06-08 11:54:58",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/59"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/59",
+      "doi": null
     },
     {
       "id": 58,
@@ -1217,7 +1347,8 @@
       "date_submitted": "2021-04-13 18:56:18",
       "date_last_activity": "2021-12-09 16:59:32",
       "last_modified": "2021-11-30 15:11:23",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/58"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/58",
+      "doi": null
     },
     {
       "id": 55,
@@ -1228,7 +1359,8 @@
       "date_submitted": "2021-04-08 20:14:30",
       "date_last_activity": "2022-03-28 12:04:09",
       "last_modified": "2021-11-18 08:09:43",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/55"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/55",
+      "doi": null
     },
     {
       "id": 53,
@@ -1239,7 +1371,8 @@
       "date_submitted": "2021-03-29 13:54:13",
       "date_last_activity": "2022-03-30 11:42:37",
       "last_modified": "2021-03-29 13:57:54",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/53"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/53",
+      "doi": null
     },
     {
       "id": 52,
@@ -1250,7 +1383,8 @@
       "date_submitted": "2021-02-02 17:40:05",
       "date_last_activity": "2021-06-08 07:54:11",
       "last_modified": "2021-03-01 12:58:43",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/52"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/52",
+      "doi": null
     },
     {
       "id": 51,
@@ -1261,7 +1395,8 @@
       "date_submitted": "2021-01-22 16:16:26",
       "date_last_activity": "2021-06-15 13:39:36",
       "last_modified": "2021-01-22 16:16:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/51"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/51",
+      "doi": null
     },
     {
       "id": 48,
@@ -1272,7 +1407,8 @@
       "date_submitted": "2021-01-11 11:40:32",
       "date_last_activity": "2021-06-08 07:57:25",
       "last_modified": "2021-01-11 11:40:32",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/48"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/48",
+      "doi": null
     },
     {
       "id": 47,
@@ -1283,7 +1419,8 @@
       "date_submitted": "2020-12-15 14:26:35",
       "date_last_activity": "2022-05-03 16:58:56",
       "last_modified": "2021-08-24 15:11:54",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/47"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/47",
+      "doi": null
     },
     {
       "id": 44,
@@ -1294,7 +1431,8 @@
       "date_submitted": "2020-11-17 10:04:54",
       "date_last_activity": "2021-06-08 07:55:45",
       "last_modified": "2020-12-18 12:24:56",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/44"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/44",
+      "doi": null
     },
     {
       "id": 45,
@@ -1305,7 +1443,8 @@
       "date_submitted": "2020-11-12 14:00:22",
       "date_last_activity": "2021-01-12 09:29:43",
       "last_modified": "2020-11-23 13:22:17",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/45"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/45",
+      "doi": null
     },
     {
       "id": 38,
@@ -1316,7 +1455,8 @@
       "date_submitted": "2020-10-16 16:53:15",
       "date_last_activity": "2021-06-08 07:53:14",
       "last_modified": "2020-12-16 16:55:26",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/38"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/38",
+      "doi": null
     },
     {
       "id": 37,
@@ -1327,7 +1467,8 @@
       "date_submitted": "2020-10-15 19:38:05",
       "date_last_activity": "2021-06-08 07:52:16",
       "last_modified": "2020-12-01 14:52:15",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/37"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/37",
+      "doi": null
     },
     {
       "id": 34,
@@ -1338,7 +1479,8 @@
       "date_submitted": "2020-10-08 19:50:55",
       "date_last_activity": "2021-06-29 16:24:48",
       "last_modified": "2021-06-02 13:56:57",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/34"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/34",
+      "doi": null
     },
     {
       "id": 33,
@@ -1349,7 +1491,8 @@
       "date_submitted": "2020-09-25 20:49:45",
       "date_last_activity": "2021-06-15 13:37:32",
       "last_modified": "2020-12-01 14:51:21",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/33"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/33",
+      "doi": null
     },
     {
       "id": 86,
@@ -1360,25 +1503,26 @@
       "date_submitted": null,
       "date_last_activity": "2023-08-10 16:31:03",
       "last_modified": "2023-08-10 16:31:01",
-      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/86"
+      "url_published": "https://iodp-ojs-tamu.tdl.org/iodp/article/view/86",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
     "Draft": 10,
-    "Stalled": 92,
+    "Stalled": 93,
     "Declined": 20
   },
   "submission_stage_breakdown": {
-    "Submission": 16,
-    "Published": 89,
     "Copyediting": 15,
+    "Submission": 16,
+    "Published": 90,
     "Production": 2
   },
   "user_stats": [
     {
       "id": "total",
       "name": "All Users",
-      "value": 255
+      "value": 256
     },
     {
       "id": 1,
@@ -1393,7 +1537,7 @@
     {
       "id": 17,
       "name": "Section Editor",
-      "value": 43
+      "value": 42
     },
     {
       "id": 4097,
@@ -1403,12 +1547,12 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 115
+      "value": 117
     },
     {
       "id": 4096,
       "name": "Reviewer",
-      "value": 151
+      "value": 152
     },
     {
       "id": 1048576,
@@ -1427,7 +1571,7 @@
     "total_issues": 1,
     "published_issues": 0,
     "unpublished_issues": 1,
-    "total_submissions": 122,
+    "total_submissions": 123,
     "published_submissions": 0,
     "new_issues_in_period": 0,
     "new_submissions_in_period": 22,
@@ -1438,6 +1582,6 @@
     "total_html_views": 0,
     "total_other_views": 0,
     "total_issue_views": 0,
-    "total_users": 255
+    "total_users": 256
   }
 }

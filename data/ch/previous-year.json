@@ -4,7 +4,15 @@
   "site_url": "https://ch-ojs-tamu.tdl.org/ch",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-01T12:38:16Z",
+  "fetched_at": "2026-12-02T00:52:33Z",
+  "journal": {
+    "online_issn": null,
+    "print_issn": null,
+    "issns": [],
+    "issn_source": null,
+    "doi_prefix": null,
+    "dois_enabled": false
+  },
   "issues": [
     {
       "id": 51,
@@ -293,7 +301,8 @@
       "date_submitted": "2026-01-09 14:30:35",
       "date_last_activity": "2026-06-27 11:26:55",
       "last_modified": "2026-01-09 14:30:35",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6959"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6959",
+      "doi": null
     },
     {
       "id": 6945,
@@ -304,7 +313,8 @@
       "date_submitted": "2025-08-22 13:07:40",
       "date_last_activity": "2025-08-22 13:07:40",
       "last_modified": "2025-08-22 13:07:40",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6945"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6945",
+      "doi": null
     },
     {
       "id": 6958,
@@ -315,7 +325,8 @@
       "date_submitted": "2025-06-04 23:27:20",
       "date_last_activity": "2025-06-11 16:22:49",
       "last_modified": "2025-06-04 23:27:20",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6958"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6958",
+      "doi": null
     },
     {
       "id": 6957,
@@ -326,7 +337,8 @@
       "date_submitted": "2025-06-02 08:31:19",
       "date_last_activity": "2026-06-27 11:26:55",
       "last_modified": "2025-06-02 08:31:19",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6957"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6957",
+      "doi": null
     },
     {
       "id": 6956,
@@ -337,7 +349,8 @@
       "date_submitted": "2025-05-11 17:55:03",
       "date_last_activity": "2025-06-11 16:41:09",
       "last_modified": "2025-05-11 17:55:03",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6956"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6956",
+      "doi": null
     },
     {
       "id": 6955,
@@ -348,7 +361,8 @@
       "date_submitted": "2025-04-22 14:18:28",
       "date_last_activity": "2026-02-02 17:19:37",
       "last_modified": "2025-04-22 14:18:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6955"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6955",
+      "doi": null
     },
     {
       "id": 6954,
@@ -359,7 +373,8 @@
       "date_submitted": "2025-03-29 16:58:11",
       "date_last_activity": "2026-06-27 11:26:55",
       "last_modified": "2025-03-29 16:58:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6954"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6954",
+      "doi": null
     },
     {
       "id": 6953,
@@ -370,7 +385,8 @@
       "date_submitted": "2024-06-06 05:47:57",
       "date_last_activity": "2025-01-15 12:26:18",
       "last_modified": "2024-06-06 05:47:57",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6953"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6953",
+      "doi": null
     },
     {
       "id": 6952,
@@ -381,7 +397,8 @@
       "date_submitted": "2024-05-24 13:51:36",
       "date_last_activity": "2026-06-27 11:26:55",
       "last_modified": "2024-05-24 13:51:36",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6952"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6952",
+      "doi": null
     },
     {
       "id": 6951,
@@ -392,7 +409,8 @@
       "date_submitted": "2024-05-01 14:30:16",
       "date_last_activity": "2024-05-01 14:30:17",
       "last_modified": "2024-05-01 14:30:16",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6951"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6951",
+      "doi": null
     },
     {
       "id": 6950,
@@ -403,7 +421,8 @@
       "date_submitted": "2023-04-27 17:11:43",
       "date_last_activity": "2023-07-07 19:43:20",
       "last_modified": "2023-04-28 16:40:22",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6950"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6950",
+      "doi": null
     },
     {
       "id": 6949,
@@ -414,7 +433,8 @@
       "date_submitted": "2023-04-07 17:04:23",
       "date_last_activity": "2025-09-01 15:32:28",
       "last_modified": "2023-04-07 17:04:23",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6949"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6949",
+      "doi": null
     },
     {
       "id": 6948,
@@ -425,7 +445,8 @@
       "date_submitted": "2023-02-13 20:21:53",
       "date_last_activity": "2023-02-13 20:21:56",
       "last_modified": "2023-02-13 20:21:53",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6948"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6948",
+      "doi": null
     },
     {
       "id": 6947,
@@ -436,7 +457,8 @@
       "date_submitted": "2022-12-23 10:17:19",
       "date_last_activity": "2026-06-27 11:26:56",
       "last_modified": "2022-12-23 10:17:19",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6947"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6947",
+      "doi": null
     },
     {
       "id": 6946,
@@ -447,7 +469,8 @@
       "date_submitted": "2022-08-29 20:58:01",
       "date_last_activity": "2022-08-30 15:06:02",
       "last_modified": "2022-08-29 20:58:01",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6946"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6946",
+      "doi": null
     },
     {
       "id": 6944,
@@ -458,7 +481,8 @@
       "date_submitted": "2022-08-23 17:22:50",
       "date_last_activity": "2022-08-30 15:23:33",
       "last_modified": "2022-08-23 17:22:50",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6944"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6944",
+      "doi": null
     },
     {
       "id": 6943,
@@ -469,7 +493,8 @@
       "date_submitted": "2022-03-30 17:18:02",
       "date_last_activity": "2022-08-30 15:33:40",
       "last_modified": "2022-03-30 17:18:02",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6943"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6943",
+      "doi": null
     },
     {
       "id": 6942,
@@ -480,7 +505,8 @@
       "date_submitted": "2022-03-21 18:33:40",
       "date_last_activity": "2022-08-30 15:23:35",
       "last_modified": "2022-03-21 18:33:40",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6942"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6942",
+      "doi": null
     },
     {
       "id": 6941,
@@ -491,7 +517,8 @@
       "date_submitted": "2022-03-09 13:48:46",
       "date_last_activity": "2022-08-30 15:23:36",
       "last_modified": "2022-03-09 13:48:46",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6941"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6941",
+      "doi": null
     },
     {
       "id": 6940,
@@ -502,7 +529,8 @@
       "date_submitted": "2022-03-09 13:43:14",
       "date_last_activity": "2022-08-30 15:23:37",
       "last_modified": "2022-03-09 13:43:14",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6940"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6940",
+      "doi": null
     },
     {
       "id": 6938,
@@ -513,7 +541,8 @@
       "date_submitted": "2022-03-08 20:08:11",
       "date_last_activity": "2022-08-30 15:23:38",
       "last_modified": "2022-03-08 20:08:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6938"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6938",
+      "doi": null
     },
     {
       "id": 6937,
@@ -524,7 +553,8 @@
       "date_submitted": "2022-03-08 20:06:22",
       "date_last_activity": "2022-08-30 15:23:43",
       "last_modified": "2022-03-08 20:06:22",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6937"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6937",
+      "doi": null
     },
     {
       "id": 6936,
@@ -535,7 +565,8 @@
       "date_submitted": "2022-03-08 20:04:51",
       "date_last_activity": "2022-08-30 15:23:44",
       "last_modified": "2022-03-08 20:04:51",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6936"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6936",
+      "doi": null
     },
     {
       "id": 6935,
@@ -546,7 +577,8 @@
       "date_submitted": "2022-03-08 20:03:09",
       "date_last_activity": "2022-03-08 20:03:11",
       "last_modified": "2022-03-08 20:03:09",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6935"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6935",
+      "doi": null
     },
     {
       "id": 6932,
@@ -557,7 +589,8 @@
       "date_submitted": "2021-10-26 00:48:06",
       "date_last_activity": "2022-08-23 16:54:43",
       "last_modified": "2022-01-10 18:11:45",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6932"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6932",
+      "doi": null
     },
     {
       "id": 6931,
@@ -568,7 +601,8 @@
       "date_submitted": "2021-10-19 00:58:42",
       "date_last_activity": "2022-08-23 16:54:46",
       "last_modified": "2022-01-10 18:16:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6931"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6931",
+      "doi": null
     },
     {
       "id": 6930,
@@ -579,7 +613,8 @@
       "date_submitted": "2021-10-15 19:46:08",
       "date_last_activity": "2022-08-23 16:54:47",
       "last_modified": "2022-01-23 21:17:13",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6930"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6930",
+      "doi": null
     },
     {
       "id": 6929,
@@ -590,7 +625,8 @@
       "date_submitted": "2021-10-15 18:30:55",
       "date_last_activity": "2022-08-23 19:03:57",
       "last_modified": "2022-01-28 19:06:12",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6929"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6929",
+      "doi": null
     },
     {
       "id": 6928,
@@ -601,7 +637,8 @@
       "date_submitted": "2021-10-06 21:02:42",
       "date_last_activity": "2022-08-02 21:02:40",
       "last_modified": "2022-01-10 18:36:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6928"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6928",
+      "doi": null
     },
     {
       "id": 6927,
@@ -612,7 +649,8 @@
       "date_submitted": "2021-08-30 17:30:24",
       "date_last_activity": "2021-08-30 17:47:32",
       "last_modified": "2021-08-30 17:30:24",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6927"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6927",
+      "doi": null
     },
     {
       "id": 769,
@@ -623,7 +661,8 @@
       "date_submitted": "2021-08-30 17:20:29",
       "date_last_activity": "2021-08-30 17:20:30",
       "last_modified": "2021-08-30 17:20:29",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/769"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/769",
+      "doi": null
     },
     {
       "id": 6926,
@@ -634,7 +673,8 @@
       "date_submitted": "2021-08-30 17:01:13",
       "date_last_activity": "2021-08-30 17:01:14",
       "last_modified": "2021-08-30 17:01:13",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6926"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6926",
+      "doi": null
     },
     {
       "id": 6925,
@@ -645,7 +685,8 @@
       "date_submitted": "2021-02-05 15:38:31",
       "date_last_activity": "2021-07-20 04:03:29",
       "last_modified": "2021-02-05 15:38:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6925"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6925",
+      "doi": null
     },
     {
       "id": 6924,
@@ -656,7 +697,8 @@
       "date_submitted": "2021-02-02 05:00:47",
       "date_last_activity": "2021-07-20 04:03:30",
       "last_modified": "2021-03-09 21:27:46",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6924"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6924",
+      "doi": null
     },
     {
       "id": 6923,
@@ -667,7 +709,8 @@
       "date_submitted": "2021-02-01 16:41:13",
       "date_last_activity": "2021-07-20 04:03:30",
       "last_modified": "2021-02-01 16:41:13",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6923"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6923",
+      "doi": null
     },
     {
       "id": 6922,
@@ -678,7 +721,8 @@
       "date_submitted": "2021-01-31 18:58:10",
       "date_last_activity": "2021-07-20 04:03:31",
       "last_modified": "2021-04-06 14:11:36",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6922"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6922",
+      "doi": null
     },
     {
       "id": 6921,
@@ -689,7 +733,8 @@
       "date_submitted": "2020-12-31 19:49:38",
       "date_last_activity": "2021-07-20 04:03:32",
       "last_modified": "2021-01-11 18:30:21",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6921"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6921",
+      "doi": null
     },
     {
       "id": 6919,
@@ -700,7 +745,8 @@
       "date_submitted": "2020-12-13 04:22:05",
       "date_last_activity": "2021-03-29 13:29:14",
       "last_modified": "2020-12-13 22:09:27",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6919"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6919",
+      "doi": null
     },
     {
       "id": 6918,
@@ -711,7 +757,8 @@
       "date_submitted": "2020-11-02 01:57:44",
       "date_last_activity": "2021-03-29 13:28:23",
       "last_modified": "2020-11-15 00:30:03",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6918"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6918",
+      "doi": null
     },
     {
       "id": 6917,
@@ -722,7 +769,8 @@
       "date_submitted": "2020-09-24 05:36:25",
       "date_last_activity": "2021-07-20 04:03:32",
       "last_modified": "2020-11-13 20:44:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6917"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6917",
+      "doi": null
     },
     {
       "id": 489,
@@ -733,7 +781,8 @@
       "date_submitted": "2019-12-04 20:58:56",
       "date_last_activity": "2022-01-14 21:07:31",
       "last_modified": "2019-12-04 20:58:57",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/489"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/489",
+      "doi": null
     },
     {
       "id": 6916,
@@ -744,7 +793,8 @@
       "date_submitted": "2019-04-10 16:25:15",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6916"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6916",
+      "doi": null
     },
     {
       "id": 6915,
@@ -755,7 +805,8 @@
       "date_submitted": "2019-01-08 12:48:53",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6915"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6915",
+      "doi": null
     },
     {
       "id": 6913,
@@ -766,7 +817,8 @@
       "date_submitted": "2018-11-23 18:44:13",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6913"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6913",
+      "doi": null
     },
     {
       "id": 6912,
@@ -777,7 +829,8 @@
       "date_submitted": "2018-10-15 21:44:55",
       "date_last_activity": "2021-07-20 04:03:32",
       "last_modified": "2020-11-13 21:47:18",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6912"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6912",
+      "doi": null
     },
     {
       "id": 6911,
@@ -788,7 +841,8 @@
       "date_submitted": "2018-10-15 16:00:12",
       "date_last_activity": "2019-03-29 16:01:15",
       "last_modified": "2019-03-29 16:01:16",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6911"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6911",
+      "doi": null
     },
     {
       "id": 6910,
@@ -799,7 +853,8 @@
       "date_submitted": "2018-10-15 07:59:07",
       "date_last_activity": "2019-12-04 20:24:13",
       "last_modified": "2019-12-04 20:24:13",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6910"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6910",
+      "doi": null
     },
     {
       "id": 6909,
@@ -810,7 +865,8 @@
       "date_submitted": "2018-10-14 18:45:34",
       "date_last_activity": "2019-12-04 20:26:54",
       "last_modified": "2019-12-04 20:26:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6909"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6909",
+      "doi": null
     },
     {
       "id": 6908,
@@ -821,7 +877,8 @@
       "date_submitted": "2018-10-11 17:31:10",
       "date_last_activity": "2018-11-26 11:08:08",
       "last_modified": "2018-11-26 11:08:08",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6908"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6908",
+      "doi": null
     },
     {
       "id": 6907,
@@ -832,7 +889,8 @@
       "date_submitted": "2018-10-03 15:38:19",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6907"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6907",
+      "doi": null
     },
     {
       "id": 6906,
@@ -843,7 +901,8 @@
       "date_submitted": "2018-10-02 11:36:48",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6906"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6906",
+      "doi": null
     },
     {
       "id": 6905,
@@ -854,7 +913,8 @@
       "date_submitted": "2018-09-24 14:35:40",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6905"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6905",
+      "doi": null
     },
     {
       "id": 6904,
@@ -865,7 +925,8 @@
       "date_submitted": "2018-09-21 11:07:33",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6904"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6904",
+      "doi": null
     },
     {
       "id": 6903,
@@ -876,7 +937,8 @@
       "date_submitted": "2018-09-19 14:00:07",
       "date_last_activity": "2018-11-02 15:17:44",
       "last_modified": "2018-11-02 15:17:44",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6903"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6903",
+      "doi": null
     },
     {
       "id": 6902,
@@ -887,7 +949,8 @@
       "date_submitted": "2018-09-07 14:47:37",
       "date_last_activity": "2019-01-20 17:35:15",
       "last_modified": "2019-01-20 17:35:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6902"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6902",
+      "doi": null
     },
     {
       "id": 6901,
@@ -898,7 +961,8 @@
       "date_submitted": "2018-09-06 15:53:18",
       "date_last_activity": "2019-08-09 15:34:01",
       "last_modified": "2019-08-09 15:34:01",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6901"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6901",
+      "doi": null
     },
     {
       "id": 6900,
@@ -909,7 +973,8 @@
       "date_submitted": "2018-07-19 13:15:29",
       "date_last_activity": "2019-08-09 13:53:07",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6900"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6900",
+      "doi": null
     },
     {
       "id": 6886,
@@ -920,7 +985,8 @@
       "date_submitted": "2018-05-19 18:56:07",
       "date_last_activity": "2019-08-09 15:28:57",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6886"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6886",
+      "doi": null
     },
     {
       "id": 6885,
@@ -931,7 +997,8 @@
       "date_submitted": "2018-04-19 10:20:31",
       "date_last_activity": "2019-08-09 13:53:06",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6885"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6885",
+      "doi": null
     },
     {
       "id": 6884,
@@ -942,7 +1009,8 @@
       "date_submitted": "2018-03-15 20:47:43",
       "date_last_activity": "2021-02-23 21:08:53",
       "last_modified": "2019-12-04 20:32:00",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6884"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6884",
+      "doi": null
     },
     {
       "id": 6883,
@@ -953,7 +1021,8 @@
       "date_submitted": "2017-06-02 09:30:25",
       "date_last_activity": "2019-08-09 13:53:06",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6883"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6883",
+      "doi": null
     },
     {
       "id": 6882,
@@ -964,7 +1033,8 @@
       "date_submitted": "2016-04-22 12:05:10",
       "date_last_activity": "2017-03-26 19:52:55",
       "last_modified": "2017-03-30 09:57:13",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6882"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6882",
+      "doi": null
     },
     {
       "id": 6881,
@@ -975,7 +1045,8 @@
       "date_submitted": "2016-02-10 13:30:05",
       "date_last_activity": "2017-03-26 19:52:54",
       "last_modified": "2017-03-30 09:51:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6881"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6881",
+      "doi": null
     },
     {
       "id": 6880,
@@ -986,7 +1057,8 @@
       "date_submitted": "2015-10-08 14:54:51",
       "date_last_activity": "2019-08-09 13:53:06",
       "last_modified": "2019-08-14 12:30:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6880"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6880",
+      "doi": null
     },
     {
       "id": 6879,
@@ -997,7 +1069,8 @@
       "date_submitted": "2015-10-05 07:41:45",
       "date_last_activity": "2017-03-26 19:52:55",
       "last_modified": "2017-03-30 09:56:37",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6879"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6879",
+      "doi": null
     },
     {
       "id": 6878,
@@ -1008,7 +1081,8 @@
       "date_submitted": "2015-09-30 21:40:49",
       "date_last_activity": "2018-04-15 19:28:11",
       "last_modified": "2018-04-15 19:28:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6878"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6878",
+      "doi": null
     },
     {
       "id": 6877,
@@ -1019,7 +1093,8 @@
       "date_submitted": "2015-09-15 12:56:10",
       "date_last_activity": "2015-11-24 14:49:49",
       "last_modified": "2015-11-24 14:49:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6877"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6877",
+      "doi": null
     },
     {
       "id": 6876,
@@ -1030,7 +1105,8 @@
       "date_submitted": "2015-03-11 17:13:49",
       "date_last_activity": "2017-03-26 19:52:55",
       "last_modified": "2017-03-30 09:55:48",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6876"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6876",
+      "doi": null
     },
     {
       "id": 6874,
@@ -1041,7 +1117,8 @@
       "date_submitted": "2015-01-31 19:49:06",
       "date_last_activity": "2018-11-26 10:35:49",
       "last_modified": "2018-11-26 10:35:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6874"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6874",
+      "doi": null
     },
     {
       "id": 6873,
@@ -1052,7 +1129,8 @@
       "date_submitted": "2015-01-31 19:14:19",
       "date_last_activity": "2018-11-26 10:34:43",
       "last_modified": "2018-11-26 10:34:43",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6873"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6873",
+      "doi": null
     },
     {
       "id": 6872,
@@ -1063,7 +1141,8 @@
       "date_submitted": "2015-01-31 15:23:37",
       "date_last_activity": "2017-03-26 19:52:54",
       "last_modified": "2017-03-30 09:54:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6872"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6872",
+      "doi": null
     },
     {
       "id": 6871,
@@ -1074,7 +1153,8 @@
       "date_submitted": "2015-01-30 16:02:39",
       "date_last_activity": "2015-12-01 17:19:04",
       "last_modified": "2015-12-01 17:19:04",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6871"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6871",
+      "doi": null
     },
     {
       "id": 6870,
@@ -1085,7 +1165,8 @@
       "date_submitted": "2014-07-09 08:12:12",
       "date_last_activity": "2018-11-26 10:37:06",
       "last_modified": "2018-11-26 10:37:06",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6870"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6870",
+      "doi": null
     },
     {
       "id": 6869,
@@ -1096,7 +1177,8 @@
       "date_submitted": "2014-02-19 14:46:40",
       "date_last_activity": "2017-03-26 19:52:54",
       "last_modified": "2017-03-30 09:53:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6869"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6869",
+      "doi": null
     },
     {
       "id": 6868,
@@ -1107,7 +1189,8 @@
       "date_submitted": "2013-11-14 17:29:00",
       "date_last_activity": "2014-07-11 19:47:03",
       "last_modified": "2014-07-11 19:49:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6868"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6868",
+      "doi": null
     },
     {
       "id": 6867,
@@ -1118,7 +1201,8 @@
       "date_submitted": "2013-08-16 17:27:45",
       "date_last_activity": "2014-07-11 19:47:03",
       "last_modified": "2014-07-11 19:49:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6867"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6867",
+      "doi": null
     },
     {
       "id": 6377,
@@ -1129,7 +1213,8 @@
       "date_submitted": "2012-06-25 15:25:14",
       "date_last_activity": "2014-07-11 16:39:36",
       "last_modified": "2014-07-11 16:42:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6377"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6377",
+      "doi": null
     },
     {
       "id": 6373,
@@ -1140,7 +1225,8 @@
       "date_submitted": "2012-06-15 10:35:47",
       "date_last_activity": "2014-07-11 19:47:03",
       "last_modified": "2014-07-11 19:49:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6373"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6373",
+      "doi": null
     },
     {
       "id": 6368,
@@ -1151,7 +1237,8 @@
       "date_submitted": "2012-06-13 15:18:13",
       "date_last_activity": "2014-07-11 19:47:03",
       "last_modified": "2014-07-11 19:49:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6368"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6368",
+      "doi": null
     },
     {
       "id": 6326,
@@ -1162,7 +1249,8 @@
       "date_submitted": "2012-05-15 03:08:30",
       "date_last_activity": "2014-06-17 14:55:22",
       "last_modified": "2014-06-17 14:55:22",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6326"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6326",
+      "doi": null
     },
     {
       "id": 6174,
@@ -1173,7 +1261,8 @@
       "date_submitted": "2012-01-30 19:28:56",
       "date_last_activity": "2014-07-11 19:47:01",
       "last_modified": "2014-07-11 19:49:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6174"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/6174",
+      "doi": null
     },
     {
       "id": 5938,
@@ -1184,7 +1273,8 @@
       "date_submitted": "2011-11-01 10:15:40",
       "date_last_activity": "2014-07-11 16:39:36",
       "last_modified": "2014-07-11 16:42:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/5938"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/5938",
+      "doi": null
     },
     {
       "id": 5937,
@@ -1195,7 +1285,8 @@
       "date_submitted": "2011-10-30 14:10:07",
       "date_last_activity": "2014-07-11 16:39:36",
       "last_modified": "2014-07-11 16:42:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/5937"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/5937",
+      "doi": null
     },
     {
       "id": 5927,
@@ -1206,7 +1297,8 @@
       "date_submitted": "2011-10-16 16:29:36",
       "date_last_activity": "2014-07-11 16:39:37",
       "last_modified": "2014-07-11 16:42:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/5927"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/5927",
+      "doi": null
     },
     {
       "id": 2307,
@@ -1217,7 +1309,8 @@
       "date_submitted": "2011-06-16 02:46:06",
       "date_last_activity": "2014-07-11 16:39:39",
       "last_modified": "2014-07-11 16:42:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/2307"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/2307",
+      "doi": null
     },
     {
       "id": 2154,
@@ -1228,7 +1321,8 @@
       "date_submitted": "2011-05-31 11:23:38",
       "date_last_activity": "2014-07-11 16:39:37",
       "last_modified": "2014-07-11 16:42:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/2154"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/2154",
+      "doi": null
     },
     {
       "id": 2091,
@@ -1239,7 +1333,8 @@
       "date_submitted": "2011-03-31 21:37:14",
       "date_last_activity": "2015-09-22 14:21:26",
       "last_modified": "2015-09-22 14:21:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/2091"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/2091",
+      "doi": null
     },
     {
       "id": 1904,
@@ -1250,7 +1345,8 @@
       "date_submitted": "2010-12-23 14:11:11",
       "date_last_activity": "2011-02-04 10:24:47",
       "last_modified": "2011-02-04 10:24:47",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1904"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1904",
+      "doi": null
     },
     {
       "id": 1899,
@@ -1261,7 +1357,8 @@
       "date_submitted": "2010-12-15 08:47:41",
       "date_last_activity": "2015-09-22 14:20:55",
       "last_modified": "2015-09-22 14:20:55",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1899"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1899",
+      "doi": null
     },
     {
       "id": 1887,
@@ -1272,7 +1369,8 @@
       "date_submitted": "2010-12-08 22:43:08",
       "date_last_activity": "2018-11-26 10:37:58",
       "last_modified": "2018-11-26 10:37:58",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1887"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1887",
+      "doi": null
     },
     {
       "id": 1481,
@@ -1283,7 +1381,8 @@
       "date_submitted": "2010-11-03 21:51:06",
       "date_last_activity": "2012-03-09 10:11:11",
       "last_modified": "2017-03-30 10:22:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1481"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1481",
+      "doi": null
     },
     {
       "id": 1426,
@@ -1294,7 +1393,8 @@
       "date_submitted": "2010-09-30 00:40:23",
       "date_last_activity": "2010-11-11 09:44:32",
       "last_modified": "2010-11-11 09:44:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1426"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/1426",
+      "doi": null
     },
     {
       "id": 992,
@@ -1305,7 +1405,8 @@
       "date_submitted": "2010-08-07 00:21:35",
       "date_last_activity": "2014-07-11 14:53:07",
       "last_modified": "2014-07-11 15:11:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/992"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/992",
+      "doi": null
     },
     {
       "id": 983,
@@ -1316,7 +1417,8 @@
       "date_submitted": "2010-07-28 10:51:15",
       "date_last_activity": "2014-07-11 14:53:07",
       "last_modified": "2014-07-11 15:11:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/983"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/983",
+      "doi": null
     },
     {
       "id": 979,
@@ -1327,7 +1429,8 @@
       "date_submitted": "2010-07-20 11:47:36",
       "date_last_activity": "2017-03-30 10:22:27",
       "last_modified": "2017-03-30 10:22:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/979"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/979",
+      "doi": null
     },
     {
       "id": 976,
@@ -1338,7 +1441,8 @@
       "date_submitted": "2010-07-18 15:20:13",
       "date_last_activity": "2014-07-11 14:53:07",
       "last_modified": "2014-07-11 15:11:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/976"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/976",
+      "doi": null
     },
     {
       "id": 975,
@@ -1349,7 +1453,8 @@
       "date_submitted": "2010-07-18 14:47:04",
       "date_last_activity": "2014-07-11 15:11:34",
       "last_modified": "2014-07-11 15:11:34",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/975"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/975",
+      "doi": null
     },
     {
       "id": 955,
@@ -1360,7 +1465,8 @@
       "date_submitted": "2010-06-30 21:50:39",
       "date_last_activity": "2014-07-11 14:58:15",
       "last_modified": "2014-07-11 15:11:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/955"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/955",
+      "doi": null
     },
     {
       "id": 954,
@@ -1371,7 +1477,8 @@
       "date_submitted": "2010-06-30 16:19:02",
       "date_last_activity": "2017-03-30 10:22:28",
       "last_modified": "2017-03-30 10:22:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/954"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/954",
+      "doi": null
     },
     {
       "id": 953,
@@ -1382,7 +1489,8 @@
       "date_submitted": "2010-06-30 12:04:27",
       "date_last_activity": "2017-03-30 10:22:28",
       "last_modified": "2017-03-30 10:22:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/953"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/953",
+      "doi": null
     },
     {
       "id": 952,
@@ -1393,7 +1501,8 @@
       "date_submitted": "2010-06-30 09:27:46",
       "date_last_activity": "2012-07-20 09:51:32",
       "last_modified": "2017-03-30 10:22:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/952"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/952",
+      "doi": null
     },
     {
       "id": 951,
@@ -1404,7 +1513,8 @@
       "date_submitted": "2010-06-29 20:35:07",
       "date_last_activity": "2014-07-11 15:00:42",
       "last_modified": "2014-07-11 15:11:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/951"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/951",
+      "doi": null
     },
     {
       "id": 944,
@@ -1415,7 +1525,8 @@
       "date_submitted": "2010-05-25 10:39:53",
       "date_last_activity": "2014-07-11 14:53:07",
       "last_modified": "2014-07-11 15:11:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/944"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/944",
+      "doi": null
     },
     {
       "id": 942,
@@ -1426,7 +1537,8 @@
       "date_submitted": "2010-05-16 08:57:20",
       "date_last_activity": "2010-07-26 08:53:00",
       "last_modified": "2010-07-26 08:53:00",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/942"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/942",
+      "doi": null
     },
     {
       "id": 820,
@@ -1437,7 +1549,8 @@
       "date_submitted": "2010-01-08 16:07:56",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2013-06-18 10:30:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/820"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/820",
+      "doi": null
     },
     {
       "id": 802,
@@ -1448,7 +1561,8 @@
       "date_submitted": "2009-12-17 15:45:27",
       "date_last_activity": "2010-01-07 14:49:42",
       "last_modified": "2010-01-07 14:49:42",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/802"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/802",
+      "doi": null
     },
     {
       "id": 801,
@@ -1459,7 +1573,8 @@
       "date_submitted": "2009-12-17 15:33:11",
       "date_last_activity": "2009-12-17 16:00:07",
       "last_modified": "2009-12-17 16:00:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/801"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/801",
+      "doi": null
     },
     {
       "id": 800,
@@ -1470,7 +1585,8 @@
       "date_submitted": "2009-12-17 09:25:40",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/800"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/800",
+      "doi": null
     },
     {
       "id": 799,
@@ -1481,7 +1597,8 @@
       "date_submitted": "2009-12-02 08:45:17",
       "date_last_activity": "2010-02-10 14:35:34",
       "last_modified": "2010-02-10 14:35:34",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/799"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/799",
+      "doi": null
     },
     {
       "id": 798,
@@ -1492,7 +1609,8 @@
       "date_submitted": "2009-11-30 22:59:15",
       "date_last_activity": "2015-02-12 21:01:05",
       "last_modified": "2015-02-12 21:01:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/798"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/798",
+      "doi": null
     },
     {
       "id": 797,
@@ -1503,7 +1621,8 @@
       "date_submitted": "2009-11-21 16:20:31",
       "date_last_activity": "2009-12-24 08:01:06",
       "last_modified": "2009-12-24 08:01:06",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/797"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/797",
+      "doi": null
     },
     {
       "id": 796,
@@ -1514,7 +1633,8 @@
       "date_submitted": "2009-11-21 14:26:00",
       "date_last_activity": "2010-01-07 14:50:15",
       "last_modified": "2010-01-07 14:50:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/796"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/796",
+      "doi": null
     },
     {
       "id": 795,
@@ -1525,7 +1645,8 @@
       "date_submitted": "2009-11-21 13:56:38",
       "date_last_activity": "2009-11-21 14:11:21",
       "last_modified": "2009-11-21 14:11:21",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/795"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/795",
+      "doi": null
     },
     {
       "id": 794,
@@ -1536,7 +1657,8 @@
       "date_submitted": "2009-11-19 19:37:05",
       "date_last_activity": "2015-02-12 21:00:28",
       "last_modified": "2015-02-12 21:00:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/794"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/794",
+      "doi": null
     },
     {
       "id": 790,
@@ -1547,7 +1669,8 @@
       "date_submitted": "2009-11-15 07:46:42",
       "date_last_activity": "2010-07-14 12:55:15",
       "last_modified": "2010-07-14 12:55:15",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/790"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/790",
+      "doi": null
     },
     {
       "id": 789,
@@ -1558,7 +1681,8 @@
       "date_submitted": "2009-11-13 11:53:42",
       "date_last_activity": "2009-11-13 11:54:13",
       "last_modified": "2009-11-13 11:54:13",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/789"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/789",
+      "doi": null
     },
     {
       "id": 491,
@@ -1569,7 +1693,8 @@
       "date_submitted": "2009-11-13 11:35:49",
       "date_last_activity": "2009-11-13 11:48:54",
       "last_modified": "2009-11-13 11:48:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/491"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/491",
+      "doi": null
     },
     {
       "id": 788,
@@ -1580,7 +1705,8 @@
       "date_submitted": "2009-11-12 12:09:16",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/788"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/788",
+      "doi": null
     },
     {
       "id": 785,
@@ -1591,7 +1717,8 @@
       "date_submitted": "2009-11-04 05:38:36",
       "date_last_activity": "2010-01-11 10:28:54",
       "last_modified": "2010-01-11 10:28:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/785"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/785",
+      "doi": null
     },
     {
       "id": 784,
@@ -1602,7 +1729,8 @@
       "date_submitted": "2009-11-02 17:36:19",
       "date_last_activity": "2009-11-16 08:48:29",
       "last_modified": "2009-11-16 08:48:29",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/784"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/784",
+      "doi": null
     },
     {
       "id": 783,
@@ -1613,7 +1741,8 @@
       "date_submitted": "2009-11-02 16:01:12",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/783"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/783",
+      "doi": null
     },
     {
       "id": 782,
@@ -1624,7 +1753,8 @@
       "date_submitted": "2009-11-02 13:42:29",
       "date_last_activity": "2010-07-14 12:57:31",
       "last_modified": "2010-07-14 12:57:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/782"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/782",
+      "doi": null
     },
     {
       "id": 781,
@@ -1635,7 +1765,8 @@
       "date_submitted": "2009-11-02 06:09:19",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/781"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/781",
+      "doi": null
     },
     {
       "id": 778,
@@ -1646,7 +1777,8 @@
       "date_submitted": "2009-10-30 22:45:13",
       "date_last_activity": "2010-07-14 12:55:36",
       "last_modified": "2010-07-14 12:55:36",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/778"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/778",
+      "doi": null
     },
     {
       "id": 775,
@@ -1657,7 +1789,8 @@
       "date_submitted": "2009-10-30 12:55:34",
       "date_last_activity": "2009-11-13 12:04:07",
       "last_modified": "2009-11-13 12:04:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/775"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/775",
+      "doi": null
     },
     {
       "id": 773,
@@ -1668,7 +1801,8 @@
       "date_submitted": "2009-10-30 03:43:26",
       "date_last_activity": "2009-11-13 12:05:22",
       "last_modified": "2009-11-13 12:05:22",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/773"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/773",
+      "doi": null
     },
     {
       "id": 772,
@@ -1679,7 +1813,8 @@
       "date_submitted": "2009-10-28 15:24:17",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/772"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/772",
+      "doi": null
     },
     {
       "id": 765,
@@ -1690,7 +1825,8 @@
       "date_submitted": "2009-10-21 14:37:53",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/765"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/765",
+      "doi": null
     },
     {
       "id": 762,
@@ -1701,7 +1837,8 @@
       "date_submitted": "2009-10-15 16:04:27",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/762"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/762",
+      "doi": null
     },
     {
       "id": 759,
@@ -1712,7 +1849,8 @@
       "date_submitted": "2009-10-13 16:34:42",
       "date_last_activity": "2009-11-13 11:52:28",
       "last_modified": "2009-11-13 11:52:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/759"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/759",
+      "doi": null
     },
     {
       "id": 750,
@@ -1723,7 +1861,8 @@
       "date_submitted": "2009-10-10 16:06:07",
       "date_last_activity": "2010-07-14 12:54:21",
       "last_modified": "2010-07-14 12:54:21",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/750"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/750",
+      "doi": null
     },
     {
       "id": 745,
@@ -1734,7 +1873,8 @@
       "date_submitted": "2009-09-30 16:27:26",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/745"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/745",
+      "doi": null
     },
     {
       "id": 738,
@@ -1745,7 +1885,8 @@
       "date_submitted": "2009-09-22 14:09:04",
       "date_last_activity": "2009-11-13 11:32:41",
       "last_modified": "2013-06-18 10:30:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/738"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/738",
+      "doi": null
     },
     {
       "id": 734,
@@ -1756,7 +1897,8 @@
       "date_submitted": "2009-09-16 22:52:48",
       "date_last_activity": "2009-11-13 12:05:03",
       "last_modified": "2009-11-13 12:05:03",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/734"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/734",
+      "doi": null
     },
     {
       "id": 731,
@@ -1767,7 +1909,8 @@
       "date_submitted": "2009-09-10 15:51:09",
       "date_last_activity": "2010-01-09 09:32:05",
       "last_modified": "2010-01-09 09:32:05",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/731"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/731",
+      "doi": null
     },
     {
       "id": 730,
@@ -1778,7 +1921,8 @@
       "date_submitted": "2009-08-31 14:28:04",
       "date_last_activity": "2010-07-14 12:54:44",
       "last_modified": "2010-07-14 12:54:44",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/730"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/730",
+      "doi": null
     },
     {
       "id": 486,
@@ -1789,7 +1933,8 @@
       "date_submitted": "2009-06-17 22:53:46",
       "date_last_activity": "2009-11-13 11:55:00",
       "last_modified": "2009-11-13 11:55:00",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/486"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/486",
+      "doi": null
     },
     {
       "id": 662,
@@ -1800,7 +1945,8 @@
       "date_submitted": "2009-05-14 09:54:57",
       "date_last_activity": "2009-05-14 10:50:12",
       "last_modified": "2009-05-14 10:50:12",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/662"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/662",
+      "doi": null
     },
     {
       "id": 617,
@@ -1811,7 +1957,8 @@
       "date_submitted": "2009-03-05 13:53:32",
       "date_last_activity": "2009-05-06 15:21:55",
       "last_modified": "2009-05-06 15:21:55",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/617"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/617",
+      "doi": null
     },
     {
       "id": 616,
@@ -1822,7 +1969,8 @@
       "date_submitted": "2009-03-05 13:31:58",
       "date_last_activity": "2009-05-06 15:21:32",
       "last_modified": "2009-05-06 15:21:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/616"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/616",
+      "doi": null
     },
     {
       "id": 615,
@@ -1833,7 +1981,8 @@
       "date_submitted": "2009-03-05 13:28:35",
       "date_last_activity": "2009-05-06 15:21:07",
       "last_modified": "2009-05-06 15:21:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/615"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/615",
+      "doi": null
     },
     {
       "id": 614,
@@ -1844,7 +1993,8 @@
       "date_submitted": "2009-03-05 13:25:56",
       "date_last_activity": "2009-05-06 15:20:43",
       "last_modified": "2009-05-06 15:20:43",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/614"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/614",
+      "doi": null
     },
     {
       "id": 613,
@@ -1855,7 +2005,8 @@
       "date_submitted": "2009-03-05 13:22:55",
       "date_last_activity": "2009-05-06 15:20:19",
       "last_modified": "2009-05-06 15:20:19",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/613"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/613",
+      "doi": null
     },
     {
       "id": 612,
@@ -1866,7 +2017,8 @@
       "date_submitted": "2009-03-05 13:20:08",
       "date_last_activity": "2009-05-06 15:19:48",
       "last_modified": "2009-05-06 15:19:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/612"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/612",
+      "doi": null
     },
     {
       "id": 611,
@@ -1877,7 +2029,8 @@
       "date_submitted": "2009-03-05 13:17:18",
       "date_last_activity": "2009-05-06 15:19:11",
       "last_modified": "2009-05-06 15:19:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/611"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/611",
+      "doi": null
     },
     {
       "id": 610,
@@ -1888,7 +2041,8 @@
       "date_submitted": "2009-03-05 13:13:08",
       "date_last_activity": "2009-05-06 15:18:41",
       "last_modified": "2009-05-06 15:18:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/610"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/610",
+      "doi": null
     },
     {
       "id": 609,
@@ -1899,7 +2053,8 @@
       "date_submitted": "2009-03-05 13:07:33",
       "date_last_activity": "2009-05-06 15:18:16",
       "last_modified": "2009-05-06 15:18:16",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/609"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/609",
+      "doi": null
     },
     {
       "id": 608,
@@ -1910,7 +2065,8 @@
       "date_submitted": "2009-03-05 13:00:45",
       "date_last_activity": "2009-03-05 13:58:58",
       "last_modified": "2009-05-06 15:37:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/608"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/608",
+      "doi": null
     },
     {
       "id": 603,
@@ -1921,7 +2077,8 @@
       "date_submitted": "2009-02-19 13:55:49",
       "date_last_activity": "2009-05-06 15:17:49",
       "last_modified": "2009-05-06 15:17:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/603"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/603",
+      "doi": null
     },
     {
       "id": 602,
@@ -1932,7 +2089,8 @@
       "date_submitted": "2009-02-19 13:51:34",
       "date_last_activity": "2009-05-06 15:17:20",
       "last_modified": "2009-05-06 15:17:20",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/602"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/602",
+      "doi": null
     },
     {
       "id": 601,
@@ -1943,7 +2101,8 @@
       "date_submitted": "2009-02-19 13:47:20",
       "date_last_activity": "2009-05-06 15:16:54",
       "last_modified": "2009-05-06 15:16:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/601"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/601",
+      "doi": null
     },
     {
       "id": 600,
@@ -1954,7 +2113,8 @@
       "date_submitted": "2009-02-19 13:43:09",
       "date_last_activity": "2009-05-06 15:16:26",
       "last_modified": "2009-05-06 15:16:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/600"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/600",
+      "doi": null
     },
     {
       "id": 599,
@@ -1965,7 +2125,8 @@
       "date_submitted": "2009-02-19 13:37:45",
       "date_last_activity": "2009-05-06 15:16:02",
       "last_modified": "2009-05-06 15:16:02",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/599"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/599",
+      "doi": null
     },
     {
       "id": 598,
@@ -1976,7 +2137,8 @@
       "date_submitted": "2009-02-19 13:29:26",
       "date_last_activity": "2009-05-06 15:15:35",
       "last_modified": "2009-05-06 15:15:35",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/598"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/598",
+      "doi": null
     },
     {
       "id": 597,
@@ -1987,7 +2149,8 @@
       "date_submitted": "2009-02-19 13:24:55",
       "date_last_activity": "2009-05-06 15:15:10",
       "last_modified": "2009-05-06 15:15:10",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/597"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/597",
+      "doi": null
     },
     {
       "id": 596,
@@ -1998,7 +2161,8 @@
       "date_submitted": "2009-02-19 13:20:13",
       "date_last_activity": "2009-05-06 15:14:45",
       "last_modified": "2009-05-06 15:14:45",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/596"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/596",
+      "doi": null
     },
     {
       "id": 593,
@@ -2009,7 +2173,8 @@
       "date_submitted": "2009-02-19 12:52:17",
       "date_last_activity": "2009-02-19 14:00:26",
       "last_modified": "2009-02-19 14:00:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/593"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/593",
+      "doi": null
     },
     {
       "id": 592,
@@ -2020,7 +2185,8 @@
       "date_submitted": "2009-02-17 11:22:19",
       "date_last_activity": "2009-05-06 15:13:25",
       "last_modified": "2009-05-06 15:13:25",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/592"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/592",
+      "doi": null
     },
     {
       "id": 591,
@@ -2031,7 +2197,8 @@
       "date_submitted": "2009-02-17 11:18:46",
       "date_last_activity": "2009-05-06 15:12:54",
       "last_modified": "2009-05-06 15:12:54",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/591"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/591",
+      "doi": null
     },
     {
       "id": 590,
@@ -2042,7 +2209,8 @@
       "date_submitted": "2009-02-17 11:14:48",
       "date_last_activity": "2009-05-06 15:12:27",
       "last_modified": "2009-05-06 15:12:27",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/590"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/590",
+      "doi": null
     },
     {
       "id": 589,
@@ -2053,7 +2221,8 @@
       "date_submitted": "2009-02-17 11:11:04",
       "date_last_activity": "2009-05-06 15:12:02",
       "last_modified": "2009-05-06 15:12:02",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/589"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/589",
+      "doi": null
     },
     {
       "id": 588,
@@ -2064,7 +2233,8 @@
       "date_submitted": "2009-02-17 11:05:21",
       "date_last_activity": "2009-05-06 15:11:33",
       "last_modified": "2009-05-06 15:11:33",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/588"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/588",
+      "doi": null
     },
     {
       "id": 587,
@@ -2075,7 +2245,8 @@
       "date_submitted": "2009-02-17 10:45:00",
       "date_last_activity": "2009-05-06 15:10:27",
       "last_modified": "2009-05-06 15:10:27",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/587"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/587",
+      "doi": null
     },
     {
       "id": 586,
@@ -2086,7 +2257,8 @@
       "date_submitted": "2009-02-17 10:33:25",
       "date_last_activity": "2009-05-06 15:09:59",
       "last_modified": "2009-05-06 15:09:59",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/586"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/586",
+      "doi": null
     },
     {
       "id": 585,
@@ -2097,7 +2269,8 @@
       "date_submitted": "2009-02-17 10:27:21",
       "date_last_activity": "2009-05-06 15:09:33",
       "last_modified": "2009-05-06 15:09:33",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/585"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/585",
+      "doi": null
     },
     {
       "id": 584,
@@ -2108,7 +2281,8 @@
       "date_submitted": "2009-02-17 10:22:13",
       "date_last_activity": "2009-05-06 15:09:07",
       "last_modified": "2009-05-06 15:09:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/584"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/584",
+      "doi": null
     },
     {
       "id": 583,
@@ -2119,7 +2293,8 @@
       "date_submitted": "2009-02-17 10:15:44",
       "date_last_activity": "2009-05-06 15:08:37",
       "last_modified": "2009-05-06 15:08:37",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/583"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/583",
+      "doi": null
     },
     {
       "id": 582,
@@ -2130,7 +2305,8 @@
       "date_submitted": "2009-02-17 10:10:48",
       "date_last_activity": "2009-02-17 11:24:23",
       "last_modified": "2009-02-17 11:24:23",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/582"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/582",
+      "doi": null
     },
     {
       "id": 581,
@@ -2141,7 +2317,8 @@
       "date_submitted": "2009-02-16 12:46:29",
       "date_last_activity": "2009-05-06 15:08:10",
       "last_modified": "2009-05-06 15:08:10",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/581"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/581",
+      "doi": null
     },
     {
       "id": 580,
@@ -2152,7 +2329,8 @@
       "date_submitted": "2009-02-16 12:42:31",
       "date_last_activity": "2009-05-06 15:07:44",
       "last_modified": "2009-05-06 15:07:44",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/580"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/580",
+      "doi": null
     },
     {
       "id": 579,
@@ -2163,7 +2341,8 @@
       "date_submitted": "2009-02-16 12:37:24",
       "date_last_activity": "2009-05-06 15:07:18",
       "last_modified": "2009-05-06 15:07:18",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/579"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/579",
+      "doi": null
     },
     {
       "id": 578,
@@ -2174,7 +2353,8 @@
       "date_submitted": "2009-02-16 12:33:46",
       "date_last_activity": "2009-05-06 15:06:52",
       "last_modified": "2009-05-06 15:06:53",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/578"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/578",
+      "doi": null
     },
     {
       "id": 577,
@@ -2185,7 +2365,8 @@
       "date_submitted": "2009-02-16 12:28:36",
       "date_last_activity": "2009-05-06 15:06:26",
       "last_modified": "2009-05-06 15:06:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/577"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/577",
+      "doi": null
     },
     {
       "id": 576,
@@ -2196,7 +2377,8 @@
       "date_submitted": "2009-02-16 12:24:34",
       "date_last_activity": "2009-05-06 15:05:57",
       "last_modified": "2009-05-06 15:05:57",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/576"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/576",
+      "doi": null
     },
     {
       "id": 575,
@@ -2207,7 +2389,8 @@
       "date_submitted": "2009-02-16 12:20:25",
       "date_last_activity": "2009-05-06 15:05:29",
       "last_modified": "2009-05-06 15:05:29",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/575"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/575",
+      "doi": null
     },
     {
       "id": 574,
@@ -2218,7 +2401,8 @@
       "date_submitted": "2009-02-16 12:14:17",
       "date_last_activity": "2009-05-06 15:04:59",
       "last_modified": "2009-05-06 15:05:00",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/574"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/574",
+      "doi": null
     },
     {
       "id": 573,
@@ -2229,7 +2413,8 @@
       "date_submitted": "2009-02-16 12:08:05",
       "date_last_activity": "2009-05-06 15:04:31",
       "last_modified": "2009-05-06 15:04:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/573"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/573",
+      "doi": null
     },
     {
       "id": 572,
@@ -2240,7 +2425,8 @@
       "date_submitted": "2009-02-16 12:04:15",
       "date_last_activity": "2009-05-06 15:04:02",
       "last_modified": "2009-05-06 15:04:02",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/572"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/572",
+      "doi": null
     },
     {
       "id": 571,
@@ -2251,7 +2437,8 @@
       "date_submitted": "2009-02-16 11:59:40",
       "date_last_activity": "2009-05-06 15:03:30",
       "last_modified": "2009-05-06 15:03:30",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/571"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/571",
+      "doi": null
     },
     {
       "id": 570,
@@ -2262,7 +2449,8 @@
       "date_submitted": "2009-02-16 11:55:45",
       "date_last_activity": "2009-02-16 12:48:35",
       "last_modified": "2009-04-23 11:52:52",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/570"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/570",
+      "doi": null
     },
     {
       "id": 564,
@@ -2273,7 +2461,8 @@
       "date_submitted": "2009-02-14 13:49:51",
       "date_last_activity": "2009-05-06 15:02:56",
       "last_modified": "2009-05-06 15:02:56",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/564"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/564",
+      "doi": null
     },
     {
       "id": 562,
@@ -2284,7 +2473,8 @@
       "date_submitted": "2009-02-14 13:31:41",
       "date_last_activity": "2009-05-06 15:01:26",
       "last_modified": "2009-05-06 15:01:26",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/562"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/562",
+      "doi": null
     },
     {
       "id": 561,
@@ -2295,7 +2485,8 @@
       "date_submitted": "2009-02-14 13:24:26",
       "date_last_activity": "2009-05-06 15:00:57",
       "last_modified": "2009-05-06 15:00:57",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/561"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/561",
+      "doi": null
     },
     {
       "id": 560,
@@ -2306,7 +2497,8 @@
       "date_submitted": "2009-02-14 13:16:10",
       "date_last_activity": "2009-05-06 15:00:23",
       "last_modified": "2009-05-06 15:00:23",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/560"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/560",
+      "doi": null
     },
     {
       "id": 559,
@@ -2317,7 +2509,8 @@
       "date_submitted": "2009-02-14 13:09:14",
       "date_last_activity": "2009-05-06 14:59:54",
       "last_modified": "2009-05-06 14:59:55",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/559"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/559",
+      "doi": null
     },
     {
       "id": 557,
@@ -2328,7 +2521,8 @@
       "date_submitted": "2009-02-14 12:53:58",
       "date_last_activity": "2009-02-14 13:35:44",
       "last_modified": "2009-05-06 15:38:47",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/557"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/557",
+      "doi": null
     },
     {
       "id": 556,
@@ -2339,7 +2533,8 @@
       "date_submitted": "2009-02-14 12:42:29",
       "date_last_activity": "2009-05-06 14:59:24",
       "last_modified": "2009-05-06 14:59:24",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/556"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/556",
+      "doi": null
     },
     {
       "id": 555,
@@ -2350,7 +2545,8 @@
       "date_submitted": "2009-02-14 12:35:37",
       "date_last_activity": "2009-05-06 14:58:49",
       "last_modified": "2009-05-06 14:58:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/555"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/555",
+      "doi": null
     },
     {
       "id": 554,
@@ -2361,7 +2557,8 @@
       "date_submitted": "2009-02-14 12:25:58",
       "date_last_activity": "2009-05-06 14:58:18",
       "last_modified": "2009-05-06 14:58:18",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/554"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/554",
+      "doi": null
     },
     {
       "id": 553,
@@ -2372,7 +2569,8 @@
       "date_submitted": "2009-02-14 12:17:36",
       "date_last_activity": "2009-05-06 14:57:44",
       "last_modified": "2009-05-06 14:57:44",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/553"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/553",
+      "doi": null
     },
     {
       "id": 552,
@@ -2383,7 +2581,8 @@
       "date_submitted": "2009-02-14 12:09:52",
       "date_last_activity": "2009-05-06 14:57:11",
       "last_modified": "2009-05-06 14:57:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/552"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/552",
+      "doi": null
     },
     {
       "id": 551,
@@ -2394,7 +2593,8 @@
       "date_submitted": "2009-02-14 12:02:44",
       "date_last_activity": "2009-05-06 14:56:41",
       "last_modified": "2009-05-06 15:39:27",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/551"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/551",
+      "doi": null
     },
     {
       "id": 550,
@@ -2405,7 +2605,8 @@
       "date_submitted": "2009-02-14 11:56:19",
       "date_last_activity": "2009-05-06 14:56:12",
       "last_modified": "2009-05-06 14:56:12",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/550"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/550",
+      "doi": null
     },
     {
       "id": 549,
@@ -2416,7 +2617,8 @@
       "date_submitted": "2009-02-14 11:49:34",
       "date_last_activity": "2009-05-06 14:55:41",
       "last_modified": "2009-05-06 14:55:41",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/549"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/549",
+      "doi": null
     },
     {
       "id": 548,
@@ -2427,7 +2629,8 @@
       "date_submitted": "2009-02-14 11:42:05",
       "date_last_activity": "2009-05-06 14:55:06",
       "last_modified": "2009-05-06 14:55:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/548"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/548",
+      "doi": null
     },
     {
       "id": 547,
@@ -2438,7 +2641,8 @@
       "date_submitted": "2009-02-14 11:32:48",
       "date_last_activity": "2009-05-06 14:54:32",
       "last_modified": "2009-05-06 14:54:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/547"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/547",
+      "doi": null
     },
     {
       "id": 546,
@@ -2449,7 +2653,8 @@
       "date_submitted": "2009-02-14 11:26:27",
       "date_last_activity": "2009-02-14 12:46:14",
       "last_modified": "2009-04-23 12:09:44",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/546"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/546",
+      "doi": null
     },
     {
       "id": 545,
@@ -2460,7 +2665,8 @@
       "date_submitted": "2009-02-13 13:18:32",
       "date_last_activity": "2009-05-06 14:53:24",
       "last_modified": "2009-05-06 14:53:24",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/545"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/545",
+      "doi": null
     },
     {
       "id": 544,
@@ -2471,7 +2677,8 @@
       "date_submitted": "2009-02-13 13:11:32",
       "date_last_activity": "2009-05-06 14:52:47",
       "last_modified": "2009-05-06 14:52:47",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/544"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/544",
+      "doi": null
     },
     {
       "id": 543,
@@ -2482,7 +2689,8 @@
       "date_submitted": "2009-02-13 13:03:35",
       "date_last_activity": "2009-05-06 14:51:53",
       "last_modified": "2009-05-06 14:51:53",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/543"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/543",
+      "doi": null
     },
     {
       "id": 542,
@@ -2493,7 +2701,8 @@
       "date_submitted": "2009-02-13 12:55:35",
       "date_last_activity": "2009-05-06 14:50:58",
       "last_modified": "2009-05-06 14:50:58",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/542"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/542",
+      "doi": null
     },
     {
       "id": 541,
@@ -2504,7 +2713,8 @@
       "date_submitted": "2009-02-13 12:48:10",
       "date_last_activity": "2009-05-06 14:50:24",
       "last_modified": "2009-05-06 14:50:24",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/541"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/541",
+      "doi": null
     },
     {
       "id": 540,
@@ -2515,7 +2725,8 @@
       "date_submitted": "2009-02-13 12:27:41",
       "date_last_activity": "2009-05-06 14:49:49",
       "last_modified": "2009-05-06 14:49:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/540"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/540",
+      "doi": null
     },
     {
       "id": 539,
@@ -2526,7 +2737,8 @@
       "date_submitted": "2009-02-13 12:11:52",
       "date_last_activity": "2009-05-06 14:49:09",
       "last_modified": "2009-05-06 14:49:09",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/539"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/539",
+      "doi": null
     },
     {
       "id": 538,
@@ -2537,7 +2749,8 @@
       "date_submitted": "2009-02-13 11:55:36",
       "date_last_activity": "2009-05-06 14:48:31",
       "last_modified": "2009-05-06 14:48:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/538"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/538",
+      "doi": null
     },
     {
       "id": 537,
@@ -2548,7 +2761,8 @@
       "date_submitted": "2009-02-13 11:43:07",
       "date_last_activity": "2009-05-06 14:47:51",
       "last_modified": "2009-05-06 14:47:51",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/537"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/537",
+      "doi": null
     },
     {
       "id": 536,
@@ -2559,7 +2773,8 @@
       "date_submitted": "2009-02-13 11:34:54",
       "date_last_activity": "2009-02-13 13:20:13",
       "last_modified": "2009-04-23 12:15:46",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/536"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/536",
+      "doi": null
     },
     {
       "id": 499,
@@ -2570,7 +2785,8 @@
       "date_submitted": "2009-01-23 11:10:47",
       "date_last_activity": "2009-05-06 14:47:14",
       "last_modified": "2009-05-06 14:47:14",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/499"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/499",
+      "doi": null
     },
     {
       "id": 498,
@@ -2581,7 +2797,8 @@
       "date_submitted": "2009-01-23 11:04:41",
       "date_last_activity": "2009-05-06 14:46:32",
       "last_modified": "2009-05-06 14:46:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/498"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/498",
+      "doi": null
     },
     {
       "id": 497,
@@ -2592,7 +2809,8 @@
       "date_submitted": "2009-01-23 10:58:55",
       "date_last_activity": "2009-05-06 14:45:44",
       "last_modified": "2009-05-06 14:45:44",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/497"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/497",
+      "doi": null
     },
     {
       "id": 496,
@@ -2603,7 +2821,8 @@
       "date_submitted": "2009-01-23 10:53:02",
       "date_last_activity": "2009-05-06 14:45:08",
       "last_modified": "2009-05-06 14:45:08",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/496"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/496",
+      "doi": null
     },
     {
       "id": 495,
@@ -2614,7 +2833,8 @@
       "date_submitted": "2009-01-23 10:46:22",
       "date_last_activity": "2009-05-06 14:44:29",
       "last_modified": "2009-05-06 14:44:29",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/495"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/495",
+      "doi": null
     },
     {
       "id": 494,
@@ -2625,7 +2845,8 @@
       "date_submitted": "2009-01-23 10:41:46",
       "date_last_activity": "2009-05-06 14:43:49",
       "last_modified": "2009-05-06 14:43:49",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/494"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/494",
+      "doi": null
     },
     {
       "id": 493,
@@ -2636,7 +2857,8 @@
       "date_submitted": "2009-01-23 10:32:44",
       "date_last_activity": "2009-05-06 14:43:07",
       "last_modified": "2009-05-06 14:43:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/493"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/493",
+      "doi": null
     },
     {
       "id": 492,
@@ -2647,7 +2869,8 @@
       "date_submitted": "2009-01-23 10:20:58",
       "date_last_activity": "2009-05-06 14:42:28",
       "last_modified": "2009-05-06 14:42:28",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/492"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/492",
+      "doi": null
     },
     {
       "id": 488,
@@ -2658,7 +2881,8 @@
       "date_submitted": "2009-01-22 13:38:44",
       "date_last_activity": "2009-05-06 14:41:47",
       "last_modified": "2009-05-06 14:41:47",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/488"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/488",
+      "doi": null
     },
     {
       "id": 487,
@@ -2669,7 +2893,8 @@
       "date_submitted": "2009-01-22 13:06:34",
       "date_last_activity": "2009-01-23 11:13:16",
       "last_modified": "2009-05-06 15:40:27",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/487"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/487",
+      "doi": null
     },
     {
       "id": 485,
@@ -2680,7 +2905,8 @@
       "date_submitted": "2009-01-22 12:20:17",
       "date_last_activity": "2009-05-06 14:41:09",
       "last_modified": "2009-05-06 14:41:09",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/485"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/485",
+      "doi": null
     },
     {
       "id": 484,
@@ -2691,7 +2917,8 @@
       "date_submitted": "2009-01-22 12:10:44",
       "date_last_activity": "2009-05-06 14:40:27",
       "last_modified": "2009-05-06 14:40:27",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/484"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/484",
+      "doi": null
     },
     {
       "id": 483,
@@ -2702,7 +2929,8 @@
       "date_submitted": "2009-01-22 12:04:44",
       "date_last_activity": "2009-05-06 14:38:11",
       "last_modified": "2009-05-06 14:39:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/483"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/483",
+      "doi": null
     },
     {
       "id": 482,
@@ -2713,7 +2941,8 @@
       "date_submitted": "2009-01-22 12:00:18",
       "date_last_activity": "2009-05-06 14:34:13",
       "last_modified": "2009-05-06 14:39:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/482"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/482",
+      "doi": null
     },
     {
       "id": 481,
@@ -2724,7 +2953,8 @@
       "date_submitted": "2009-01-22 11:55:06",
       "date_last_activity": "2009-05-06 14:33:15",
       "last_modified": "2009-05-06 14:39:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/481"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/481",
+      "doi": null
     },
     {
       "id": 480,
@@ -2735,7 +2965,8 @@
       "date_submitted": "2009-01-22 11:45:25",
       "date_last_activity": "2009-05-06 14:32:30",
       "last_modified": "2009-05-06 14:39:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/480"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/480",
+      "doi": null
     },
     {
       "id": 479,
@@ -2746,7 +2977,8 @@
       "date_submitted": "2009-01-22 11:27:38",
       "date_last_activity": "2009-05-06 14:31:36",
       "last_modified": "2009-05-06 14:39:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/479"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/479",
+      "doi": null
     },
     {
       "id": 478,
@@ -2757,7 +2989,8 @@
       "date_submitted": "2009-01-22 11:14:46",
       "date_last_activity": "2009-05-06 14:30:41",
       "last_modified": "2009-05-06 14:39:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/478"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/478",
+      "doi": null
     },
     {
       "id": 477,
@@ -2768,7 +3001,8 @@
       "date_submitted": "2009-01-22 11:05:19",
       "date_last_activity": "2009-05-06 14:30:01",
       "last_modified": "2009-05-06 14:39:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/477"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/477",
+      "doi": null
     },
     {
       "id": 476,
@@ -2779,7 +3013,8 @@
       "date_submitted": "2009-01-22 10:56:52",
       "date_last_activity": "2009-05-06 14:29:13",
       "last_modified": "2009-05-06 14:39:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/476"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/476",
+      "doi": null
     },
     {
       "id": 475,
@@ -2790,7 +3025,8 @@
       "date_submitted": "2009-01-22 10:33:51",
       "date_last_activity": "2009-05-06 14:28:36",
       "last_modified": "2009-05-06 14:39:31",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/475"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/475",
+      "doi": null
     },
     {
       "id": 457,
@@ -2801,7 +3037,8 @@
       "date_submitted": "2009-01-14 14:02:36",
       "date_last_activity": "2009-05-06 14:26:50",
       "last_modified": "2009-05-06 14:26:50",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/457"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/457",
+      "doi": null
     },
     {
       "id": 456,
@@ -2812,7 +3049,8 @@
       "date_submitted": "2009-01-14 13:56:06",
       "date_last_activity": "2009-05-06 14:26:11",
       "last_modified": "2009-05-06 14:26:11",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/456"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/456",
+      "doi": null
     },
     {
       "id": 455,
@@ -2823,7 +3061,8 @@
       "date_submitted": "2009-01-14 13:46:50",
       "date_last_activity": "2009-05-06 14:25:32",
       "last_modified": "2009-05-06 14:25:32",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/455"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/455",
+      "doi": null
     },
     {
       "id": 454,
@@ -2834,7 +3073,8 @@
       "date_submitted": "2009-01-14 13:41:52",
       "date_last_activity": "2009-05-06 14:24:50",
       "last_modified": "2009-05-06 14:24:51",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/454"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/454",
+      "doi": null
     },
     {
       "id": 453,
@@ -2845,7 +3085,8 @@
       "date_submitted": "2009-01-14 13:33:18",
       "date_last_activity": "2009-05-06 14:24:07",
       "last_modified": "2009-05-06 14:24:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/453"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/453",
+      "doi": null
     },
     {
       "id": 452,
@@ -2856,7 +3097,8 @@
       "date_submitted": "2009-01-14 13:18:02",
       "date_last_activity": "2009-01-14 14:50:33",
       "last_modified": "2009-04-23 14:06:07",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/452"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/452",
+      "doi": null
     },
     {
       "id": 364,
@@ -2867,7 +3109,8 @@
       "date_submitted": "2008-11-13 10:37:27",
       "date_last_activity": "2009-05-06 14:23:25",
       "last_modified": "2009-05-06 15:38:12",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/364"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/364",
+      "doi": null
     },
     {
       "id": 349,
@@ -2878,7 +3121,8 @@
       "date_submitted": "2008-11-09 16:50:35",
       "date_last_activity": "2009-05-06 14:22:36",
       "last_modified": "2009-05-06 14:22:36",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/349"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/349",
+      "doi": null
     },
     {
       "id": 336,
@@ -2889,7 +3133,8 @@
       "date_submitted": "2008-10-29 11:52:43",
       "date_last_activity": "2009-05-06 14:21:37",
       "last_modified": "2009-05-06 14:21:37",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/336"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/336",
+      "doi": null
     },
     {
       "id": 335,
@@ -2900,7 +3145,8 @@
       "date_submitted": "2008-10-29 11:48:40",
       "date_last_activity": "2009-05-06 14:19:58",
       "last_modified": "2009-05-06 14:19:58",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/335"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/335",
+      "doi": null
     },
     {
       "id": 334,
@@ -2911,7 +3157,8 @@
       "date_submitted": "2008-10-29 11:46:01",
       "date_last_activity": "2009-05-06 14:19:16",
       "last_modified": "2009-05-06 14:19:16",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/334"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/334",
+      "doi": null
     },
     {
       "id": 332,
@@ -2922,7 +3169,8 @@
       "date_submitted": "2008-10-29 11:36:03",
       "date_last_activity": "2009-05-06 14:01:59",
       "last_modified": "2009-05-06 14:01:59",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/332"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/332",
+      "doi": null
     },
     {
       "id": 331,
@@ -2933,7 +3181,8 @@
       "date_submitted": "2008-10-29 10:22:18",
       "date_last_activity": "2008-11-09 21:02:56",
       "last_modified": "2009-04-23 11:37:36",
-      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/331"
+      "url_published": "https://ch-ojs-tamu.tdl.org/ch/article/view/331",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {

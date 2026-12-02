@@ -1,6 +1,6 @@
 {
   "site_name": "alj",
-  "fetched_at": "2026-11-23T13:02:00Z",
+  "fetched_at": "2026-12-02T01:27:09Z",
   "issns": [
     "2371-9680"
   ],
@@ -39,10 +39,6 @@
         "count": 6
       },
       {
-        "name": "Legal principles and applications",
-        "count": 5
-      },
-      {
         "name": "Freedom of Expression and Defamation",
         "count": 5
       },
@@ -51,12 +47,16 @@
         "count": 4
       },
       {
-        "name": "Legal Issues in Education",
+        "name": "Legal Cases and Commentary",
         "count": 4
       },
       {
-        "name": "Judicial and Constitutional Studies",
-        "count": 3
+        "name": "Legal principles and applications",
+        "count": 4
+      },
+      {
+        "name": "Legal Issues in Education",
+        "count": 4
       }
     ]
   },
@@ -69,7 +69,7 @@
   },
   "totals": {
     "works": 84,
-    "cited_by_count": 14,
+    "cited_by_count": 13,
     "h_index": 2,
     "i10_index": 0,
     "two_year_mean_citedness": 0.17
@@ -175,7 +175,7 @@
       "year": 2020,
       "works_count": 4,
       "oa_works_count": 3,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "year": 2021,
@@ -236,6 +236,10 @@
       "count": 2
     },
     {
+      "name": "International Arbitration and Investment Law",
+      "count": 2
+    },
+    {
       "name": "American Constitutional Law and Politics",
       "count": 2
     },
@@ -244,15 +248,11 @@
       "count": 2
     },
     {
-      "name": "International Arbitration and Investment Law",
-      "count": 2
-    },
-    {
-      "name": "FinTech, Crowdfunding, Digital Finance",
+      "name": "Digital Transformation in Financial Services",
       "count": 1
     },
     {
-      "name": "Artificial Intelligence in Law",
+      "name": "European and International Contract Law",
       "count": 1
     }
   ],
@@ -300,15 +300,15 @@
       "count": 2
     },
     {
-      "name": "City University of New York",
+      "name": "The State Bank of Vietnam",
       "count": 1
     },
     {
-      "name": "Brooklyn College",
+      "name": "Hue University",
       "count": 1
     },
     {
-      "name": "Houston Christian University",
+      "name": "University of Akron",
       "count": 1
     }
   ],
@@ -330,7 +330,7 @@
       "title": "For The Public Benefit: Why Purpose-Driven Companies Should Adopt, Pursue And Disclose Locally Supportive Tax Strategies",
       "year": 2019,
       "type": "article",
-      "cited_by_count": 7,
+      "cited_by_count": 5,
       "oa_status": "bronze",
       "primary_topic": "Corporate Taxation and Avoidance",
       "field": "Business, Management and Accounting",
@@ -350,6 +350,19 @@
       "in_journal_source": true
     },
     {
+      "openalex_id": "W7234731885",
+      "doi": "10.21423/atlj.v21.1",
+      "ojs_id": 42,
+      "title": "Addressing The Issues In Investor- State Arbitration: Is It Time For A New Direction?",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "International Arbitration and Investment Law",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
       "openalex_id": "W7154032882",
       "doi": "10.21423/atlj.v26.1",
       "ojs_id": 22,
@@ -360,6 +373,19 @@
       "oa_status": "bronze",
       "primary_topic": "Artificial Intelligence in Law",
       "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4410950347",
+      "doi": "10.21423/atlj.v28.6",
+      "ojs_id": 16,
+      "title": "Law On Digital Banking Risk Management – Experiences Of Several Countries And Challenges For Such Developing Countries As Vietnam",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "bronze",
+      "primary_topic": "Digital Transformation in Financial Services",
+      "field": "Economics, Econometrics and Finance",
       "in_journal_source": true
     },
     {
@@ -753,19 +779,6 @@
       "in_journal_source": true
     },
     {
-      "openalex_id": "W7234731885",
-      "doi": "10.21423/atlj.v21.1",
-      "ojs_id": 42,
-      "title": "Addressing The Issues In Investor- State Arbitration: Is It Time For A New Direction?",
-      "year": 2019,
-      "type": "article",
-      "cited_by_count": 0,
-      "oa_status": "hybrid",
-      "primary_topic": "International Arbitration and Investment Law",
-      "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
       "openalex_id": "W7235369371",
       "doi": "10.21423/atlj.v24.3",
       "ojs_id": 34,
@@ -1049,19 +1062,6 @@
       "oa_status": "bronze",
       "primary_topic": "Business Law and Ethics",
       "field": "Social Sciences",
-      "in_journal_source": true
-    },
-    {
-      "openalex_id": "W4410950347",
-      "doi": "10.21423/atlj.v28.6",
-      "ojs_id": 16,
-      "title": "Law On Digital Banking Risk Management – Experiences Of Several Countries And Challenges For Such Developing Countries As Vietnam",
-      "year": 2025,
-      "type": "article",
-      "cited_by_count": 0,
-      "oa_status": "bronze",
-      "primary_topic": "Digital Transformation in Financial Services",
-      "field": "Economics, Econometrics and Finance",
       "in_journal_source": true
     },
     {

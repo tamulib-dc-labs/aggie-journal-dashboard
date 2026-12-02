@@ -4,7 +4,15 @@
   "site_url": "https://tndr-ojs-tamu.tdl.org/tndr",
   "date_start": null,
   "date_end": null,
-  "fetched_at": "2026-11-01T12:38:49Z",
+  "fetched_at": "2026-12-02T00:52:44Z",
+  "journal": {
+    "online_issn": null,
+    "print_issn": null,
+    "issns": [],
+    "issn_source": null,
+    "doi_prefix": null,
+    "dois_enabled": false
+  },
   "issues": [
     {
       "id": 2,
@@ -53,7 +61,8 @@
       "date_submitted": "2025-11-14 14:51:31",
       "date_last_activity": "2026-06-24 09:54:04",
       "last_modified": "2025-11-14 14:51:31",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/10"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/10",
+      "doi": null
     },
     {
       "id": 9,
@@ -64,7 +73,8 @@
       "date_submitted": "2025-10-01 15:04:30",
       "date_last_activity": "2026-03-16 16:47:58",
       "last_modified": "2025-10-01 15:04:30",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/9"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/9",
+      "doi": null
     },
     {
       "id": 8,
@@ -75,7 +85,8 @@
       "date_submitted": "2025-09-02 13:04:29",
       "date_last_activity": "2025-10-06 20:31:55",
       "last_modified": "2025-09-03 14:40:49",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/8"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/8",
+      "doi": null
     },
     {
       "id": 7,
@@ -86,7 +97,8 @@
       "date_submitted": "2025-08-25 16:38:52",
       "date_last_activity": "2026-06-24 09:46:40",
       "last_modified": "2025-08-25 16:38:52",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/7"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/7",
+      "doi": null
     },
     {
       "id": 5,
@@ -97,7 +109,8 @@
       "date_submitted": "2025-08-22 13:13:07",
       "date_last_activity": "2025-08-22 13:13:09",
       "last_modified": "2025-08-22 13:13:07",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/5"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/5",
+      "doi": null
     },
     {
       "id": 6,
@@ -108,7 +121,8 @@
       "date_submitted": "2025-07-21 13:20:44",
       "date_last_activity": "2026-06-24 09:49:45",
       "last_modified": "2025-09-05 09:26:11",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/6"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/6",
+      "doi": null
     },
     {
       "id": 4,
@@ -119,7 +133,8 @@
       "date_submitted": "2022-10-11 15:15:44",
       "date_last_activity": "2025-01-13 11:38:09",
       "last_modified": "2022-10-11 15:15:44",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/4"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/4",
+      "doi": null
     },
     {
       "id": 3,
@@ -130,7 +145,8 @@
       "date_submitted": "2022-08-13 14:43:01",
       "date_last_activity": "2025-01-17 17:12:10",
       "last_modified": "2022-10-10 15:43:13",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/3"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/3",
+      "doi": null
     },
     {
       "id": 2,
@@ -141,7 +157,8 @@
       "date_submitted": "2022-07-14 21:09:16",
       "date_last_activity": "2025-01-17 17:12:11",
       "last_modified": "2022-10-15 02:05:16",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/2"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/2",
+      "doi": null
     },
     {
       "id": 1,
@@ -152,7 +169,8 @@
       "date_submitted": "2020-04-16 19:18:45",
       "date_last_activity": "2025-01-17 17:12:13",
       "last_modified": "2022-07-19 19:44:46",
-      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/1"
+      "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/1",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
@@ -217,12 +235,12 @@
       "id": 3,
       "title": "The Federal Writers Project Helps Fashion Twentieth Century Texas: Texas, A Guide to the Lone Star State, 1940",
       "authors": "Matthews",
-      "abstract_views": 339,
-      "galley_views": 536,
-      "pdf_views": 536,
+      "abstract_views": 374,
+      "galley_views": 560,
+      "pdf_views": 560,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 875,
+      "total_views": 934,
       "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/3",
       "doi": null
     },
@@ -230,12 +248,12 @@
       "id": 1,
       "title": "English US With Stone, Canvas and Mortar:  : When Art and Architecture Went to Work for the New Deal in Texas",
       "authors": "Cummins",
-      "abstract_views": 365,
-      "galley_views": 440,
-      "pdf_views": 440,
+      "abstract_views": 416,
+      "galley_views": 455,
+      "pdf_views": 455,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 805,
+      "total_views": 871,
       "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/1",
       "doi": null
     },
@@ -243,12 +261,12 @@
       "id": 2,
       "title": "\"Where Are the New Deal Historians of Texas? Revisited\"",
       "authors": "Volanto",
-      "abstract_views": 337,
-      "galley_views": 414,
-      "pdf_views": 414,
+      "abstract_views": 376,
+      "galley_views": 435,
+      "pdf_views": 435,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 751,
+      "total_views": 811,
       "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/2",
       "doi": null
     },
@@ -256,12 +274,12 @@
       "id": 10,
       "title": "Texas Exceptionalism - the Texas Centennial and the New Deal",
       "authors": "Johnson",
-      "abstract_views": 197,
+      "abstract_views": 252,
       "galley_views": 0,
       "pdf_views": 0,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 197,
+      "total_views": 252,
       "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/10",
       "doi": null
     },
@@ -269,12 +287,12 @@
       "id": 7,
       "title": "Paternalism behind the Veil",
       "authors": "Goodwin",
-      "abstract_views": 216,
+      "abstract_views": 279,
       "galley_views": 0,
       "pdf_views": 0,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 216,
+      "total_views": 279,
       "url_published": "https://tndr-ojs-tamu.tdl.org/tndr/article/view/7",
       "doi": null
     },
@@ -294,26 +312,26 @@
   ],
   "issue_stats": [
     {
-      "id": 2,
-      "identification": "Vol. 1 No. 1 (2025): Texas New Deal Review",
-      "volume": "",
-      "number": "",
-      "year": "",
-      "total_views": 863,
-      "toc_views": 725,
-      "issue_galley_views": 138,
-      "url": "https://tndr-ojs-tamu.tdl.org/tndr/issue/view/2"
-    },
-    {
       "id": 3,
       "identification": "Vol. 2 No. 1 (2026): Texas New Deal Review",
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 771,
-      "toc_views": 259,
-      "issue_galley_views": 512,
+      "total_views": 989,
+      "toc_views": 362,
+      "issue_galley_views": 627,
       "url": "https://tndr-ojs-tamu.tdl.org/tndr/issue/view/3"
+    },
+    {
+      "id": 2,
+      "identification": "Vol. 1 No. 1 (2025): Texas New Deal Review",
+      "volume": "",
+      "number": "",
+      "year": "",
+      "total_views": 941,
+      "toc_views": 790,
+      "issue_galley_views": 151,
+      "url": "https://tndr-ojs-tamu.tdl.org/tndr/issue/view/2"
     }
   ],
   "summary": {
@@ -324,13 +342,13 @@
     "published_submissions": 5,
     "new_issues_in_period": 3,
     "new_submissions_in_period": 10,
-    "total_view_count": 2845,
-    "total_abstract_views": 1455,
-    "total_galley_views": 1390,
-    "total_pdf_views": 1390,
+    "total_view_count": 3148,
+    "total_abstract_views": 1698,
+    "total_galley_views": 1450,
+    "total_pdf_views": 1450,
     "total_html_views": 0,
     "total_other_views": 0,
-    "total_issue_views": 1634,
+    "total_issue_views": 1930,
     "total_users": 23
   }
 }

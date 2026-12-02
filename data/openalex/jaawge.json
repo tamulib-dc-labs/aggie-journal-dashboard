@@ -1,24 +1,1382 @@
 {
   "site_name": "jaawge",
-  "fetched_at": "2026-11-23T12:22:44Z",
-  "issns": [],
-  "source": null,
+  "fetched_at": "2026-12-02T01:27:07Z",
+  "issns": [
+    "2992-9504"
+  ],
+  "source": {
+    "openalex_id": "S4387290086",
+    "url": "https://openalex.org/S4387290086",
+    "display_name": "Journal of African American Women and Girls in Education",
+    "issn_l": "2992-9504",
+    "issn": [
+      "2992-9504"
+    ],
+    "host_organization": "Texas A&M University",
+    "homepage_url": "https://jaawge-ojs-tamu.tdl.org/jaawge/index.php/jaawge",
+    "is_oa": true,
+    "is_in_doaj": false,
+    "topics": [
+      {
+        "name": "Critical Race Theory in Education",
+        "count": 79
+      },
+      {
+        "name": "Feminist Theory and Gender Studies",
+        "count": 30
+      },
+      {
+        "name": "Higher Education Research Studies",
+        "count": 24
+      },
+      {
+        "name": "Career Development and Diversity",
+        "count": 14
+      },
+      {
+        "name": "Racial and Ethnic Identity Research",
+        "count": 11
+      },
+      {
+        "name": "Participatory Visual Research Methods",
+        "count": 9
+      },
+      {
+        "name": "Teacher Education and Leadership Studies",
+        "count": 8
+      },
+      {
+        "name": "Doctoral Education Challenges and Solutions",
+        "count": 7
+      },
+      {
+        "name": "Gender, Sexuality, and Education",
+        "count": 6
+      },
+      {
+        "name": "Critical and Liberation Pedagogy",
+        "count": 6
+      }
+    ]
+  },
   "coverage": {
-    "ojs_articles_with_doi": 0,
-    "matched_by_doi": 0,
+    "ojs_articles_with_doi": 77,
+    "matched_by_doi": 77,
     "unmatched_dois": 0,
-    "openalex_works": 0,
-    "openalex_works_without_ojs_match": 0
+    "openalex_works": 89,
+    "openalex_works_without_ojs_match": 12
   },
   "totals": {
-    "works": 0,
-    "cited_by_count": 0
+    "works": 89,
+    "cited_by_count": 359,
+    "h_index": 10,
+    "i10_index": 11,
+    "two_year_mean_citedness": 1.33
   },
-  "counts_by_year": [],
-  "top_topics": [],
-  "top_fields": [],
-  "top_institutions": [],
-  "top_countries": [],
-  "works": [],
+  "counts_by_year": [
+    {
+      "year": 2021,
+      "works_count": 22,
+      "oa_works_count": 22,
+      "cited_by_count": 14
+    },
+    {
+      "year": 2022,
+      "works_count": 16,
+      "oa_works_count": 16,
+      "cited_by_count": 17
+    },
+    {
+      "year": 2023,
+      "works_count": 13,
+      "oa_works_count": 13,
+      "cited_by_count": 54
+    },
+    {
+      "year": 2024,
+      "works_count": 14,
+      "oa_works_count": 14,
+      "cited_by_count": 55
+    },
+    {
+      "year": 2025,
+      "works_count": 17,
+      "oa_works_count": 17,
+      "cited_by_count": 112
+    },
+    {
+      "year": 2026,
+      "works_count": 7,
+      "oa_works_count": 7,
+      "cited_by_count": 107
+    }
+  ],
+  "top_topics": [
+    {
+      "name": "Critical Race Theory in Education",
+      "count": 60
+    },
+    {
+      "name": "Doctoral Education Challenges and Solutions",
+      "count": 4
+    },
+    {
+      "name": "Career Development and Diversity",
+      "count": 2
+    },
+    {
+      "name": "Racial and Ethnic Identity Research",
+      "count": 2
+    },
+    {
+      "name": "Higher Education Research Studies",
+      "count": 2
+    },
+    {
+      "name": "Literacy, Media, and Education",
+      "count": 2
+    },
+    {
+      "name": "Publishing and Scholarly Communication",
+      "count": 2
+    },
+    {
+      "name": "Participatory Visual Research Methods",
+      "count": 1
+    },
+    {
+      "name": "Grief, Bereavement, and Mental Health",
+      "count": 1
+    },
+    {
+      "name": "Feminist Epistemology and Gender Studies",
+      "count": 1
+    }
+  ],
+  "top_fields": [
+    {
+      "name": "Social Sciences",
+      "count": 80
+    },
+    {
+      "name": "Psychology",
+      "count": 3
+    },
+    {
+      "name": "Medicine",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "name": "University of North Carolina at Charlotte",
+      "count": 6
+    },
+    {
+      "name": "Texas A&M University",
+      "count": 5
+    },
+    {
+      "name": "Georgia State University",
+      "count": 4
+    },
+    {
+      "name": "Pennsylvania State University",
+      "count": 4
+    },
+    {
+      "name": "University of Virginia",
+      "count": 3
+    },
+    {
+      "name": "Washington University in St. Louis",
+      "count": 3
+    },
+    {
+      "name": "University of Connecticut",
+      "count": 3
+    },
+    {
+      "name": "Rutgers, The State University of New Jersey",
+      "count": 3
+    },
+    {
+      "name": "Spelman College",
+      "count": 3
+    },
+    {
+      "name": "Kent State University",
+      "count": 3
+    }
+  ],
+  "top_countries": [
+    {
+      "name": "US",
+      "count": 73
+    },
+    {
+      "name": "CA",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "openalex_id": "W3194025686",
+      "doi": "10.21423/jaawge-v1i2a85",
+      "ojs_id": 85,
+      "title": "Visible or Invisible? Black Girls’ Experiences in a Mathematics Classroom",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 28,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621122",
+      "doi": "10.21423/jaawge-v1i3a54",
+      "ojs_id": 54,
+      "title": "“Black Women are the Mules of the World”: Black Women Professors of Practice in Teacher Education Programs",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 21,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3172722049",
+      "doi": "10.21423/jaawge-v1i1a30",
+      "ojs_id": 30,
+      "title": "Commitment, Community and Consciousness: A Collaborative Autoethnography of a Doctoral Sister Circle",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 18,
+      "oa_status": "diamond",
+      "primary_topic": "Doctoral Education Challenges and Solutions",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4385374710",
+      "doi": "10.21423/jaawge-v2i3a137",
+      "ojs_id": 137,
+      "title": "Gendered Racial Stereotype Endorsement: A Theoretical Review and Implications for Black Girls’ STEM Identity",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 16,
+      "oa_status": "diamond",
+      "primary_topic": "Career Development and Diversity",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742385",
+      "doi": "10.21423/jaawge-v2i2a113",
+      "ojs_id": 113,
+      "title": "“What Serves You”: Charting Black Girl Spaces for Wellness through Spirituality, Resistance, and Homeplace",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 16,
+      "oa_status": "diamond",
+      "primary_topic": "Participatory Visual Research Methods",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621018",
+      "doi": "10.21423/jaawge-v2i1a43",
+      "ojs_id": 43,
+      "title": "Examining Relationships Matter: A Qualitative Study of Black Women in Doctoral Education",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 14,
+      "oa_status": "diamond",
+      "primary_topic": "Doctoral Education Challenges and Solutions",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379620911",
+      "doi": "10.21423/jaawge-v2i2a115",
+      "ojs_id": 115,
+      "title": "Grieving Black Girlhoods: Black Memory Work in Current and (Re)membered Geographies of Black Girls Who've Experienced Loss",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 14,
+      "oa_status": "diamond",
+      "primary_topic": "Grief, Bereavement, and Mental Health",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3196205106",
+      "doi": "10.21423/jaawge-v1i2a93",
+      "ojs_id": 93,
+      "title": "Toward an Equity Agenda for Black Girls and Women in STEM Learning Spaces and Careers: Noticing, Validating, and Humanizing",
+      "year": 2021,
+      "type": "editorial",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379745387",
+      "doi": "10.21423/jaawge-v2i2a117",
+      "ojs_id": 117,
+      "title": "The “Strong Black Girl” Dilemma: Reflections on Young Black Women’s Mental Health during Dual Pandemics",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Racial and Ethnic Identity Research",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621109",
+      "doi": "10.21423/jaawge-v1i3a97",
+      "ojs_id": 97,
+      "title": "Ain’t I A Woman: Black Women’s Endurance in Higher Education, the Implications of Linked Fate, and the Urgent Call for Greater Cultural Responsiveness",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 10,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3194167882",
+      "doi": "10.21423/jaawge-v1i2a89",
+      "ojs_id": 89,
+      "title": "Negotiating doctoral STEM studies: An In-depth look at the Black woman impostor",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 10,
+      "oa_status": "diamond",
+      "primary_topic": "Doctoral Education Challenges and Solutions",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3164160022",
+      "doi": "10.21423/jaawge-v1i1a19",
+      "ojs_id": 19,
+      "title": "Who Cares? Black Women as Contingent Faculty and the Leadership Imperative of Labor Justice",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 10,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742278",
+      "doi": "10.21423/jaawge-v2i2a116",
+      "ojs_id": 116,
+      "title": "Grown Black Woman Voice: A Framework for Existence, Persistence, Resistance in Higher Education and Beyond",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3194463974",
+      "doi": "10.21423/jaawge-v1i2a87",
+      "ojs_id": 87,
+      "title": "Employing YPAR to Reflect on the Past, Present, and Future Promotes Black Girls to Learn about STEM Fields and Research.",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Career Development and Diversity",
+      "field": "Psychology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3195446649",
+      "doi": "10.21423/jaawge-v1i2a86",
+      "ojs_id": 86,
+      "title": "Using the Science Writing Heuristic to Improve Critical Thinking Skills for Fifth Grade Black Girls",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Science Education and Pedagogy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621029",
+      "doi": "10.21423/jaawge-v2i1a108",
+      "ojs_id": 108,
+      "title": "(Re)Claiming our Crowns: Celebrating Black Girls’ Hair in Educational Spaces",
+      "year": 2022,
+      "type": "editorial",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3173060891",
+      "doi": "10.21423/jaawge-v1i1a73",
+      "ojs_id": 73,
+      "title": "Determining our Destination: The Future of Professional Counterspaces for African American Women in Student Affairs",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3171851271",
+      "doi": "10.21423/jaawge-v1i1a83",
+      "ojs_id": 83,
+      "title": "The Time is Now: (Re)visioning, (Re)assessing, and (Re)storing the State of Educational Research for African American Women and Girls",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3196027612",
+      "doi": "10.21423/jaawge-v1i2a88",
+      "ojs_id": 88,
+      "title": "“I am able to have a different lens and different approach:” A Critical Examination of how Black Female Engineering Teachers Utilize and Create Counternarratives",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742250",
+      "doi": "10.21423/jaawge-v2i2a114",
+      "ojs_id": 114,
+      "title": "Beyond Bothered: Exploring Identity, Stressors, and Challenges of Black Women Ivy Collegians",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389720848",
+      "doi": "10.21423/jaawge-v3i1a148",
+      "ojs_id": 148,
+      "title": "Diary Study on Microaggressions, Identity Shifting, and Mental Health among Black Women in STEM Graduate Programs During COVID-19: The Mediating Role of Perceived Supervisor Support",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Racial and Ethnic Identity Research",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3185249837",
+      "doi": "10.21423/jaawge-v1i1a25",
+      "ojs_id": 25,
+      "title": "Not by Magic: Perspectives on Creating and Facilitating Outreach Programs for Black Girls and Women",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403963636",
+      "doi": "10.21423/jaawge-v4i2a112",
+      "ojs_id": 112,
+      "title": "Othermothering: A Black Feminist History of Communal Early Childhood Education in America",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4384008630",
+      "doi": "10.21423/jaawge-v2i3a95",
+      "ojs_id": 95,
+      "title": "Relieving the Burden of Self-Reliance: Centering the Experiences of Black Women Graduate Students in Predominantly White Institutions",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389720889",
+      "doi": "10.21423/jaawge-v3i1a143",
+      "ojs_id": 143,
+      "title": "Set Ablaze Yet Not Consumed: Tenure Seeking Blackwomxn and Black Feminist Pedagogical Approaches to Teaching and Mentoring during COVID-19",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621016",
+      "doi": "10.21423/jaawge-v2i1a36",
+      "ojs_id": 36,
+      "title": "Do You See Us? The Need for School-Based Sex Trafficking Prevention Programs for Black Girls",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Sex work and related issues",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389721569",
+      "doi": "10.21423/jaawge-v3i1a146",
+      "ojs_id": 146,
+      "title": "Storying Our Mourning and Resistance Through Teaching: Black Women Surviving (and Thriving In) White Spaces",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392764184",
+      "doi": "10.21423/jaawge-v3i1a152",
+      "ojs_id": 152,
+      "title": "To Mica With Love: Engaging Black Canadian Girls in Educational Research",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389720801",
+      "doi": "10.21423/jaawge-v3i1a141",
+      "ojs_id": 141,
+      "title": "“My representation is performative”: Black Women's Reflection of Academia Through Collaborative Autoethnographic Poetic Inquiry",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379620921",
+      "doi": "10.21423/jaawge-v2i2a125",
+      "ojs_id": 125,
+      "title": "(In)Visibility Across Educational Spaces: Centering Mental Health & Wellness for Black Girls & Women",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621027",
+      "doi": "10.21423/jaawge-v2i1a78",
+      "ojs_id": 78,
+      "title": "A Group of Our Own: Strategies to Support the Black Female Student in the Private School Setting",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392742806",
+      "doi": "10.21423/jaawge-v3i2a165",
+      "ojs_id": 165,
+      "title": "Black Girls Youth Participatory Action Research & Pedagogies",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379741663",
+      "doi": "10.21423/jaawge-v1i1",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 1 No. 1 (2021): Spring 2021",
+      "year": 2021,
+      "type": "paratext",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621118",
+      "doi": "10.21423/jaawge-v1i3a51",
+      "ojs_id": 51,
+      "title": "Pushing back against the mammy: Reflections on Teaching Equity Online at a PWI",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379620907",
+      "doi": "10.21423/jaawge-v2i2a121",
+      "ojs_id": 121,
+      "title": "The Ford Female Achievement Model for Excellence (F2AME): Empowering Black Females for Success",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117874873",
+      "doi": "10.21423/jaawge-v5i2a158",
+      "ojs_id": 158,
+      "title": "\"A Speck of Pepper in the Grits”: The Fugitive Lives of Black Women Teachers Staying in K-12",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379743198",
+      "doi": "10.21423/jaawge-v2i2a118",
+      "ojs_id": 118,
+      "title": "Black Women Acting Against the Extremes of Visibility in the Academy",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392754805",
+      "doi": "10.21423/jaawge-v3i1a153",
+      "ojs_id": 153,
+      "title": "New Suns: Using YPAR with Black girls to combat misogynoiristic educational policies",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389721328",
+      "doi": "10.21423/jaawge-v3i1a144",
+      "ojs_id": 144,
+      "title": "Tired of Always Grinding: Black Womxn Faculty’s Experiences During COVID-19",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4383988587",
+      "doi": "10.21423/jaawge-v2i3a104",
+      "ojs_id": 104,
+      "title": "A Conceptual Framework for Positive Black Female Identity Formation",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Literacy, Media, and Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409711121",
+      "doi": "10.21423/jaawge-v5i1a184",
+      "ojs_id": 184,
+      "title": "An Intersectional Approach to Understanding Black Women’s Motivations to Attend a Historically Black College for Women",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education Research Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392754820",
+      "doi": "10.21423/jaawge-v3i1a155",
+      "ojs_id": 155,
+      "title": "Black Girl Politics: Curricular Interventions for Nurturing Black Girls’ Political Consciousness",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379741101",
+      "doi": "10.21423/jaawge-v1i3a69",
+      "ojs_id": 69,
+      "title": "Black Women Undergraduates: A Phenomenological Examination of Their Lived Experiences and Identity Construction at Predominantly White Institutions",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379741140",
+      "doi": "10.21423/jaawge-v1i3a33",
+      "ojs_id": 33,
+      "title": "Discomfort, Resistance, and Othering: A Poetic Inquiry into Urban Teacher Preparation Program Redesign",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403990387",
+      "doi": "10.21423/jaawge-v4i2a185",
+      "ojs_id": 185,
+      "title": "Promotion of African American Women Scholars After Tenure",
+      "year": 2024,
+      "type": "editorial",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4388486161",
+      "doi": "10.21423/jaawge-v2i3a81",
+      "ojs_id": 81,
+      "title": "School experiences of Black girls in secondary education: A literature review and cross-sectional analysis of their challenges and triumphs",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403990578",
+      "doi": "10.21423/jaawge-v4i2a120",
+      "ojs_id": 120,
+      "title": "The Process of Academic Success Among Black Women: A Retrospective Constructivist Grounded Theory Study",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117889477",
+      "doi": "10.21423/jaawge-v5i2a173",
+      "ojs_id": 173,
+      "title": "You Are Not Burnt Out. They Are Setting You on Fire: The Experiences of Black Women in Academia During the Dual Pandemics of COVID-19 and Anti-Black Racism",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403990497",
+      "doi": "10.21423/jaawge-v4i2a130",
+      "ojs_id": 130,
+      "title": "“Safe spaces are built\": How African American Women Discuss Professional Connectedness in Online Doctoral Programs",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Doctoral Education Challenges and Solutions",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409710926",
+      "doi": "10.21423/jaawge-v5i1a188",
+      "ojs_id": 188,
+      "title": "All Eyez on Me: Undergraduate Black women student leaders at HBCUs visual reflections on their Leadership Experiences",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409710812",
+      "doi": "10.21423/jaawge-v5i1a181",
+      "ojs_id": 181,
+      "title": "Anchoring STEM Education Research in Black Feminist Epistemology",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Feminist Epistemology and Gender Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392754814",
+      "doi": "10.21423/jaawge-v3i2a151",
+      "ojs_id": 151,
+      "title": "Beyond the Dress Code: An Exploration of Dress Code Policies and the Disproportionate Treatment of Black Girls at Midwest High School",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117891487",
+      "doi": "10.21423/jaawge-v5i2a156",
+      "ojs_id": 156,
+      "title": "Black Girls Unknown: Sista Scholars Navigating and Countering Misogynoir in an Urban Alternative School",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392757669",
+      "doi": "10.21423/jaawge-v3i2a167",
+      "ojs_id": 167,
+      "title": "Conclusion",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117902905",
+      "doi": "10.21423/jaawge-v5i2a168",
+      "ojs_id": 168,
+      "title": "Educational Leadership the Black Woman Way: A Collaborative Autoethnography of Black Women Educational Leaders in P-20 Contexts",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222609927",
+      "doi": "10.21423/jaawge-v5i3a194",
+      "ojs_id": 194,
+      "title": "Lifting Me Up or Holding Me Back: Black Women’s Experiences With Support or Lack Thereof in Social Work PhD Programs",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117915184",
+      "doi": "10.21423/jaawge-v5i2a172",
+      "ojs_id": 172,
+      "title": "Prestige or Peril: The Experiences of Three Black Women Doctoral Students at Predominately White Institutions",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389721344",
+      "doi": "10.21423/jaawge-v3i1a142",
+      "ojs_id": 142,
+      "title": "Reimagining Academia: Lessons from Black M(other)Scholars during our duel with the dual pandemics",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403990611",
+      "doi": "10.21423/jaawge-v4i2a129",
+      "ojs_id": 129,
+      "title": "Towards an Understanding of Black Girls’ Digital Activism: What the Black Girls’ Literacy Framework Reveals About the Digital Literacy Practices of Adolescent Black Girls",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Literacy, Media, and Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621028",
+      "doi": "10.21423/jaawge-v2i1a37",
+      "ojs_id": 37,
+      "title": "Who’s Missing from School Choice Research? Black/African-American Mothers’ and Daughters’ School Choice Decisions",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "School Choice and Performance",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3185884545",
+      "doi": "10.21423/jaawge-v1i1a28",
+      "ojs_id": 28,
+      "title": "Writing While Black: The Power of Words and Student’s Self-Empowerment",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389764046",
+      "doi": "10.21423/jaawge-v3i1a147",
+      "ojs_id": 147,
+      "title": "You’re Not Burnt Out: They are Setting You on Fire: Addressing Institutional Responses to the Duel American Pandemics",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403990516",
+      "doi": "10.21423/jaawge-v4i2",
+      "ojs_id": null,
+      "title": null,
+      "year": 2024,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": null,
+      "field": null,
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409710793",
+      "doi": "10.21423/jaawge-v5i1",
+      "ojs_id": null,
+      "title": null,
+      "year": 2025,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": null,
+      "field": null,
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117902242",
+      "doi": "10.21423/jaawge-v5i2",
+      "ojs_id": null,
+      "title": null,
+      "year": 2025,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": null,
+      "field": null,
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222485296",
+      "doi": "10.21423/jaawge-v6i1",
+      "ojs_id": null,
+      "title": null,
+      "year": 2026,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": null,
+      "field": null,
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621114",
+      "doi": "10.21423/jaawge-v1i3a41",
+      "ojs_id": 41,
+      "title": "A strengths-based qualitative exploration of academic motivation strategies among lower-income Black college women attending PWIs",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Higher Education Research Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222403782",
+      "doi": "10.21423/jaawge-v5i3a196",
+      "ojs_id": 196,
+      "title": "Adaptive Leader Development by Black Women Students in Medical School",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222636331",
+      "doi": "10.21423/jaawge-v6i1a220",
+      "ojs_id": 220,
+      "title": "Artificial Intelligence in the Editorial Process: Protecting Black Women and Girls, Scholarly Integrity, and Human Judgment",
+      "year": 2026,
+      "type": "editorial",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Publishing and Scholarly Communication",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742404",
+      "doi": "10.21423/jaawge-v2i1a38",
+      "ojs_id": 38,
+      "title": "Because We're Unique: The Literate Lives of Black Adolescent Girls",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742155",
+      "doi": "10.21423/jaawge-v1i3a70",
+      "ojs_id": 70,
+      "title": "Dads Matter, Too: Fathers’ Impact on Physical Activity in Black Women",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Physical Activity and Health",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392754792",
+      "doi": "10.21423/jaawge-v3i1a154",
+      "ojs_id": 154,
+      "title": "For Us, By Us: The Role of Black Feminist Pedagogy in the Education of Black Girls",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409710838",
+      "doi": "10.21423/jaawge-v5i1a193",
+      "ojs_id": 193,
+      "title": "I AM! Discovering/Centering Black Women at Historically Black Colleges and Universities",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409711138",
+      "doi": "10.21423/jaawge-v5i1a182",
+      "ojs_id": 182,
+      "title": "I Be Cookin’ Up My Own Recipe: Black Deaf Women Making Their Way Through HBCUs",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Disability Education and Employment",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222706823",
+      "doi": "10.21423/jaawge-v5i3a189",
+      "ojs_id": 189,
+      "title": "If Not us Then Who: Using Photovoice to Explore Black Women Teachers’ Othermothering and Fictive Kinship",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379740068",
+      "doi": "10.21423/jaawge-v1i2",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 1 No. 2 (2021): Becoming Black Girls and Women in STEM Education and Careers",
+      "year": 2021,
+      "type": "editorial",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379621117",
+      "doi": "10.21423/jaawge-v1i3",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 1 No. 3 (2021): Fall 2021",
+      "year": 2021,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742618",
+      "doi": "10.21423/jaawge-v2i1",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 2 No. 1 (2022): Spring 2022",
+      "year": 2022,
+      "type": "editorial",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4379742610",
+      "doi": "10.21423/jaawge-v2i2",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 2 No. 2 (2022): (In)Visibility Across Educational Spaces: Centering Mental Health & Wellness for Black Girls & Women",
+      "year": 2022,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4384008735",
+      "doi": "10.21423/jaawge-v2i3",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 2 No. 3 (2022): Fall 2022",
+      "year": 2023,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": null,
+      "field": null,
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4389720902",
+      "doi": "10.21423/jaawge-v3i1",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 3 No. 1 (2023): You’re Not Burnt Out: They are Setting You on Fire: Addressing Institutional Responses to the Duel American Pandemics",
+      "year": 2023,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392742704",
+      "doi": "10.21423/jaawge-v3i2",
+      "ojs_id": null,
+      "title": "Journal of African American Women and Girls in Education, Vol. 3 No. 2 (2024): Black Girls Youth Participatory Action Research & Pedagogies",
+      "year": 2024,
+      "type": "paratext",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222405390",
+      "doi": "10.21423/jaawge-v5i3a199",
+      "ojs_id": 199,
+      "title": "Learning from Black Girls' Literacies of Love",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409711095",
+      "doi": "10.21423/jaawge-v5i1a187",
+      "ojs_id": 187,
+      "title": "Margins and Political Messaging: A Mixed Methods Exploration of Black Female Students' Mobilization at HBCUs Using Ambitions on the Margin",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Electoral Systems and Political Participation",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409710809",
+      "doi": "10.21423/jaawge-v5i1a183",
+      "ojs_id": 183,
+      "title": "Motivations and Justifications of Intimate Partner Violence among Young Black Women Attending HBCUs",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Intimate Partner and Family Violence",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117879273",
+      "doi": "10.21423/jaawge-v5i2a206",
+      "ojs_id": 206,
+      "title": "Peer Review as Collective Care: Building a Caring and Critical Editorial Culture at JAAWGE",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Publishing and Scholarly Communication",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7117873679",
+      "doi": "10.21423/jaawge-v5i2a175",
+      "ojs_id": 175,
+      "title": "Photovoice at the hooks hub: Black Girls Dissident Definitions of Safe Space at Predominantly White Kentuckian Schools",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7222682132",
+      "doi": "10.21423/jaawge-v5i3a157",
+      "ojs_id": 157,
+      "title": "The Evolution of Empowerment: Black Women in Counselor Education Programs Before, During, and After the Pandemic",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4409711174",
+      "doi": "10.21423/jaawge-v5i1a179",
+      "ojs_id": 179,
+      "title": "Yes We Belong in this Different World: Poetic Renderings of Being a Teacher Educator in an HBCU Space",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Critical Race Theory in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    }
+  ],
   "unmatched_articles": []
 }

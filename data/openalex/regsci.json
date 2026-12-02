@@ -1,24 +1,2140 @@
 {
   "site_name": "regsci",
-  "fetched_at": "2026-11-23T12:23:21Z",
-  "issns": [],
-  "source": null,
+  "fetched_at": "2026-12-02T01:27:07Z",
+  "issns": [
+    "2377-3537"
+  ],
+  "source": {
+    "openalex_id": "S4387288566",
+    "url": "https://openalex.org/S4387288566",
+    "display_name": "Journal of Regulatory Science",
+    "issn_l": "2377-3537",
+    "issn": [
+      "2377-3537"
+    ],
+    "host_organization": "Texas A&M University",
+    "homepage_url": "https://regsci-ojs-tamu.tdl.org/regsci/index.php/regsci",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "topics": [
+      {
+        "name": "Agricultural safety and regulations",
+        "count": 46
+      },
+      {
+        "name": "Healthcare Regulation",
+        "count": 30
+      },
+      {
+        "name": "Genetically Modified Organisms Research",
+        "count": 23
+      },
+      {
+        "name": "Regulation and Compliance Studies",
+        "count": 22
+      },
+      {
+        "name": "Food Safety and Hygiene",
+        "count": 19
+      },
+      {
+        "name": "Pesticide Residue Analysis and Safety",
+        "count": 14
+      },
+      {
+        "name": "Pharmaceutical Economics and Policy",
+        "count": 13
+      },
+      {
+        "name": "Biomedical Ethics and Regulation",
+        "count": 12
+      },
+      {
+        "name": "Analytical chemistry methods development",
+        "count": 9
+      },
+      {
+        "name": "Pharmaceutical Quality and Counterfeiting",
+        "count": 9
+      }
+    ]
+  },
   "coverage": {
-    "ojs_articles_with_doi": 0,
-    "matched_by_doi": 0,
+    "ojs_articles_with_doi": 139,
+    "matched_by_doi": 139,
     "unmatched_dois": 0,
-    "openalex_works": 0,
+    "openalex_works": 139,
     "openalex_works_without_ojs_match": 0
   },
   "totals": {
-    "works": 0,
-    "cited_by_count": 0
+    "works": 139,
+    "cited_by_count": 834,
+    "h_index": 16,
+    "i10_index": 32,
+    "two_year_mean_citedness": 0.78
   },
-  "counts_by_year": [],
-  "top_topics": [],
-  "top_fields": [],
-  "top_institutions": [],
-  "top_countries": [],
-  "works": [],
+  "counts_by_year": [
+    {
+      "year": 2013,
+      "works_count": 5,
+      "oa_works_count": 5,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2014,
+      "works_count": 5,
+      "oa_works_count": 5,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2015,
+      "works_count": 4,
+      "oa_works_count": 4,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2016,
+      "works_count": 24,
+      "oa_works_count": 24,
+      "cited_by_count": 18
+    },
+    {
+      "year": 2017,
+      "works_count": 15,
+      "oa_works_count": 15,
+      "cited_by_count": 25
+    },
+    {
+      "year": 2018,
+      "works_count": 11,
+      "oa_works_count": 11,
+      "cited_by_count": 45
+    },
+    {
+      "year": 2019,
+      "works_count": 12,
+      "oa_works_count": 12,
+      "cited_by_count": 41
+    },
+    {
+      "year": 2020,
+      "works_count": 7,
+      "oa_works_count": 7,
+      "cited_by_count": 48
+    },
+    {
+      "year": 2021,
+      "works_count": 18,
+      "oa_works_count": 18,
+      "cited_by_count": 73
+    },
+    {
+      "year": 2022,
+      "works_count": 8,
+      "oa_works_count": 8,
+      "cited_by_count": 73
+    },
+    {
+      "year": 2023,
+      "works_count": 13,
+      "oa_works_count": 13,
+      "cited_by_count": 116
+    },
+    {
+      "year": 2024,
+      "works_count": 5,
+      "oa_works_count": 5,
+      "cited_by_count": 130
+    },
+    {
+      "year": 2025,
+      "works_count": 7,
+      "oa_works_count": 7,
+      "cited_by_count": 135
+    },
+    {
+      "year": 2026,
+      "works_count": 5,
+      "oa_works_count": 5,
+      "cited_by_count": 121
+    }
+  ],
+  "top_topics": [
+    {
+      "name": "Genetically Modified Organisms Research",
+      "count": 20
+    },
+    {
+      "name": "Healthcare Regulation",
+      "count": 19
+    },
+    {
+      "name": "Regulation and Compliance Studies",
+      "count": 11
+    },
+    {
+      "name": "Agricultural safety and regulations",
+      "count": 8
+    },
+    {
+      "name": "Pesticide Residue Analysis and Safety",
+      "count": 8
+    },
+    {
+      "name": "Food Safety and Hygiene",
+      "count": 7
+    },
+    {
+      "name": "Pharmaceutical Economics and Policy",
+      "count": 6
+    },
+    {
+      "name": "Mycotoxins in Agriculture and Food",
+      "count": 5
+    },
+    {
+      "name": "Scientific Measurement and Uncertainty Evaluation",
+      "count": 5
+    },
+    {
+      "name": "Pharmaceutical Quality and Counterfeiting",
+      "count": 4
+    }
+  ],
+  "top_fields": [
+    {
+      "name": "Agricultural and Biological Sciences",
+      "count": 55
+    },
+    {
+      "name": "Medicine",
+      "count": 30
+    },
+    {
+      "name": "Social Sciences",
+      "count": 13
+    },
+    {
+      "name": "Chemistry",
+      "count": 9
+    },
+    {
+      "name": "Physics and Astronomy",
+      "count": 8
+    },
+    {
+      "name": "Pharmacology, Toxicology and Pharmaceutics",
+      "count": 6
+    },
+    {
+      "name": "Economics, Econometrics and Finance",
+      "count": 6
+    },
+    {
+      "name": "Veterinary",
+      "count": 3
+    },
+    {
+      "name": "Biochemistry, Genetics and Molecular Biology",
+      "count": 3
+    },
+    {
+      "name": "Environmental Science",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "name": "United States Food and Drug Administration",
+      "count": 24
+    },
+    {
+      "name": "Texas A&M University System",
+      "count": 14
+    },
+    {
+      "name": "Corteva (United States)",
+      "count": 14
+    },
+    {
+      "name": "Texas A&M University",
+      "count": 13
+    },
+    {
+      "name": "Syngenta (United States)",
+      "count": 12
+    },
+    {
+      "name": "BASF (United States)",
+      "count": 10
+    },
+    {
+      "name": "Keio University",
+      "count": 4
+    },
+    {
+      "name": "San Francisco State University",
+      "count": 4
+    },
+    {
+      "name": "Pennsylvania State University",
+      "count": 3
+    },
+    {
+      "name": "University of Missouri–St. Louis",
+      "count": 3
+    }
+  ],
+  "top_countries": [
+    {
+      "name": "US",
+      "count": 88
+    },
+    {
+      "name": "JP",
+      "count": 11
+    },
+    {
+      "name": "DE",
+      "count": 4
+    },
+    {
+      "name": "FR",
+      "count": 3
+    },
+    {
+      "name": "IN",
+      "count": 3
+    },
+    {
+      "name": "GB",
+      "count": 3
+    },
+    {
+      "name": "AR",
+      "count": 2
+    },
+    {
+      "name": "AU",
+      "count": 2
+    },
+    {
+      "name": "NG",
+      "count": 2
+    },
+    {
+      "name": "BR",
+      "count": 2
+    }
+  ],
+  "works": [
+    {
+      "openalex_id": "W2567192639",
+      "doi": "10.21423/jrs-v04n01p021",
+      "ojs_id": 32,
+      "title": "Heavy Metal Contamination of Animal Feed in Texas",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 64,
+      "oa_status": "diamond",
+      "primary_topic": "Animal Nutrition and Health",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3120902101",
+      "doi": "10.21423/jrs-v07marchand",
+      "ojs_id": 111,
+      "title": "Evolution of Directive (EC) No 128/2009 of the European Parliament and of the Council Establishing a Framework for Community Action to Achieve the Sustainable Use of Pesticides",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 40,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2760748041",
+      "doi": "10.21423/jrs-v05n02p001",
+      "ojs_id": 68,
+      "title": "Development and Independent Laboratory Validation of an Analytical Method for the Direct Determination of Glyphosate, Glufosinate, and Aminomethylphosphonic Acid in Honey by Liquid Chromatography/Tandem Mass Spectrometry",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 35,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3128550445",
+      "doi": "10.21423/jrs-v09i1brune",
+      "ojs_id": 123,
+      "title": "Core and Supplementary Studies to Assess the Safety of Genetically Modified (GM) Plants Used for Food and Feed",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 27,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3122674033",
+      "doi": "10.21423/jrs-v09i1waters",
+      "ojs_id": 118,
+      "title": "Recommendations for Science-Based Safety Assessment of Genetically Modified (GM) Plants for Food and Feed Uses",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 26,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2339686585",
+      "doi": "10.21423/jrs.regsci.3119",
+      "ojs_id": 19,
+      "title": "Analysis of Pesticides in Olive Oil Using a Modified QuEChERS Method with LC-MS/MS and GC-MS/MS",
+      "year": 2015,
+      "type": "article",
+      "cited_by_count": 25,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2434140856",
+      "doi": "10.21423/jrs-v03n02p020",
+      "ojs_id": 15,
+      "title": "Direct Determination of Glyphosate, Glufosinate, and AMPA in milk by Liquid chromatography/tandem mass spectrometry",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 25,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3204369351",
+      "doi": "10.21423/jrs-v09i2moore",
+      "ojs_id": 143,
+      "title": "How Protective to the Environment is the Pesticide Risk Assessment and Registration Process in the United States?",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 24,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2337123595",
+      "doi": "10.21423/jrs-v03n02p001",
+      "ojs_id": 23,
+      "title": "Quantitative and Qualitative Analysis of Mitragynine in Kratom (Mitragyna Speciosa) by GC-MS, LC-MS/MS and UPLC-PDA",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 24,
+      "oa_status": "diamond",
+      "primary_topic": "Alkaloids: synthesis and pharmacology",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3131917935",
+      "doi": "10.21423/jrs-v09i1anderson",
+      "ojs_id": 119,
+      "title": "Streamlining Data Requirements for the Environmental Risk Assessment of Genetically Modified (GM) Crops for Cultivation Approvals",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 23,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2942764453",
+      "doi": "10.21423/jrs-v07robin",
+      "ojs_id": 95,
+      "title": "Evolution of Regulation (EU) No 540/2011 since its entry into force",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 22,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2283723387",
+      "doi": "10.21423/jrs.regsci.115",
+      "ojs_id": 5,
+      "title": "Application of Raman spectroscopy for qualitative and quantitative detection of fumonisins in ground maize samples",
+      "year": 2013,
+      "type": "article",
+      "cited_by_count": 21,
+      "oa_status": "diamond",
+      "primary_topic": "Spectroscopy and Chemometric Analyses",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3124217295",
+      "doi": "10.21423/jrs-v09i1lema",
+      "ojs_id": 136,
+      "title": "Regulatory Assessment of Off-Target Changes and Spurious DNA Insertions in Gene-Edited Organisms for Agri-Food Use",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 20,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3133396157",
+      "doi": "10.21423/jrs-v09i1bachman",
+      "ojs_id": 121,
+      "title": "Data Transportability for Studies Performed to Support an Environmental Risk Assessment for Genetically Modified (GM) Crops",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 17,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2944889158",
+      "doi": "10.21423/jrs-v07fiene",
+      "ojs_id": 108,
+      "title": "A Treatise on Regulatory Compliance",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 16,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2612170912",
+      "doi": "10.21423/jrs-v05n01p001",
+      "ojs_id": 59,
+      "title": "Determination of Paraquat and Diquat in Potato by Liquid Chromatography/Tandem Mass Spectrometer",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 16,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365128839",
+      "doi": "10.21423/jrs-v10i1ishida",
+      "ojs_id": 149,
+      "title": "Regulatory policies for heavy metals in spices – a New York approach",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 16,
+      "oa_status": "diamond",
+      "primary_topic": "Heavy Metal Exposure and Toxicity",
+      "field": "Environmental Science",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2588670814",
+      "doi": "10.21423/jrs-v04n01p001",
+      "ojs_id": 21,
+      "title": "A Comprehensive Analysis of Factors That Contribute to Conditional Approval and All-Case Surveillance Designations That Subsequently Lead to Shortening of Review Times in Japan",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Economics and Policy",
+      "field": "Economics, Econometrics and Finance",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2584275606",
+      "doi": "10.21423/jrs.regsci.117",
+      "ojs_id": 7,
+      "title": "Aflatoxin risk management in Texas: test kit approval for maize",
+      "year": 2013,
+      "type": "article",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Mycotoxins in Agriculture and Food",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2474439749",
+      "doi": "10.21423/jrs.regsci.2113",
+      "ojs_id": 13,
+      "title": "Detection and Isolation of Salmonella spp. in Animal Feeds from 2007-2011",
+      "year": 2014,
+      "type": "article",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Salmonella and Campylobacter epidemiology",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2551388971",
+      "doi": "10.21423/jrs-v04n02p009",
+      "ojs_id": 30,
+      "title": "Direct Determination of 2,4-dichlorophenoxyacetic acid in Soybean and Corn by Liquid chromatography/tandem mass spectrometry",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2516861890",
+      "doi": "10.21423/jrs-v04n03p007",
+      "ojs_id": 42,
+      "title": "Emerging Growth of Orphan Drugs for Neurological Diseases in Japan: Potential Benefits for Both Patients and Pharmaceutical Companies",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Economics and Policy",
+      "field": "Economics, Econometrics and Finance",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3127534014",
+      "doi": "10.21423/jrs-v09i1roper",
+      "ojs_id": 138,
+      "title": "Toxicological Assessment of Newly Expressed Proteins (NEPs) in Genetically Modified (GM) Plants",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 13,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2565686679",
+      "doi": "10.21423/jrs.regsci.2112",
+      "ojs_id": 12,
+      "title": "Aflatoxin Sampling and Testing Proficiency in the Texas Grain Industry",
+      "year": 2014,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Mycotoxins in Agriculture and Food",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2758542492",
+      "doi": "10.21423/jrs-v05n02p015",
+      "ojs_id": 54,
+      "title": "Chemical Characterization of Cocoplum (Chrysobalanus icaco, L) Seed Oil and Seeds",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Edible Oils Quality and Analysis",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4388688845",
+      "doi": "10.21423/jrs.regsci.111252",
+      "ojs_id": 252,
+      "title": "Enabling Pharmaceutical Traceability in The Nigerian Supply Chain using GS1 Global Standards: Lean Traceability Including In-Country Serialization of COVID-19 Vaccines",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Quality and Counterfeiting",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2796609661",
+      "doi": "10.21423/jrs-v06n01p001",
+      "ojs_id": 82,
+      "title": "Evaluation of Whole Genome Sequencing and an Insertion Site Characterization Method for Molecular Characterization of GM Maize",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2761012049",
+      "doi": "10.21423/jrs-v05n01p050",
+      "ojs_id": 64,
+      "title": "Innovation in Regulatory Science: Metrics for Evaluation of Regulatory Science Claims Based on Best Available Regulatory Science",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4364377560",
+      "doi": "10.21423/jrs.regsci.102257",
+      "ojs_id": 257,
+      "title": "Portable Spectroscopy for Food Safety and Adulteration Screening",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 12,
+      "oa_status": "diamond",
+      "primary_topic": "Spectroscopy and Chemometric Analyses",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2966834239",
+      "doi": "10.21423/jrs-v07palmer",
+      "ojs_id": 106,
+      "title": "Best Practices for the Use of Portable X-Ray Fluorescence Analyzers to Screen for Toxic Elements in FDA-Regulated Products",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 11,
+      "oa_status": "diamond",
+      "primary_topic": "X-ray Spectroscopy and Fluorescence Analysis",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3129354876",
+      "doi": "10.21423/jrs-v09i1mcclain",
+      "ojs_id": 139,
+      "title": "Allergy Risk Assessment for Newly Expressed Proteins (NEPs) in Genetically Modified (GM) Plants",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 10,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365130490",
+      "doi": "10.21423/jrs-v10i2kern",
+      "ojs_id": 228,
+      "title": "Rapid-field-deployable DART-MS screening technique for 87 opioids and drugs of abuse, including fentanyl and fentanyl analogs",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 10,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Toxicology and Drug Analysis",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3128343819",
+      "doi": "10.21423/jrs-v09i1goodwin",
+      "ojs_id": 120,
+      "title": "Stacked Trait Products Are As Safe As Non-Genetically Modified (GM) Products Developed By Conventional Breeding Practices",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365131885",
+      "doi": "10.21423/jrs-v10a247",
+      "ojs_id": 247,
+      "title": "United States Biostimulant Industry Recommendations to Assess the Efficacy, Composition, and Safety of Plant Biostimulant Products",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 9,
+      "oa_status": "diamond",
+      "primary_topic": "Plant Growth Enhancement Techniques",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2510054345",
+      "doi": "10.21423/jrs-v04n03p001",
+      "ojs_id": 33,
+      "title": "Consistency of Label Claims of Internet-Purchased Hemp Oil and Cannabis Products as Determined using IMS and LC-MS : A Marketplace Survey",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Forensic Toxicology and Drug Analysis",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3040465471",
+      "doi": "10.21423/jrs-v07post",
+      "ojs_id": 113,
+      "title": "Risk Assessment of Copper and Molybdenum and Other Minerals in Feed Ingredients and Finished Feeds",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Animal Nutrition and Health",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3191359226",
+      "doi": "10.21423/jrs-v09i2dureja",
+      "ojs_id": 145,
+      "title": "SAHPRA - Relevance of the New South African Health Products Regulatory Authority and Opportunities Ahead",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 8,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3106642100",
+      "doi": "10.21423/jrs-v08shoyo",
+      "ojs_id": 135,
+      "title": "Japanese Pharmaceutical Industry: Recent Perspectives and Areas for Further Research",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Economics and Policy",
+      "field": "Economics, Econometrics and Finance",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3081266863",
+      "doi": "10.21423/jrs-v08moghissi",
+      "ojs_id": 128,
+      "title": "Regulatory Science Education: The Need for Generalization",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 7,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3126848384",
+      "doi": "10.21423/jrs-v09i1wang",
+      "ojs_id": 141,
+      "title": "Can Mass Spectrometry Analysis of In Vitro Digestion Products Improve the Assessment of Allergenic Potential of a Newly Expressed Protein?",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365128923",
+      "doi": "10.21423/jrs.regsci.111249",
+      "ojs_id": 249,
+      "title": "How Protective is the Pesticide Risk Assessment and Registration Process to Humans in the United States?",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2587683162",
+      "doi": "10.21423/jrs.regsci.119",
+      "ojs_id": 9,
+      "title": "Reevaluation of the Embryonic Stem Cell Test",
+      "year": 2013,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Animal testing and alternatives",
+      "field": "Veterinary",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365129208",
+      "doi": "10.21423/jrs-v10a239",
+      "ojs_id": 239,
+      "title": "Regulatory Compliance Monitoring Paradigms and the Relationship of Regulatory Compliance/Licensing with Program Quality: A Policy Commentary",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 6,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365130415",
+      "doi": "10.21423/jrs-v10i1hagenimana",
+      "ojs_id": 224,
+      "title": "Food safety priority, a critical gap and a window for effective food, nutrition security and sustainable development in Rwanda: A contextual analysis",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2758302518",
+      "doi": "10.21423/jrs-v05n02p045",
+      "ojs_id": 71,
+      "title": "Histopathology Evaluation and Peer Review for Nonclinical Studies: Raw Data Compliance to GLP Quality Systems",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Animal testing and alternatives",
+      "field": "Veterinary",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4364856004",
+      "doi": "10.21423/jrs.regsci.111264",
+      "ojs_id": 264,
+      "title": "Regulatory Compliance and Quality Programs: Constraints and Opportunities for Integration",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Quality and Management Systems",
+      "field": "Business, Management and Accounting",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3173191299",
+      "doi": "10.21423/jrs-v09i2ludlow",
+      "ojs_id": 150,
+      "title": "Socio-Economic Considerations and Potential Implications for Gene-Edited Crops",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 5,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2307497496",
+      "doi": "10.21423/jrs.regsci.2111",
+      "ojs_id": 11,
+      "title": "Building an Integrated Laboratory System to Advance the Safety of Food and Animal Feed",
+      "year": 2014,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2938572392",
+      "doi": "10.21423/jrs-v07shibata",
+      "ojs_id": 105,
+      "title": "Can Rare Cancer Drugs Expect Sales in Japan?: A Prescription Pattern Analysis of Drugs for Chronic Myelogenous Leukemia and Neuroendocrine Tumor",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Economics and Policy",
+      "field": "Economics, Econometrics and Finance",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3129980341",
+      "doi": "10.21423/jrs-v09i2vrdoljak",
+      "ojs_id": 122,
+      "title": "Comparison of XRF, TXRF, and ICP-MS Methods for Determination of Mercury in Face Creams",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "X-ray Spectroscopy and Fluorescence Analysis",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2462755853",
+      "doi": "10.21423/jrs-v04n01p010",
+      "ojs_id": 20,
+      "title": "Enterobacteriaceae complicate the recovery of Listeria monocytogenes from food product enrichments using buffered Listeria enrichment broth",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Listeria monocytogenes in Food Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2899559457",
+      "doi": "10.21423/jrs-v06n02p035",
+      "ojs_id": 91,
+      "title": "Evolution of Medicines Regulatory System in Bhutan: History, Status and Challenges",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2761400648",
+      "doi": "10.21423/jrs-v05n02p056",
+      "ojs_id": 70,
+      "title": "Histopathology Peer Review for Nonclinical Studies -- GLP Processes and Conditions",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Animal testing and alternatives",
+      "field": "Veterinary",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365131423",
+      "doi": "10.21423/jrs-v10i1beninger",
+      "ojs_id": 193,
+      "title": "Measure of Value: FDA in the Age of COVID",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3089044790",
+      "doi": "10.21423/jrs-v08lee",
+      "ojs_id": 124,
+      "title": "Sensitive SERS Characterization and Analysis of Chlorpyrifos and Aldicarb Residues in Animal Feed using Gold Nanoparticles",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Gold and Silver Nanoparticles Synthesis and Applications",
+      "field": "Materials Science",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4405089200",
+      "doi": "10.21423/jrs.regsci.121279",
+      "ojs_id": 279,
+      "title": "The regulatory obstacles to bio control agents from Directive (EC) No 128/2009",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2587716042",
+      "doi": "10.21423/jrs.regsci.118",
+      "ojs_id": 8,
+      "title": "Variance structure of aflatoxin contaminated maize in commercial grain elevators and transporters",
+      "year": 2013,
+      "type": "article",
+      "cited_by_count": 4,
+      "oa_status": "diamond",
+      "primary_topic": "Mycotoxins in Agriculture and Food",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365129156",
+      "doi": "10.21423/jrs-v10i1herrman",
+      "ojs_id": 213,
+      "title": "Analytical Uncertainty in Animal Feed Laboratories: A Current Evaluation of AAFCO Proficiency Testing Data for Select Analytes",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Scientific Measurement and Uncertainty Evaluation",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2955137723",
+      "doi": "10.21423/jrs-v07brink",
+      "ojs_id": 102,
+      "title": "Comparison of Southern-by-Sequencing (SbSTM) technology and Southern Blot Analysis for Molecular Characterization of Genetically Modified Crops",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4403204333",
+      "doi": "10.21423/jrs.regsci.121291",
+      "ojs_id": 291,
+      "title": "Considerations for safety assessment of intractable proteins expressed in genetically modified crops",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2412497183",
+      "doi": "10.21423/jrs-v03n02p027",
+      "ojs_id": 24,
+      "title": "Development and Single-Lab Validation of an UHPLC-APCI-MS/MS Method for Vitamin K1 in Infant Formulas and Other Nutritional Formulas",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Analytical Methods in Pharmaceuticals",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3081516049",
+      "doi": "10.21423/jrs-v08mathesius",
+      "ojs_id": 110,
+      "title": "Recommendations for Assessing Human Dietary Exposure to Newly Expressed Proteins in Genetically Modified Crops",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2601066457",
+      "doi": "10.21423/jrs-v04n04p021",
+      "ojs_id": 57,
+      "title": "Regulatory Science as a means to respond to EU healthcare challenges and global market needs",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4414879413",
+      "doi": "10.21423/jrs.regsci.131305",
+      "ojs_id": 305,
+      "title": "Regulatory and Global Challenges in the Approval, Accessibility, and Monitoring of mRNA Vaccines Post COVID-19: A Review",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmacovigilance and Adverse Drug Reactions",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4364856007",
+      "doi": "10.21423/jrs-v10a261",
+      "ojs_id": 261,
+      "title": "The American Spice Trade Association’s response to New York State’s new regulatory policies for heavy metals in spices",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 3,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3092999822",
+      "doi": "10.21423/jrs-v08stevens",
+      "ojs_id": 126,
+      "title": "A Mixed Method Program Evaluation of Annual Inspections Conducted in Childcare Programs in Washington State",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2899788893",
+      "doi": "10.21423/jrs-v06n02p001",
+      "ojs_id": 89,
+      "title": "A Simple Procedure for Determination of Aminocyclopyrachlor and Aminopyralid in Soil, Corn Meal, and Soy Meal using Liquid Chromatography/Tandem Mass Spectrometry",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2612594197",
+      "doi": "10.21423/jrs-v05n01p021",
+      "ojs_id": 38,
+      "title": "A Systematic Procedure for Screening Counterfeit Pharmaceutical Tablet Coatings and Cores Utilizing Infrared Spectroscopy",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Quality and Counterfeiting",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2565427802",
+      "doi": "10.21423/jrs-v04n04p001",
+      "ojs_id": 52,
+      "title": "Comparison of Regulations for the Development of Oncolytic Virus Therapy in the United States, the European Union, and Japan.",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Virus-based gene therapy research",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2414503745",
+      "doi": "10.21423/jrs.regsci.3118",
+      "ojs_id": 18,
+      "title": "Isolation and Identification of Nontuberculous Mycobacteria Associated with Tattoo-related Outbreaks",
+      "year": 2015,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Mycobacterium research and diagnosis",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2794828222",
+      "doi": "10.21423/jrs-v06n01p015",
+      "ojs_id": 80,
+      "title": "Knowledge and Perceptions of FDA Tobacco Regulation among U.S. Adults in 2015",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Smoking Behavior and Cessation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2345635325",
+      "doi": "10.21423/jrs-v03n02p015",
+      "ojs_id": 25,
+      "title": "Method Validation for the Analysis of Multiple Weight Loss Drugs in Dietary Supplement Materials by LC-MS/MS",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Analytical Methods in Pharmaceuticals",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2554285184",
+      "doi": "10.21423/jrs-v04n02p019",
+      "ojs_id": 47,
+      "title": "Producing Quality Laboratory Data: A Systems Approach",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Clinical Laboratory Practices and Quality Control",
+      "field": "Health Professions",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3200236612",
+      "doi": "10.21423/jrs-v09i2goodwin",
+      "ojs_id": 142,
+      "title": "Recommendations for Maximum Incorporation Rates of Whole Food in 90-Day Rat Feeding Studies",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2564481731",
+      "doi": "10.21423/jrs-v04n04p018",
+      "ojs_id": 51,
+      "title": "Regulation of Pharmaceuticals in Developing Nations: A Case from Nepal",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2759770478",
+      "doi": "10.21423/jrs-v05n02pi",
+      "ojs_id": 79,
+      "title": "Regulatory Science and Regulatory Affairs",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4388688896",
+      "doi": "10.21423/jrs.regsci.111272",
+      "ojs_id": 272,
+      "title": "Regulatory Science: The Maturation of an Evolving Scientific Discipline",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365128645",
+      "doi": "10.21423/jrs-v10a192",
+      "ojs_id": 192,
+      "title": "Repercussions of politicized regulation exemplified by compulsory new TC1507-maize 90-day rat feeding study",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2758749262",
+      "doi": "10.21423/jrs-v05n02p029",
+      "ojs_id": 67,
+      "title": "Selective Safety Data Collection in Clinical Studies of Oncology Drugs for Marketing Approval in the United States",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmacovigilance and Adverse Drug Reactions",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2948854635",
+      "doi": "10.21423/jrs-v07fischer",
+      "ojs_id": 74,
+      "title": "Variance Structure of Aflatoxin Contaminated Maize In Incoming Trucks at Commercial Mills in Kenya",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 2,
+      "oa_status": "diamond",
+      "primary_topic": "Mycotoxins in Agriculture and Food",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4364859599",
+      "doi": "10.21423/jrs.regsci.116",
+      "ojs_id": 6,
+      "title": "A new journal for the emerging field of Regulatory Science",
+      "year": 2013,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Publishing and Scholarly Communication",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2900056933",
+      "doi": "10.21423/jrs-v06n02p018",
+      "ojs_id": 100,
+      "title": "Analysis of South Asian Free Trade Agreement: Focus on Food Safety",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392243040",
+      "doi": "10.21423/jrs.regsci.121269",
+      "ojs_id": 269,
+      "title": "Analysis of unintended open reading frame ORF-130 expression in maize event MZIR098 by LC-MS as part of the allergenicity risk assessment of genetically modified crops",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4404156154",
+      "doi": "10.21423/jrs.regsci.121293",
+      "ojs_id": 293,
+      "title": "Assessing Error upon Sampling Bagged Animal Feed",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4388688912",
+      "doi": "10.21423/jrs.regsci.111186",
+      "ojs_id": 186,
+      "title": "Biomass degradation after harvest of genetically modified products compared to conventional counterparts",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2583482172",
+      "doi": "10.21423/jrs-v04n04p029",
+      "ojs_id": 55,
+      "title": "Characterization of Nutrients in the Leaves and Fruits of Embaúba (Cecropia Pachystachya) Trécul",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Food Nutrient Composition and Product Development",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2338394564",
+      "doi": "10.21423/jrs.regsci.3116",
+      "ojs_id": 16,
+      "title": "Critical Role of Reliable Measurement in Regulatory Science",
+      "year": 2015,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Scientific Measurement and Uncertainty Evaluation",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2616299797",
+      "doi": "10.21423/jrs-v05n01p035",
+      "ojs_id": 62,
+      "title": "Effective Use of Foreign Clinical Data in Approvals for Medical Devices in Japan",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2764079989",
+      "doi": "10.21423/jrs-v05n02p010",
+      "ojs_id": 73,
+      "title": "Establishing Laboratory Analysis Procedure for EPA FIFRA Enforcement Samples to Meet the ISO/IEC 17025:2005 Requirements using Flexible Scope Approach",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2554678984",
+      "doi": "10.21423/jrs-v04n03p014",
+      "ojs_id": 44,
+      "title": "Identification of Unknown Compound in Apocynum cannabinum by High Resolution Mass Spectrometry (HRMS) and 600 MHz NMR",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Mass Spectrometry Techniques and Applications",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2472575598",
+      "doi": "10.21423/jrs.regsci.2114",
+      "ojs_id": 14,
+      "title": "Manual of Good Practices for Food or Feed Recalls",
+      "year": 2014,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365131840",
+      "doi": "10.21423/jrs-v09i2kamaraba",
+      "ojs_id": 217,
+      "title": "Mitigating Aflatoxin in Rwanda",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Mycotoxins in Agriculture and Food",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2918979060",
+      "doi": "10.21423/jrs-v07p001",
+      "ojs_id": 99,
+      "title": "Multi-laboratory evaluation of staphylococcal enterotoxin detection by the RIDASCREEN® SE A, B, C, D, E ELISA kit",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Antimicrobial Resistance in Staphylococcus",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3110230737",
+      "doi": "10.21423/jrs-v08singh",
+      "ojs_id": 137,
+      "title": "New Substances Notification Regulations (Organisms) (NSNR(O)): Microbial Characterization and Key Elements for Importation to Canada",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural safety and regulations",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3107069451",
+      "doi": "10.21423/jrs-v08nagasawa",
+      "ojs_id": 127,
+      "title": "Potential Impact of Accelerated Approval on the Drug Lags for Anticancer Drugs Between the United States and Japan",
+      "year": 2020,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Economics and Policy",
+      "field": "Economics, Econometrics and Finance",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4378194327",
+      "doi": "10.21423/jrs.regsci.111266",
+      "ojs_id": 266,
+      "title": "Putting It in Writing: Purpose and Best Practices of Letter-to-File for Medical Devices",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2756371171",
+      "doi": "10.21423/jrs-v05n01p029",
+      "ojs_id": 40,
+      "title": "Reduction of False Positives in the Chili Candy Analysis Method for Filth Using a Newly Developed Correction Factor",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2580508161",
+      "doi": "10.21423/jrs-v04n01pi",
+      "ojs_id": 34,
+      "title": "Surveillance Approaches for Regulatory Science",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2586842661",
+      "doi": "10.21423/jrs-v04n02p001",
+      "ojs_id": 43,
+      "title": "Taking and Testing GOODSamples: A Systematic Approach for Representative Sampling from Field to Test Portion",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Scientific Measurement and Uncertainty Evaluation",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2336111761",
+      "doi": "10.21423/jrs.regsci.3117",
+      "ojs_id": 17,
+      "title": "The Establishment of Performance Verification Procedures for Fourier Transform Infrared Spectrometers",
+      "year": 2015,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Scientific Measurement and Uncertainty Evaluation",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2801510606",
+      "doi": "10.21423/jrs-v06n01pv",
+      "ojs_id": 83,
+      "title": "The Pathology Community's Interpretation of Settiagounder’s Proposals on GLP Process as Applied to Pathology Peer Review",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3187295567",
+      "doi": "10.21423/jrs-v09i2rod",
+      "ojs_id": 151,
+      "title": "Utility of Weight-of-Evidence Components in Risk Assessment: Example of Digestion Results in the Allergenicity Assessment of Newly Expressed Proteins in Genetically Engineered Crops",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4400610214",
+      "doi": "10.21423/jrs.regsci.121283",
+      "ojs_id": 283,
+      "title": "A Review of COVID-19 Vaccine Adverse Event Following Immunization Case Reports by four CARICOM Countries to VigiBase",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmacovigilance and Adverse Drug Reactions",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7204467975",
+      "doi": "10.21423/jrs.regsci.141315",
+      "ojs_id": 315,
+      "title": "A Review on Software as Medical Devices (SaMD) as per USFDA",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3121906642",
+      "doi": "10.21423/jrs-v09i1molins",
+      "ojs_id": 147,
+      "title": "A Special Issue of the Journal of Regulatory Science on Genetically Modified Organisms",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Genetically Modified Organisms Research",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365129815",
+      "doi": "10.21423/jrs-v10a216",
+      "ojs_id": 216,
+      "title": "A national probabilistic characterization of local crop proximity and density for refining US screening level exposure estimates of pesticides in surface water arising from agricultural use",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide and Herbicide Environmental Studies",
+      "field": "Environmental Science",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2993579411",
+      "doi": "10.21423/jrs-v07hannel",
+      "ojs_id": 109,
+      "title": "An Approach for Predicting Mainstream Cigarette Smoke Harmful and Potentially Harmful Constituent (HPHC) Yields",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Smoking Behavior and Cessation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4411916249",
+      "doi": "10.21423/jrs.regsci.131301",
+      "ojs_id": 301,
+      "title": "An Approach of an Approval Strategy for a Regulatory-Driven Design of a Drug-Patch Combination Product according to the Current European Regulations",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7125971204",
+      "doi": "10.21423/jrs.regsci.141319",
+      "ojs_id": 319,
+      "title": "Analysing Governance of Government Regulations across Sectors and Risk of Compliance Fatigue on National Economic Security",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2613995118",
+      "doi": "10.21423/jrs-v05n01pi",
+      "ojs_id": 69,
+      "title": "Autheniticity, Adulteration, and Counterfeit in Food, Drugs, and Dietary Supplements",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Identification and Quantification in Food",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7225730134",
+      "doi": "10.21423/jrs.regsci.141350",
+      "ojs_id": 350,
+      "title": "Case Studies in the Molecular Characterization of Genome-Edited Soybean and Tomato",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "CRISPR and Genetic Engineering",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2964329602",
+      "doi": "10.21423/jrs-v07delvecchio",
+      "ojs_id": 103,
+      "title": "Challenges in the Development of drugs for Systemic Lupus Erythematosus: A Regulatory Perspective",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Systemic Lupus Erythematosus Research",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2612802742",
+      "doi": "10.21423/jrs-v05n01p009",
+      "ojs_id": 36,
+      "title": "Determination of Multiclass Harmful Residues in Shellfish Using LC-MS",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Pesticide Residue Analysis and Safety",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2761740421",
+      "doi": "10.21423/jrs-v05n02p036",
+      "ojs_id": 72,
+      "title": "Elimination of Sodium Chloride Interference on Heavy Metal Analysis in High-Salt Food",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Analytical chemistry methods development",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2904078408",
+      "doi": "10.21423/jrs-v06n02p008",
+      "ojs_id": 84,
+      "title": "Fertilizer Mixer Performance Evaluation using Chloride Titration",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Agricultural Engineering and Mechanization",
+      "field": "Engineering",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392244527",
+      "doi": "10.21423/jrs.regsci.121274",
+      "ojs_id": 274,
+      "title": "Food and Drug Administration Oversight: Origins and Contribution to the National Covid Response",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3191289667",
+      "doi": "10.21423/jrs-v09i2edwards",
+      "ojs_id": 153,
+      "title": "Has COVID-19 changed the future of pharmaceutical regulation?",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7125822171",
+      "doi": "10.21423/jrs.regsci.141316",
+      "ojs_id": 316,
+      "title": "Impact of MDR 2017/745 on the use of intra-ocular lenses for cataract surgery",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365129548",
+      "doi": "10.21423/jrs-v10i2palmer",
+      "ojs_id": 235,
+      "title": "Introduction to a Special Issue on Regulatory Applications of Portable Tools and Methods to Monitor Toxic Substances in Consumer Products",
+      "year": 2022,
+      "type": "editorial",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Spectroscopy and Chemometric Analyses",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2900007840",
+      "doi": "10.21423/jrs-v06n02p024",
+      "ojs_id": 93,
+      "title": "Is the total review time of new medical devices related to the size of the company?: Medical devices development and its related factors in Japan",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2556122092",
+      "doi": "10.21423/jrs-v04n02pi",
+      "ojs_id": 48,
+      "title": "Pathways for Product Quality and Safety",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Scientific Measurement and Uncertainty Evaluation",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4408914939",
+      "doi": "10.21423/jrs.regsci.131302",
+      "ojs_id": 302,
+      "title": "Proposed Contents of a Real-World Data Quality and Relevance Package for Regulatory Submissions",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Economics and Policy",
+      "field": "Economics, Econometrics and Finance",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2553503288",
+      "doi": "10.21423/jrs-v04n02p022",
+      "ojs_id": 41,
+      "title": "Rapid Procedure for the Testing of Nonnutritive Objects Found in Various Confectionary Products, Posing as a Possible Choking Hazard",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Foreign Body Medical Cases",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4365129677",
+      "doi": "10.21423/jrs-v10a233",
+      "ojs_id": 233,
+      "title": "Rapid, field-deployable method for determination of seafood decomposition by compact mass spectrometry",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Meat and Animal Product Quality",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4392255321",
+      "doi": "10.21423/jrs.regsci.111273",
+      "ojs_id": 273,
+      "title": "Regulatory Impact Analysis for the Risk Based Lot Release Policy for Biological Products in Egypt",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2994133483",
+      "doi": "10.21423/jrs-v07moghissi",
+      "ojs_id": 112,
+      "title": "Regulatory Science Transparency: Assessment Of Environmental Protection Agency’s Proposed Rule on Strengthening Transparency in Regulatory Science",
+      "year": 2019,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2565062990",
+      "doi": "10.21423/jrs-v04n04pi",
+      "ojs_id": 61,
+      "title": "Regulatory Science and Practices",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2562124021",
+      "doi": "10.21423/jrs-v04n04p010",
+      "ojs_id": 45,
+      "title": "Regulatory Science: Mathematical vs. Statistical Models",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Regulation and Compliance Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4413376615",
+      "doi": "10.21423/jrs.regsci.131307",
+      "ojs_id": 307,
+      "title": "Regulatory Stringency and Impacts on Equity and Innovation in Medical Devices: Insights from the EU MDR 2017 and Considerations for the FDA",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2795303871",
+      "doi": "10.21423/jrs-v06n01pxii",
+      "ojs_id": 85,
+      "title": "Reply to “Letter to the Editor: The Pathology Community's Interpretation of Settiagounder’s Proposals on GLP Process as Applied to Pathology Peer Review”",
+      "year": 2018,
+      "type": "letter",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4417220460",
+      "doi": "10.21423/jrs.regsci.131313",
+      "ojs_id": 313,
+      "title": "Risk Assessment and Regulatory Response to Systematic Pharmaceutical Quality Failures: Lessons from Argentina's Contaminated Fentanyl and Dexamethasone Crisis",
+      "year": 2025,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Quality and Counterfeiting",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W3175029864",
+      "doi": "10.21423/jrs-v09i2godefroy",
+      "ojs_id": 140,
+      "title": "Setting a Structured Food and Feed Laboratory Testing Capacity in the Arab Region",
+      "year": 2021,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2474152184",
+      "doi": "10.21423/jrs.regsci.2110",
+      "ojs_id": 10,
+      "title": "Standardization and the Role of Regulatory Science",
+      "year": 2014,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Food Safety and Hygiene",
+      "field": "Agricultural and Biological Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2910194116",
+      "doi": "10.21423/jrs-v06n02pi",
+      "ojs_id": 101,
+      "title": "The Journal of Regulatory Science in Continuous Publication",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Publishing and Scholarly Communication",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2795333021",
+      "doi": "10.21423/jrs-v06n01pi",
+      "ojs_id": 86,
+      "title": "The Need to Regulate the Term “Natural” in Food Labeling",
+      "year": 2018,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Consumer Attitudes and Food Labeling",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7124593170",
+      "doi": "10.21423/jrs.regsci.141318",
+      "ojs_id": 318,
+      "title": "The Value of Regulatory Science in Human Care Licensing",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Healthcare Regulation",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2460424156",
+      "doi": "10.21423/jrs-v03n02pi",
+      "ojs_id": 26,
+      "title": "Tool Box for Product Safety: Modern Chromatography and Mass Spectrometry",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Analytical Chemistry and Chromatography",
+      "field": "Chemistry",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4364376235",
+      "doi": "10.21423/jrs.regsci.102258",
+      "ojs_id": 258,
+      "title": "Use of a Portable X-Ray Fluorescence Analyzer for Rapid and Accurate Determination of Iron in Vitamins and Supplements",
+      "year": 2023,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "X-ray Spectroscopy and Fluorescence Analysis",
+      "field": "Physics and Astronomy",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W2520244510",
+      "doi": "10.21423/jrs-v04n03pi",
+      "ojs_id": 58,
+      "title": "What is in the Product and How to Measure It?",
+      "year": 2016,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "diamond",
+      "primary_topic": "Pharmaceutical Quality and Counterfeiting",
+      "field": "Medicine",
+      "in_journal_source": true
+    }
+  ],
   "unmatched_articles": []
 }

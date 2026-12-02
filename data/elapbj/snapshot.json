@@ -4,7 +4,17 @@
   "site_url": "https://epbj-ojs-tamu.tdl.org/epbj",
   "date_start": null,
   "date_end": null,
-  "fetched_at": "2026-11-01T12:20:15Z",
+  "fetched_at": "2026-12-02T00:40:58Z",
+  "journal": {
+    "online_issn": "2473-6570",
+    "print_issn": null,
+    "issns": [
+      "2473-6570"
+    ],
+    "issn_source": "ojs",
+    "doi_prefix": "10.21423",
+    "dois_enabled": true
+  },
   "issues": [
     {
       "id": 1,
@@ -57,6 +67,1026 @@
   ],
   "submissions": [
     {
+      "id": 134,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-15 09:03:37",
+      "date_last_activity": "2026-11-15 09:03:39",
+      "last_modified": "2026-11-15 09:03:37",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/134",
+      "doi": null
+    },
+    {
+      "id": 133,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-04 01:22:51",
+      "date_last_activity": "2026-11-04 01:23:12",
+      "last_modified": "2026-11-04 01:22:51",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/133",
+      "doi": null
+    },
+    {
+      "id": 132,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-04 00:00:20",
+      "date_last_activity": "2026-11-04 00:00:32",
+      "last_modified": "2026-11-04 00:00:21",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/132",
+      "doi": null
+    },
+    {
+      "id": 129,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:50:45",
+      "date_last_activity": "2026-11-03 22:51:09",
+      "last_modified": "2026-11-03 22:50:45",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/129",
+      "doi": null
+    },
+    {
+      "id": 128,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:49:12",
+      "date_last_activity": "2026-11-03 22:50:12",
+      "last_modified": "2026-11-03 22:49:12",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/128",
+      "doi": null
+    },
+    {
+      "id": 127,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:49:07",
+      "date_last_activity": "2026-11-03 22:49:10",
+      "last_modified": "2026-11-03 22:49:07",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/127",
+      "doi": null
+    },
+    {
+      "id": 126,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:48:57",
+      "date_last_activity": "2026-11-03 22:49:05",
+      "last_modified": "2026-11-03 22:48:57",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/126",
+      "doi": null
+    },
+    {
+      "id": 125,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:48:46",
+      "date_last_activity": "2026-11-03 22:48:51",
+      "last_modified": "2026-11-03 22:48:46",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/125",
+      "doi": null
+    },
+    {
+      "id": 124,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:48:36",
+      "date_last_activity": "2026-11-03 22:48:44",
+      "last_modified": "2026-11-03 22:48:36",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/124",
+      "doi": null
+    },
+    {
+      "id": 123,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:48:21",
+      "date_last_activity": "2026-11-03 22:48:28",
+      "last_modified": "2026-11-03 22:48:21",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/123",
+      "doi": null
+    },
+    {
+      "id": 122,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:48:02",
+      "date_last_activity": "2026-11-03 22:48:18",
+      "last_modified": "2026-11-03 22:48:03",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/122",
+      "doi": null
+    },
+    {
+      "id": 121,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:47:36",
+      "date_last_activity": "2026-11-03 22:47:58",
+      "last_modified": "2026-11-03 22:47:36",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/121",
+      "doi": null
+    },
+    {
+      "id": 120,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:47:28",
+      "date_last_activity": "2026-11-03 22:47:34",
+      "last_modified": "2026-11-03 22:47:28",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/120",
+      "doi": null
+    },
+    {
+      "id": 119,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:47:03",
+      "date_last_activity": "2026-11-03 22:47:27",
+      "last_modified": "2026-11-03 22:47:03",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/119",
+      "doi": null
+    },
+    {
+      "id": 118,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:46:35",
+      "date_last_activity": "2026-11-03 22:47:00",
+      "last_modified": "2026-11-03 22:46:35",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/118",
+      "doi": null
+    },
+    {
+      "id": 117,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:46:23",
+      "date_last_activity": "2026-11-03 22:46:33",
+      "last_modified": "2026-11-03 22:46:23",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/117",
+      "doi": null
+    },
+    {
+      "id": 116,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:46:16",
+      "date_last_activity": "2026-11-03 22:46:20",
+      "last_modified": "2026-11-03 22:46:17",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/116",
+      "doi": null
+    },
+    {
+      "id": 115,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:46:07",
+      "date_last_activity": "2026-11-03 22:46:10",
+      "last_modified": "2026-11-03 22:46:07",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/115",
+      "doi": null
+    },
+    {
+      "id": 114,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:58",
+      "date_last_activity": "2026-11-03 22:46:00",
+      "last_modified": "2026-11-03 22:45:58",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/114",
+      "doi": null
+    },
+    {
+      "id": 113,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:52",
+      "date_last_activity": "2026-11-03 22:45:56",
+      "last_modified": "2026-11-03 22:45:52",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/113",
+      "doi": null
+    },
+    {
+      "id": 112,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:46",
+      "date_last_activity": "2026-11-03 22:45:49",
+      "last_modified": "2026-11-03 22:45:46",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/112",
+      "doi": null
+    },
+    {
+      "id": 111,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:41",
+      "date_last_activity": "2026-11-03 22:45:44",
+      "last_modified": "2026-11-03 22:45:41",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/111",
+      "doi": null
+    },
+    {
+      "id": 110,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:36",
+      "date_last_activity": "2026-11-03 22:45:39",
+      "last_modified": "2026-11-03 22:45:36",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/110",
+      "doi": null
+    },
+    {
+      "id": 109,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:31",
+      "date_last_activity": "2026-11-03 22:45:34",
+      "last_modified": "2026-11-03 22:45:31",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/109",
+      "doi": null
+    },
+    {
+      "id": 108,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:25",
+      "date_last_activity": "2026-11-03 22:45:29",
+      "last_modified": "2026-11-03 22:45:25",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/108",
+      "doi": null
+    },
+    {
+      "id": 107,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:14",
+      "date_last_activity": "2026-11-03 22:45:22",
+      "last_modified": "2026-11-03 22:45:14",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/107",
+      "doi": null
+    },
+    {
+      "id": 106,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:45:04",
+      "date_last_activity": "2026-11-03 22:45:09",
+      "last_modified": "2026-11-03 22:45:04",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/106",
+      "doi": null
+    },
+    {
+      "id": 105,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:44:51",
+      "date_last_activity": "2026-11-03 22:44:59",
+      "last_modified": "2026-11-03 22:44:51",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/105",
+      "doi": null
+    },
+    {
+      "id": 101,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:44:16",
+      "date_last_activity": "2026-11-03 22:44:22",
+      "last_modified": "2026-11-03 22:44:16",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/101",
+      "doi": null
+    },
+    {
+      "id": 100,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:44:09",
+      "date_last_activity": "2026-11-03 22:44:14",
+      "last_modified": "2026-11-03 22:44:09",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/100",
+      "doi": null
+    },
+    {
+      "id": 99,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:44:01",
+      "date_last_activity": "2026-11-03 22:44:07",
+      "last_modified": "2026-11-03 22:44:01",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/99",
+      "doi": null
+    },
+    {
+      "id": 98,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:43:29",
+      "date_last_activity": "2026-11-03 22:43:59",
+      "last_modified": "2026-11-03 22:43:29",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/98",
+      "doi": null
+    },
+    {
+      "id": 97,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:43:05",
+      "date_last_activity": "2026-11-03 22:43:28",
+      "last_modified": "2026-11-03 22:43:05",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/97",
+      "doi": null
+    },
+    {
+      "id": 96,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:42:41",
+      "date_last_activity": "2026-11-03 22:43:02",
+      "last_modified": "2026-11-03 22:42:41",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/96",
+      "doi": null
+    },
+    {
+      "id": 95,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:42:34",
+      "date_last_activity": "2026-11-03 22:42:37",
+      "last_modified": "2026-11-03 22:42:34",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/95",
+      "doi": null
+    },
+    {
+      "id": 94,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:42:27",
+      "date_last_activity": "2026-11-03 22:42:32",
+      "last_modified": "2026-11-03 22:42:27",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/94",
+      "doi": null
+    },
+    {
+      "id": 93,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:42:18",
+      "date_last_activity": "2026-11-03 22:42:25",
+      "last_modified": "2026-11-03 22:42:18",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/93",
+      "doi": null
+    },
+    {
+      "id": 92,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:41:57",
+      "date_last_activity": "2026-11-03 22:42:14",
+      "last_modified": "2026-11-03 22:41:57",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/92",
+      "doi": null
+    },
+    {
+      "id": 91,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:41:40",
+      "date_last_activity": "2026-11-03 22:41:49",
+      "last_modified": "2026-11-03 22:41:40",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/91",
+      "doi": null
+    },
+    {
+      "id": 90,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:41:28",
+      "date_last_activity": "2026-11-03 22:41:36",
+      "last_modified": "2026-11-03 22:41:28",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/90",
+      "doi": null
+    },
+    {
+      "id": 89,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:41:20",
+      "date_last_activity": "2026-11-03 22:41:26",
+      "last_modified": "2026-11-03 22:41:20",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/89",
+      "doi": null
+    },
+    {
+      "id": 88,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:41:06",
+      "date_last_activity": "2026-11-03 22:41:17",
+      "last_modified": "2026-11-03 22:41:06",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/88",
+      "doi": null
+    },
+    {
+      "id": 87,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:41:00",
+      "date_last_activity": "2026-11-03 22:41:04",
+      "last_modified": "2026-11-03 22:41:00",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/87",
+      "doi": null
+    },
+    {
+      "id": 86,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:54",
+      "date_last_activity": "2026-11-03 22:40:59",
+      "last_modified": "2026-11-03 22:40:55",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/86",
+      "doi": null
+    },
+    {
+      "id": 85,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:47",
+      "date_last_activity": "2026-11-03 22:40:53",
+      "last_modified": "2026-11-03 22:40:47",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/85",
+      "doi": null
+    },
+    {
+      "id": 84,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:42",
+      "date_last_activity": "2026-11-03 22:40:45",
+      "last_modified": "2026-11-03 22:40:42",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/84",
+      "doi": null
+    },
+    {
+      "id": 83,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:35",
+      "date_last_activity": "2026-11-03 22:40:40",
+      "last_modified": "2026-11-03 22:40:35",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/83",
+      "doi": null
+    },
+    {
+      "id": 82,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:24",
+      "date_last_activity": "2026-11-03 22:40:33",
+      "last_modified": "2026-11-03 22:40:24",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/82",
+      "doi": null
+    },
+    {
+      "id": 81,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:17",
+      "date_last_activity": "2026-11-03 22:40:20",
+      "last_modified": "2026-11-03 22:40:17",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/81",
+      "doi": null
+    },
+    {
+      "id": 80,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:11",
+      "date_last_activity": "2026-11-03 22:40:15",
+      "last_modified": "2026-11-03 22:40:12",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/80",
+      "doi": null
+    },
+    {
+      "id": 79,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:40:04",
+      "date_last_activity": "2026-11-03 22:40:10",
+      "last_modified": "2026-11-03 22:40:05",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/79",
+      "doi": null
+    },
+    {
+      "id": 78,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:38:35",
+      "date_last_activity": "2026-11-03 22:38:35",
+      "last_modified": "2026-11-03 22:38:35",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/78",
+      "doi": null
+    },
+    {
+      "id": 77,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:38:29",
+      "date_last_activity": "2026-11-03 22:38:32",
+      "last_modified": "2026-11-03 22:38:29",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/77",
+      "doi": null
+    },
+    {
+      "id": 76,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:38:23",
+      "date_last_activity": "2026-11-03 22:38:26",
+      "last_modified": "2026-11-03 22:38:23",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/76",
+      "doi": null
+    },
+    {
+      "id": 75,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:38:15",
+      "date_last_activity": "2026-11-03 22:38:20",
+      "last_modified": "2026-11-03 22:38:15",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/75",
+      "doi": null
+    },
+    {
+      "id": 74,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:38:08",
+      "date_last_activity": "2026-11-03 22:38:12",
+      "last_modified": "2026-11-03 22:38:08",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/74",
+      "doi": null
+    },
+    {
+      "id": 73,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:38:00",
+      "date_last_activity": "2026-11-03 22:38:05",
+      "last_modified": "2026-11-03 22:38:00",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/73",
+      "doi": null
+    },
+    {
+      "id": 72,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:37:55",
+      "date_last_activity": "2026-11-03 22:37:57",
+      "last_modified": "2026-11-03 22:37:55",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/72",
+      "doi": null
+    },
+    {
+      "id": 71,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:37:48",
+      "date_last_activity": "2026-11-03 22:37:53",
+      "last_modified": "2026-11-03 22:37:48",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/71",
+      "doi": null
+    },
+    {
+      "id": 70,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:37:26",
+      "date_last_activity": "2026-11-03 22:37:45",
+      "last_modified": "2026-11-03 22:37:26",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/70",
+      "doi": null
+    },
+    {
+      "id": 69,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:36:41",
+      "date_last_activity": "2026-11-03 22:37:04",
+      "last_modified": "2026-11-03 22:36:41",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/69",
+      "doi": null
+    },
+    {
+      "id": 68,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:36:18",
+      "date_last_activity": "2026-11-03 22:36:34",
+      "last_modified": "2026-11-03 22:36:18",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/68",
+      "doi": null
+    },
+    {
+      "id": 67,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:35:47",
+      "date_last_activity": "2026-11-03 22:36:17",
+      "last_modified": "2026-11-03 22:35:47",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/67",
+      "doi": null
+    },
+    {
+      "id": 66,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:35:34",
+      "date_last_activity": "2026-11-03 22:35:44",
+      "last_modified": "2026-11-03 22:35:34",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/66",
+      "doi": null
+    },
+    {
+      "id": 65,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:35:23",
+      "date_last_activity": "2026-11-03 22:35:30",
+      "last_modified": "2026-11-03 22:35:23",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/65",
+      "doi": null
+    },
+    {
+      "id": 64,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:35:13",
+      "date_last_activity": "2026-11-03 22:35:20",
+      "last_modified": "2026-11-03 22:35:13",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/64",
+      "doi": null
+    },
+    {
+      "id": 63,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:35:01",
+      "date_last_activity": "2026-11-03 22:35:10",
+      "last_modified": "2026-11-03 22:35:01",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/63",
+      "doi": null
+    },
+    {
+      "id": 62,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:34:34",
+      "date_last_activity": "2026-11-03 22:34:52",
+      "last_modified": "2026-11-03 22:34:35",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/62",
+      "doi": null
+    },
+    {
+      "id": 61,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:34:12",
+      "date_last_activity": "2026-11-03 22:34:31",
+      "last_modified": "2026-11-03 22:34:12",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/61",
+      "doi": null
+    },
+    {
+      "id": 60,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:33:57",
+      "date_last_activity": "2026-11-03 22:34:08",
+      "last_modified": "2026-11-03 22:33:57",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/60",
+      "doi": null
+    },
+    {
+      "id": 59,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:33:31",
+      "date_last_activity": "2026-11-03 22:33:53",
+      "last_modified": "2026-11-03 22:33:31",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/59",
+      "doi": null
+    },
+    {
+      "id": 58,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:33:25",
+      "date_last_activity": "2026-11-03 22:33:29",
+      "last_modified": "2026-11-03 22:33:25",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/58",
+      "doi": null
+    },
+    {
+      "id": 57,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:33:17",
+      "date_last_activity": "2026-11-03 22:33:21",
+      "last_modified": "2026-11-03 22:33:17",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/57",
+      "doi": null
+    },
+    {
+      "id": 56,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:32:44",
+      "date_last_activity": "2026-11-03 22:33:15",
+      "last_modified": "2026-11-03 22:32:44",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/56",
+      "doi": null
+    },
+    {
+      "id": 55,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:32:07",
+      "date_last_activity": "2026-11-03 22:32:39",
+      "last_modified": "2026-11-03 22:32:08",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/55",
+      "doi": null
+    },
+    {
+      "id": 54,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:28:02",
+      "date_last_activity": "2026-11-03 22:28:48",
+      "last_modified": "2026-11-03 22:28:02",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/54",
+      "doi": null
+    },
+    {
+      "id": 53,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 22:21:46",
+      "date_last_activity": "2026-11-03 22:22:59",
+      "last_modified": "2026-11-03 22:21:46",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/53",
+      "doi": null
+    },
+    {
+      "id": 51,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:30:31",
+      "date_last_activity": "2026-11-03 21:30:41",
+      "last_modified": "2026-11-03 21:30:31",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/51",
+      "doi": null
+    },
+    {
+      "id": 50,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:28:12",
+      "date_last_activity": "2026-11-03 21:28:28",
+      "last_modified": "2026-11-03 21:28:12",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/50",
+      "doi": null
+    },
+    {
+      "id": 49,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:27:35",
+      "date_last_activity": "2026-11-03 21:27:35",
+      "last_modified": "2026-11-03 21:27:35",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/49",
+      "doi": null
+    },
+    {
+      "id": 48,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:22:47",
+      "date_last_activity": "2026-11-03 21:23:05",
+      "last_modified": "2026-11-03 21:22:47",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/48",
+      "doi": null
+    },
+    {
+      "id": 47,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:21:32",
+      "date_last_activity": "2026-11-03 21:21:52",
+      "last_modified": "2026-11-03 21:21:32",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/47",
+      "doi": null
+    },
+    {
+      "id": 45,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:10:47",
+      "date_last_activity": "2026-11-03 21:10:47",
+      "last_modified": "2026-11-03 21:10:47",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/45",
+      "doi": null
+    },
+    {
+      "id": 46,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 21:09:47",
+      "date_last_activity": "2026-11-03 21:10:06",
+      "last_modified": "2026-11-03 21:09:47",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/46",
+      "doi": null
+    },
+    {
+      "id": 44,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-03 20:50:34",
+      "date_last_activity": "2026-11-03 20:50:35",
+      "last_modified": "2026-11-03 20:50:34",
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/44",
+      "doi": null
+    },
+    {
       "id": 43,
       "status": 1,
       "status_label": "Draft",
@@ -65,7 +1095,8 @@
       "date_submitted": "2026-10-06 13:46:46",
       "date_last_activity": "2026-10-06 13:46:46",
       "last_modified": "2026-10-06 13:46:46",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/43"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/43",
+      "doi": null
     },
     {
       "id": 42,
@@ -76,7 +1107,8 @@
       "date_submitted": "2026-10-06 10:53:59",
       "date_last_activity": "2026-10-06 10:53:59",
       "last_modified": "2026-10-06 10:53:59",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/42"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/42",
+      "doi": null
     },
     {
       "id": 41,
@@ -87,18 +1119,20 @@
       "date_submitted": "2026-10-05 12:00:16",
       "date_last_activity": "2026-10-05 12:04:37",
       "last_modified": "2026-10-05 12:04:37",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/41"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/41",
+      "doi": null
     },
     {
       "id": 40,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 3,
-      "stage_label": "Copyediting",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-09-02 23:39:50",
-      "date_last_activity": "2026-10-12 13:12:05",
+      "date_last_activity": "2026-11-02 13:11:24",
       "last_modified": "2026-09-02 23:39:50",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/40"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/40",
+      "doi": "10.21423/elpbj-v4.a40"
     },
     {
       "id": 39,
@@ -109,7 +1143,8 @@
       "date_submitted": "2026-08-21 10:56:47",
       "date_last_activity": "2026-08-21 10:56:49",
       "last_modified": "2026-08-21 10:56:47",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/39"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/39",
+      "doi": null
     },
     {
       "id": 37,
@@ -120,7 +1155,8 @@
       "date_submitted": "2026-08-20 08:12:10",
       "date_last_activity": "2026-10-12 13:13:08",
       "last_modified": "2026-08-20 08:12:10",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/37"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/37",
+      "doi": null
     },
     {
       "id": 38,
@@ -131,7 +1167,8 @@
       "date_submitted": "2026-08-17 15:04:02",
       "date_last_activity": "2026-10-12 13:13:54",
       "last_modified": "2026-08-17 15:04:02",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/38"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/38",
+      "doi": null
     },
     {
       "id": 36,
@@ -142,7 +1179,8 @@
       "date_submitted": "2026-05-21 19:05:10",
       "date_last_activity": "2026-10-12 13:17:33",
       "last_modified": "2026-05-21 19:05:10",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/36"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/36",
+      "doi": null
     },
     {
       "id": 35,
@@ -153,7 +1191,8 @@
       "date_submitted": "2026-05-04 13:36:57",
       "date_last_activity": "2026-10-10 00:00:27",
       "last_modified": "2026-05-04 13:36:57",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/35"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/35",
+      "doi": null
     },
     {
       "id": 34,
@@ -164,7 +1203,8 @@
       "date_submitted": "2026-04-29 19:51:42",
       "date_last_activity": "2026-10-26 13:34:14",
       "last_modified": "2026-04-29 19:51:42",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/34"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/34",
+      "doi": "10.21423/elpbj-v4.a34"
     },
     {
       "id": 33,
@@ -175,7 +1215,8 @@
       "date_submitted": "2026-04-22 10:48:43",
       "date_last_activity": "2026-09-15 12:35:07",
       "last_modified": "2026-04-22 10:48:43",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/33"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/33",
+      "doi": null
     },
     {
       "id": 32,
@@ -186,7 +1227,8 @@
       "date_submitted": "2026-04-01 15:17:12",
       "date_last_activity": "2026-10-10 00:00:23",
       "last_modified": "2026-04-01 15:17:12",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/32"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/32",
+      "doi": null
     },
     {
       "id": 31,
@@ -197,7 +1239,8 @@
       "date_submitted": "2026-03-15 08:02:55",
       "date_last_activity": "2026-10-10 00:00:20",
       "last_modified": "2026-03-15 08:02:55",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/31"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/31",
+      "doi": null
     },
     {
       "id": 30,
@@ -208,7 +1251,8 @@
       "date_submitted": "2025-12-24 23:12:58",
       "date_last_activity": "2026-04-24 18:31:36",
       "last_modified": "2025-12-24 23:12:58",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/30"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/30",
+      "doi": null
     },
     {
       "id": 29,
@@ -219,7 +1263,8 @@
       "date_submitted": "2025-10-24 20:16:06",
       "date_last_activity": "2025-11-06 15:29:28",
       "last_modified": "2025-10-24 20:16:06",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/29"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/29",
+      "doi": null
     },
     {
       "id": 28,
@@ -230,7 +1275,8 @@
       "date_submitted": "2025-07-16 00:29:34",
       "date_last_activity": "2026-01-08 15:11:39",
       "last_modified": "2025-07-16 00:29:34",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/28"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/28",
+      "doi": null
     },
     {
       "id": 27,
@@ -241,7 +1287,8 @@
       "date_submitted": "2025-03-12 02:26:57",
       "date_last_activity": "2025-03-12 02:28:03",
       "last_modified": "2025-03-12 02:26:57",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/27"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/27",
+      "doi": null
     },
     {
       "id": 26,
@@ -252,7 +1299,8 @@
       "date_submitted": "2025-03-07 22:42:49",
       "date_last_activity": "2026-03-29 18:09:03",
       "last_modified": "2026-03-29 18:04:36",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/26"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/26",
+      "doi": null
     },
     {
       "id": 25,
@@ -263,7 +1311,8 @@
       "date_submitted": "2025-01-28 15:41:45",
       "date_last_activity": "2026-10-05 13:09:58",
       "last_modified": "2025-01-28 15:41:45",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/25"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/25",
+      "doi": null
     },
     {
       "id": 24,
@@ -274,7 +1323,8 @@
       "date_submitted": "2024-10-23 18:21:02",
       "date_last_activity": "2026-01-08 15:21:12",
       "last_modified": "2024-10-23 18:21:02",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/24"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/24",
+      "doi": null
     },
     {
       "id": 23,
@@ -285,7 +1335,8 @@
       "date_submitted": "2024-10-03 03:20:59",
       "date_last_activity": "2026-02-02 00:00:23",
       "last_modified": "2024-10-03 03:20:59",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/23"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/23",
+      "doi": null
     },
     {
       "id": 22,
@@ -296,7 +1347,8 @@
       "date_submitted": "2023-02-21 20:07:05",
       "date_last_activity": "2023-02-21 20:33:24",
       "last_modified": "2023-02-21 20:07:05",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/22"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/22",
+      "doi": null
     },
     {
       "id": 21,
@@ -307,18 +1359,20 @@
       "date_submitted": "2023-02-14 21:31:42",
       "date_last_activity": "2023-06-20 18:40:30",
       "last_modified": "2023-02-21 19:53:33",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/21"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/21",
+      "doi": null
     },
     {
       "id": 20,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2023-02-14 20:40:31",
-      "date_last_activity": "2026-08-25 09:52:59",
+      "date_last_activity": "2026-11-09 13:03:18",
       "last_modified": "2023-02-14 20:40:31",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/20"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/20",
+      "doi": "10.21423/elpbj-v4.a20"
     },
     {
       "id": 19,
@@ -329,7 +1383,8 @@
       "date_submitted": "2023-02-14 20:26:06",
       "date_last_activity": "2023-11-14 19:34:47",
       "last_modified": "2023-02-14 20:26:06",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/19"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/19",
+      "doi": null
     },
     {
       "id": 18,
@@ -340,7 +1395,8 @@
       "date_submitted": "2023-02-14 20:23:25",
       "date_last_activity": "2023-02-21 19:15:03",
       "last_modified": "2023-02-14 20:23:25",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/18"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/18",
+      "doi": null
     },
     {
       "id": 17,
@@ -351,7 +1407,8 @@
       "date_submitted": "2023-02-14 20:20:58",
       "date_last_activity": "2024-05-16 17:16:29",
       "last_modified": "2023-02-14 20:20:58",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/17"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/17",
+      "doi": "10.21423/elpbj-v3.a17"
     },
     {
       "id": 16,
@@ -362,7 +1419,8 @@
       "date_submitted": "2023-02-14 20:16:07",
       "date_last_activity": "2023-02-21 20:32:34",
       "last_modified": "2023-02-14 20:16:07",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/16"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/16",
+      "doi": null
     },
     {
       "id": 15,
@@ -373,7 +1431,8 @@
       "date_submitted": "2023-02-14 20:11:34",
       "date_last_activity": "2026-10-12 13:06:39",
       "last_modified": "2023-11-14 19:25:34",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/15"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/15",
+      "doi": "10.21423/elpbj-v4.a15"
     },
     {
       "id": 14,
@@ -384,7 +1443,8 @@
       "date_submitted": "2023-02-14 20:11:29",
       "date_last_activity": "2023-02-21 19:36:20",
       "last_modified": "2023-02-14 20:11:29",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/14"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/14",
+      "doi": null
     },
     {
       "id": 13,
@@ -395,7 +1455,8 @@
       "date_submitted": "2022-05-11 18:34:25",
       "date_last_activity": "2024-06-10 15:38:00",
       "last_modified": "2023-03-07 19:54:13",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/13"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/13",
+      "doi": "10.21423/elpbj-v3.a13"
     },
     {
       "id": 11,
@@ -406,7 +1467,8 @@
       "date_submitted": "2019-06-10 14:25:26",
       "date_last_activity": "2026-09-16 00:45:36",
       "last_modified": "2019-06-10 14:25:26",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/11"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/11",
+      "doi": null
     },
     {
       "id": 3,
@@ -417,7 +1479,8 @@
       "date_submitted": "2018-10-10 11:51:55",
       "date_last_activity": "2022-10-04 21:08:08",
       "last_modified": "2019-01-28 13:15:06",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/3"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/3",
+      "doi": null
     },
     {
       "id": 2,
@@ -428,7 +1491,8 @@
       "date_submitted": "2017-07-31 21:47:04",
       "date_last_activity": "2022-10-31 19:40:40",
       "last_modified": "2017-08-04 08:00:20",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/2"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/2",
+      "doi": "10.21423/elpbj-v1.a2"
     },
     {
       "id": 1,
@@ -439,7 +1503,8 @@
       "date_submitted": "2017-07-12 15:45:24",
       "date_last_activity": "2023-02-21 20:20:12",
       "last_modified": "2017-07-12 15:45:24",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/1"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/1",
+      "doi": "10.21423/epbj-v2.a1"
     },
     {
       "id": 12,
@@ -450,25 +1515,26 @@
       "date_submitted": null,
       "date_last_activity": "2026-10-12 13:19:09",
       "last_modified": "2026-10-12 13:19:09",
-      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/12"
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/12",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
-    "Draft": 22,
-    "Published": 8,
+    "Draft": 105,
+    "Published": 10,
     "Declined": 6
   },
   "submission_stage_breakdown": {
-    "Submission": 13,
-    "Copyediting": 13,
-    "Published": 8,
-    "Production": 2
+    "Submission": 98,
+    "Published": 10,
+    "Copyediting": 12,
+    "Production": 1
   },
   "user_stats": [
     {
       "id": "total",
       "name": "All Users",
-      "value": 90
+      "value": 100
     },
     {
       "id": 1,
@@ -493,17 +1559,17 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 61
+      "value": 71
     },
     {
       "id": 4096,
       "name": "Reviewer",
-      "value": 57
+      "value": 64
     },
     {
       "id": 1048576,
       "name": "Reader",
-      "value": 65
+      "value": 74
     },
     {
       "id": 2097152,
@@ -516,64 +1582,64 @@
       "id": 13,
       "title": "School Enhancement: An Alternative to “School Turnaround” ",
       "authors": "Irby et al.",
-      "abstract_views": 1131,
-      "galley_views": 796,
-      "pdf_views": 796,
+      "abstract_views": 1173,
+      "galley_views": 824,
+      "pdf_views": 824,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1927,
+      "total_views": 1997,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/13",
-      "doi": null
+      "doi": "10.21423/elpbj-v3.a13"
     },
     {
       "id": 17,
       "title": "Increased Water Consumption and Quality of Food Policies for Schools",
       "authors": "De Jong et al.",
-      "abstract_views": 1225,
-      "galley_views": 583,
-      "pdf_views": 583,
+      "abstract_views": 1291,
+      "galley_views": 607,
+      "pdf_views": 607,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1808,
+      "total_views": 1898,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/17",
-      "doi": null
+      "doi": "10.21423/elpbj-v3.a17"
     },
     {
       "id": 1,
       "title": "Vengeful Equity: Gendering the School-to-Prison Pipeline",
       "authors": "Mackey",
-      "abstract_views": 628,
-      "galley_views": 595,
-      "pdf_views": 595,
+      "abstract_views": 663,
+      "galley_views": 620,
+      "pdf_views": 620,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1223,
+      "total_views": 1283,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/1",
-      "doi": null
+      "doi": "10.21423/epbj-v2.a1"
     },
     {
       "id": 2,
       "title": "Policy Challenges to Governing Learner Appropriate Online Class Sizes in Higher Education",
       "authors": "Irby et al.",
-      "abstract_views": 521,
-      "galley_views": 552,
-      "pdf_views": 552,
+      "abstract_views": 548,
+      "galley_views": 576,
+      "pdf_views": 576,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1073,
+      "total_views": 1124,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/2",
-      "doi": null
+      "doi": "10.21423/elpbj-v1.a2"
     },
     {
       "id": 22,
       "title": "Districts of Innovation: A Policy Brief of the Latest Effort to Re/Empower Local Control of Texas Public Schools",
       "authors": "Hemmer",
-      "abstract_views": 183,
-      "galley_views": 377,
-      "pdf_views": 377,
+      "abstract_views": 201,
+      "galley_views": 392,
+      "pdf_views": 392,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 560,
+      "total_views": 593,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/22",
       "doi": null
     },
@@ -581,12 +1647,12 @@
       "id": 16,
       "title": "Opportunity outside the City: Understanding and Promoting Equity in Rural Schools",
       "authors": "Gagnon",
-      "abstract_views": 194,
-      "galley_views": 313,
-      "pdf_views": 313,
+      "abstract_views": 211,
+      "galley_views": 325,
+      "pdf_views": 325,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 507,
+      "total_views": 536,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/16",
       "doi": null
     },
@@ -594,27 +1660,53 @@
       "id": 15,
       "title": "Towards Greater Success for Working Students: Policy Considerations for Institutions of Higher Education",
       "authors": "Remenick",
-      "abstract_views": 62,
-      "galley_views": 59,
-      "pdf_views": 59,
+      "abstract_views": 131,
+      "galley_views": 160,
+      "pdf_views": 160,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 121,
+      "total_views": 291,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/15",
-      "doi": null
+      "doi": "10.21423/elpbj-v4.a15"
     },
     {
       "id": 34,
       "title": "School Governance at the Crossroads of Civil Rights and Policy Reversal",
       "authors": "Mullen",
-      "abstract_views": 22,
-      "galley_views": 20,
-      "pdf_views": 20,
+      "abstract_views": 83,
+      "galley_views": 135,
+      "pdf_views": 135,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 42,
+      "total_views": 218,
       "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/34",
-      "doi": null
+      "doi": "10.21423/elpbj-v4.a34"
+    },
+    {
+      "id": 40,
+      "title": "Improving Special Education Decision-Making Through Structured Deliberation: IDEA, Section 504, and Texas ARD Procedures",
+      "authors": "Brazell",
+      "abstract_views": 84,
+      "galley_views": 119,
+      "pdf_views": 119,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 203,
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/40",
+      "doi": "10.21423/elpbj-v4.a40"
+    },
+    {
+      "id": 20,
+      "title": "Strengthening Bilingual Classroom Observation Under ESSA",
+      "authors": "Jimenez et al.",
+      "abstract_views": 53,
+      "galley_views": 73,
+      "pdf_views": 73,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 126,
+      "url_published": "https://epbj-ojs-tamu.tdl.org/epbj/article/view/20",
+      "doi": "10.21423/elpbj-v4.a20"
     }
   ],
   "issue_stats": [
@@ -624,8 +1716,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1276,
-      "toc_views": 1276,
+      "total_views": 1307,
+      "toc_views": 1307,
       "issue_galley_views": 0,
       "url": "https://epbj-ojs-tamu.tdl.org/epbj/issue/view/3"
     },
@@ -635,8 +1727,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 718,
-      "toc_views": 718,
+      "total_views": 732,
+      "toc_views": 732,
       "issue_galley_views": 0,
       "url": "https://epbj-ojs-tamu.tdl.org/epbj/issue/view/2"
     },
@@ -646,8 +1738,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 546,
-      "toc_views": 546,
+      "total_views": 558,
+      "toc_views": 558,
       "issue_galley_views": 0,
       "url": "https://epbj-ojs-tamu.tdl.org/epbj/issue/view/1"
     },
@@ -657,8 +1749,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 83,
-      "toc_views": 83,
+      "total_views": 200,
+      "toc_views": 200,
       "issue_galley_views": 0,
       "url": "https://epbj-ojs-tamu.tdl.org/epbj/issue/view/4"
     }
@@ -667,17 +1759,17 @@
     "total_issues": 4,
     "published_issues": 4,
     "unpublished_issues": 0,
-    "total_submissions": 36,
-    "published_submissions": 8,
+    "total_submissions": 121,
+    "published_submissions": 10,
     "new_issues_in_period": 4,
-    "new_submissions_in_period": 36,
-    "total_view_count": 7261,
-    "total_abstract_views": 3966,
-    "total_galley_views": 3295,
-    "total_pdf_views": 3295,
+    "new_submissions_in_period": 121,
+    "total_view_count": 8269,
+    "total_abstract_views": 4438,
+    "total_galley_views": 3831,
+    "total_pdf_views": 3831,
     "total_html_views": 0,
     "total_other_views": 0,
-    "total_issue_views": 2623,
-    "total_users": 90
+    "total_issue_views": 2797,
+    "total_users": 100
   }
 }

@@ -4,16 +4,113 @@
   "site_url": "https://omg-ojs-tamu.tdl.org/omg",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-01T12:45:25Z",
+  "fetched_at": "2026-12-02T00:57:11Z",
+  "journal": {
+    "online_issn": null,
+    "print_issn": null,
+    "issns": [],
+    "issn_source": null,
+    "doi_prefix": null,
+    "dois_enabled": false
+  },
   "issues": [],
-  "submissions": [],
-  "submission_status_breakdown": {},
-  "submission_stage_breakdown": {},
+  "submissions": [
+    {
+      "id": 7,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-11 11:02:04",
+      "date_last_activity": "2026-11-11 11:04:46",
+      "last_modified": "2026-11-11 11:04:46",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/7",
+      "doi": null
+    },
+    {
+      "id": 6,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-11 06:43:47",
+      "date_last_activity": "2026-11-11 06:45:14",
+      "last_modified": "2026-11-11 06:43:47",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/6",
+      "doi": null
+    },
+    {
+      "id": 5,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-11 06:36:10",
+      "date_last_activity": "2026-11-11 06:36:27",
+      "last_modified": "2026-11-11 06:36:10",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/5",
+      "doi": null
+    },
+    {
+      "id": 4,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-11 06:31:06",
+      "date_last_activity": "2026-11-11 06:31:56",
+      "last_modified": "2026-11-11 06:31:06",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/4",
+      "doi": null
+    },
+    {
+      "id": 3,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-11 06:22:47",
+      "date_last_activity": "2026-11-11 06:26:27",
+      "last_modified": "2026-11-11 06:22:47",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/3",
+      "doi": null
+    },
+    {
+      "id": 2,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-11 06:22:02",
+      "date_last_activity": "2026-11-11 06:22:37",
+      "last_modified": "2026-11-11 06:22:02",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/2",
+      "doi": null
+    },
+    {
+      "id": 1,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-06 15:14:55",
+      "date_last_activity": "2026-11-06 15:14:58",
+      "last_modified": "2026-11-06 15:14:56",
+      "url_published": "https://omg-ojs-tamu.tdl.org/omg/article/view/1",
+      "doi": null
+    }
+  ],
+  "submission_status_breakdown": {
+    "Draft": 7
+  },
+  "submission_stage_breakdown": {
+    "Submission": 7
+  },
   "user_stats": [
     {
       "id": "total",
       "name": "All Users",
-      "value": 10
+      "value": 8
     },
     {
       "id": 1,
@@ -38,7 +135,7 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 2
+      "value": 3
     },
     {
       "id": 4096,
@@ -48,7 +145,7 @@
     {
       "id": 1048576,
       "name": "Reader",
-      "value": 5
+      "value": 3
     },
     {
       "id": 2097152,
@@ -62,7 +159,7 @@
     "total_issues": 0,
     "published_issues": 0,
     "unpublished_issues": 0,
-    "total_submissions": 0,
+    "total_submissions": 7,
     "published_submissions": 0,
     "new_issues_in_period": 0,
     "new_submissions_in_period": 0,
@@ -73,6 +170,6 @@
     "total_html_views": 0,
     "total_other_views": 0,
     "total_issue_views": 0,
-    "total_users": 10
+    "total_users": 8
   }
 }

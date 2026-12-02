@@ -4,7 +4,15 @@
   "site_url": "https://briccs-ojs-tamu.tdl.org/briccs",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-01T13:23:39Z",
+  "fetched_at": "2026-12-02T01:16:26Z",
+  "journal": {
+    "online_issn": null,
+    "print_issn": null,
+    "issns": [],
+    "issn_source": null,
+    "doi_prefix": null,
+    "dois_enabled": true
+  },
   "issues": [],
   "submissions": [
     {
@@ -16,7 +24,8 @@
       "date_submitted": "2026-03-31 15:27:52",
       "date_last_activity": "2026-03-31 15:54:08",
       "last_modified": "2026-03-31 15:27:52",
-      "url_published": "https://briccs-ojs-tamu.tdl.org/briccs/article/view/1"
+      "url_published": "https://briccs-ojs-tamu.tdl.org/briccs/article/view/1",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
@@ -29,7 +38,7 @@
     {
       "id": "total",
       "name": "All Users",
-      "value": 6
+      "value": 7
     },
     {
       "id": 1,
@@ -54,7 +63,7 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 1
+      "value": 2
     },
     {
       "id": 4096,
@@ -89,6 +98,6 @@
     "total_html_views": 0,
     "total_other_views": 0,
     "total_issue_views": 0,
-    "total_users": 6
+    "total_users": 7
   }
 }

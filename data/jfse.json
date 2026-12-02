@@ -4,7 +4,17 @@
   "site_url": "https://jfse-ojs-tamu.tdl.org/jfse",
   "date_start": null,
   "date_end": null,
-  "fetched_at": "2026-11-01T12:30:25Z",
+  "fetched_at": "2026-12-02T00:47:38Z",
+  "journal": {
+    "online_issn": "2641-8533",
+    "print_issn": null,
+    "issns": [
+      "2641-8533"
+    ],
+    "issn_source": "ojs",
+    "doi_prefix": null,
+    "dois_enabled": false
+  },
   "issues": [
     {
       "id": 1,
@@ -173,9 +183,81 @@
       "doi": null,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/14",
       "description": ""
+    },
+    {
+      "id": 15,
+      "identification": "Vol. 8 No. 2 (2026): Journal of Forensic Science Education",
+      "volume": 8,
+      "number": "2",
+      "year": 2026,
+      "published": true,
+      "published_date": "2026-11-30 00:00:00",
+      "doi": null,
+      "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/15",
+      "description": ""
     }
   ],
   "submissions": [
+    {
+      "id": 203,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-11-29 21:10:05",
+      "date_last_activity": "2026-11-30 14:21:16",
+      "last_modified": "2026-11-29 21:10:05",
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/203",
+      "doi": null
+    },
+    {
+      "id": 202,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 3,
+      "stage_label": "Copyediting",
+      "date_submitted": "2026-11-27 18:53:18",
+      "date_last_activity": "2026-12-01 11:37:59",
+      "last_modified": "2026-11-27 18:53:18",
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/202",
+      "doi": null
+    },
+    {
+      "id": 201,
+      "status": 4,
+      "status_label": "Declined",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-27 04:57:36",
+      "date_last_activity": "2026-11-28 12:44:52",
+      "last_modified": "2026-11-27 04:57:36",
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/201",
+      "doi": null
+    },
+    {
+      "id": 200,
+      "status": 4,
+      "status_label": "Declined",
+      "stage_id": 1,
+      "stage_label": "Submission",
+      "date_submitted": "2026-11-27 04:49:05",
+      "date_last_activity": "2026-11-28 12:22:46",
+      "last_modified": "2026-11-27 04:49:05",
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/200",
+      "doi": null
+    },
+    {
+      "id": 199,
+      "status": 1,
+      "status_label": "Draft",
+      "stage_id": 3,
+      "stage_label": "Copyediting",
+      "date_submitted": "2026-11-10 07:39:12",
+      "date_last_activity": "2026-11-24 09:46:37",
+      "last_modified": "2026-11-10 07:39:12",
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/199",
+      "doi": null
+    },
     {
       "id": 198,
       "status": 1,
@@ -183,20 +265,22 @@
       "stage_id": 3,
       "stage_label": "Copyediting",
       "date_submitted": "2026-10-13 15:48:25",
-      "date_last_activity": "2026-10-25 13:00:35",
+      "date_last_activity": "2026-12-01 18:40:26",
       "last_modified": "2026-10-13 15:48:25",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/198"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/198",
+      "doi": null
     },
     {
       "id": 197,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-09-14 16:34:08",
-      "date_last_activity": "2026-10-13 11:24:58",
+      "date_last_activity": "2026-11-30 14:21:16",
       "last_modified": "2026-09-14 16:34:08",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/197"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/197",
+      "doi": null
     },
     {
       "id": 195,
@@ -207,7 +291,8 @@
       "date_submitted": "2026-08-05 18:01:49",
       "date_last_activity": "2026-08-05 18:01:53",
       "last_modified": "2026-08-05 18:01:49",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/195"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/195",
+      "doi": null
     },
     {
       "id": 196,
@@ -218,7 +303,8 @@
       "date_submitted": "2026-08-03 16:46:21",
       "date_last_activity": "2026-09-06 15:59:15",
       "last_modified": "2026-09-06 15:59:15",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/196"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/196",
+      "doi": null
     },
     {
       "id": 194,
@@ -229,18 +315,20 @@
       "date_submitted": "2026-07-15 19:32:37",
       "date_last_activity": "2026-07-15 19:32:40",
       "last_modified": "2026-07-15 19:32:37",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/194"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/194",
+      "doi": null
     },
     {
       "id": 193,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-06-29 20:25:08",
-      "date_last_activity": "2026-08-30 12:52:52",
+      "date_last_activity": "2026-11-30 14:21:17",
       "last_modified": "2026-06-29 20:25:08",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/193"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/193",
+      "doi": null
     },
     {
       "id": 192,
@@ -251,40 +339,44 @@
       "date_submitted": "2026-06-29 10:31:09",
       "date_last_activity": "2026-06-29 10:31:12",
       "last_modified": "2026-06-29 10:31:09",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/192"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/192",
+      "doi": null
     },
     {
       "id": 191,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-06-16 20:28:06",
-      "date_last_activity": "2026-09-30 13:38:33",
+      "date_last_activity": "2026-11-30 14:21:17",
       "last_modified": "2026-06-16 20:28:06",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/191"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/191",
+      "doi": null
     },
     {
       "id": 190,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-06-10 10:33:49",
-      "date_last_activity": "2026-07-17 09:49:17",
+      "date_last_activity": "2026-11-30 14:21:17",
       "last_modified": "2026-06-10 10:33:49",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/190"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/190",
+      "doi": null
     },
     {
       "id": 189,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-06-09 08:34:31",
-      "date_last_activity": "2026-07-03 10:30:34",
+      "date_last_activity": "2026-11-30 14:21:17",
       "last_modified": "2026-06-20 15:44:12",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/189"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/189",
+      "doi": null
     },
     {
       "id": 188,
@@ -295,7 +387,8 @@
       "date_submitted": "2026-05-26 13:47:01",
       "date_last_activity": "2026-07-12 10:04:23",
       "last_modified": "2026-06-14 12:23:46",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/188"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/188",
+      "doi": null
     },
     {
       "id": 187,
@@ -306,7 +399,8 @@
       "date_submitted": "2026-05-24 23:51:33",
       "date_last_activity": "2026-08-11 19:47:05",
       "last_modified": "2026-08-11 19:36:08",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/187"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/187",
+      "doi": null
     },
     {
       "id": 185,
@@ -317,7 +411,8 @@
       "date_submitted": "2026-05-19 21:01:26",
       "date_last_activity": "2026-05-19 21:01:57",
       "last_modified": "2026-05-19 21:01:26",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/185"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/185",
+      "doi": null
     },
     {
       "id": 186,
@@ -328,40 +423,44 @@
       "date_submitted": "2026-05-18 22:18:29",
       "date_last_activity": "2026-06-20 15:42:42",
       "last_modified": "2026-05-18 22:18:29",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/186"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/186",
+      "doi": null
     },
     {
       "id": 184,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-05-06 11:43:22",
-      "date_last_activity": "2026-10-04 13:47:37",
+      "date_last_activity": "2026-11-30 14:21:18",
       "last_modified": "2026-06-14 12:31:02",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/184"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/184",
+      "doi": null
     },
     {
       "id": 183,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-05-06 06:13:50",
-      "date_last_activity": "2026-07-03 10:23:48",
+      "date_last_activity": "2026-11-30 14:21:18",
       "last_modified": "2026-05-25 17:34:03",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/183"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/183",
+      "doi": null
     },
     {
       "id": 182,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 3,
-      "stage_label": "Copyediting",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-04-20 11:25:11",
-      "date_last_activity": "2026-10-31 12:53:55",
-      "last_modified": "2026-04-20 11:25:11",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/182"
+      "date_last_activity": "2026-11-30 14:21:18",
+      "last_modified": "2026-11-09 08:02:43",
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/182",
+      "doi": null
     },
     {
       "id": 181,
@@ -372,18 +471,20 @@
       "date_submitted": "2026-04-09 18:28:56",
       "date_last_activity": "2026-04-12 19:42:07",
       "last_modified": "2026-04-09 18:28:56",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/181"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/181",
+      "doi": null
     },
     {
       "id": 180,
-      "status": 1,
-      "status_label": "Draft",
-      "stage_id": 4,
-      "stage_label": "Production",
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
       "date_submitted": "2026-04-02 06:48:23",
-      "date_last_activity": "2026-10-21 08:22:50",
+      "date_last_activity": "2026-11-30 14:21:18",
       "last_modified": "2026-04-02 06:48:23",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/180"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/180",
+      "doi": null
     },
     {
       "id": 179,
@@ -394,7 +495,8 @@
       "date_submitted": "2026-03-13 14:42:57",
       "date_last_activity": "2026-04-02 20:16:53",
       "last_modified": "2026-03-13 14:42:57",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/179"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/179",
+      "doi": null
     },
     {
       "id": 178,
@@ -405,7 +507,8 @@
       "date_submitted": "2026-03-06 12:43:07",
       "date_last_activity": "2026-05-29 14:21:48",
       "last_modified": "2026-03-29 11:52:55",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/178"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/178",
+      "doi": null
     },
     {
       "id": 177,
@@ -416,7 +519,8 @@
       "date_submitted": "2026-02-07 01:45:02",
       "date_last_activity": "2026-02-07 01:45:05",
       "last_modified": "2026-02-07 01:45:02",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/177"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/177",
+      "doi": null
     },
     {
       "id": 176,
@@ -427,7 +531,8 @@
       "date_submitted": "2026-01-30 04:05:15",
       "date_last_activity": "2026-05-29 14:21:48",
       "last_modified": "2026-02-25 19:18:01",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/176"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/176",
+      "doi": null
     },
     {
       "id": 174,
@@ -438,7 +543,8 @@
       "date_submitted": "2026-01-24 12:37:41",
       "date_last_activity": "2026-05-29 14:21:48",
       "last_modified": "2026-01-24 12:37:41",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/174"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/174",
+      "doi": null
     },
     {
       "id": 173,
@@ -449,7 +555,8 @@
       "date_submitted": "2026-01-20 15:05:55",
       "date_last_activity": "2026-05-25 17:43:33",
       "last_modified": "2026-01-20 15:05:55",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/173"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/173",
+      "doi": null
     },
     {
       "id": 172,
@@ -460,7 +567,8 @@
       "date_submitted": "2025-12-09 05:04:26",
       "date_last_activity": "2026-05-29 14:21:49",
       "last_modified": "2025-12-17 16:52:19",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/172"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/172",
+      "doi": null
     },
     {
       "id": 171,
@@ -471,7 +579,8 @@
       "date_submitted": "2025-11-19 07:19:34",
       "date_last_activity": "2026-01-05 15:06:20",
       "last_modified": "2025-11-19 07:19:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/171"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/171",
+      "doi": null
     },
     {
       "id": 170,
@@ -482,7 +591,8 @@
       "date_submitted": "2025-11-08 10:27:12",
       "date_last_activity": "2025-12-30 15:19:43",
       "last_modified": "2025-11-26 11:38:23",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/170"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/170",
+      "doi": null
     },
     {
       "id": 169,
@@ -493,7 +603,8 @@
       "date_submitted": "2025-10-23 10:27:36",
       "date_last_activity": "2025-11-15 15:59:17",
       "last_modified": "2025-10-23 10:27:36",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/169"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/169",
+      "doi": null
     },
     {
       "id": 168,
@@ -504,7 +615,8 @@
       "date_submitted": "2025-10-10 13:44:55",
       "date_last_activity": "2025-12-05 15:23:04",
       "last_modified": "2025-10-10 13:44:55",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/168"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/168",
+      "doi": null
     },
     {
       "id": 167,
@@ -515,7 +627,8 @@
       "date_submitted": "2025-10-08 11:30:34",
       "date_last_activity": "2025-10-08 21:01:02",
       "last_modified": "2025-10-08 11:30:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/167"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/167",
+      "doi": null
     },
     {
       "id": 166,
@@ -526,7 +639,8 @@
       "date_submitted": "2025-09-27 15:19:48",
       "date_last_activity": "2025-09-27 15:19:51",
       "last_modified": "2025-09-27 15:19:48",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/166"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/166",
+      "doi": null
     },
     {
       "id": 165,
@@ -537,7 +651,8 @@
       "date_submitted": "2025-09-27 14:41:23",
       "date_last_activity": "2025-09-27 14:41:26",
       "last_modified": "2025-09-27 14:41:23",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/165"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/165",
+      "doi": null
     },
     {
       "id": 164,
@@ -548,7 +663,8 @@
       "date_submitted": "2025-09-27 10:14:09",
       "date_last_activity": "2025-09-27 10:14:16",
       "last_modified": "2025-09-27 10:14:09",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/164"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/164",
+      "doi": null
     },
     {
       "id": 163,
@@ -559,7 +675,8 @@
       "date_submitted": "2025-09-25 14:49:00",
       "date_last_activity": "2025-12-05 15:23:05",
       "last_modified": "2025-09-25 14:49:00",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/163"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/163",
+      "doi": null
     },
     {
       "id": 162,
@@ -570,7 +687,8 @@
       "date_submitted": "2025-09-25 05:33:47",
       "date_last_activity": "2025-12-05 15:23:07",
       "last_modified": "2025-09-25 05:33:47",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/162"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/162",
+      "doi": null
     },
     {
       "id": 160,
@@ -581,7 +699,8 @@
       "date_submitted": "2025-09-15 19:16:55",
       "date_last_activity": "2025-09-15 19:16:59",
       "last_modified": "2025-09-15 19:16:55",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/160"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/160",
+      "doi": null
     },
     {
       "id": 161,
@@ -592,7 +711,8 @@
       "date_submitted": "2025-09-08 16:56:59",
       "date_last_activity": "2025-09-20 09:45:25",
       "last_modified": "2025-09-08 16:56:59",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/161"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/161",
+      "doi": null
     },
     {
       "id": 159,
@@ -603,7 +723,8 @@
       "date_submitted": "2025-09-03 07:35:39",
       "date_last_activity": "2025-12-05 15:23:08",
       "last_modified": "2025-09-03 07:35:39",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/159"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/159",
+      "doi": null
     },
     {
       "id": 157,
@@ -614,7 +735,8 @@
       "date_submitted": "2025-08-29 14:14:43",
       "date_last_activity": "2025-12-05 15:23:09",
       "last_modified": "2025-08-29 14:14:43",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/157"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/157",
+      "doi": null
     },
     {
       "id": 158,
@@ -625,7 +747,8 @@
       "date_submitted": "2025-08-28 08:57:23",
       "date_last_activity": "2025-12-05 15:23:10",
       "last_modified": "2025-09-27 14:29:59",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/158"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/158",
+      "doi": null
     },
     {
       "id": 156,
@@ -636,7 +759,8 @@
       "date_submitted": "2025-08-24 19:33:46",
       "date_last_activity": "2025-08-24 19:33:50",
       "last_modified": "2025-08-24 19:33:46",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/156"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/156",
+      "doi": null
     },
     {
       "id": 153,
@@ -647,7 +771,8 @@
       "date_submitted": "2025-08-08 05:49:03",
       "date_last_activity": "2025-08-08 05:49:10",
       "last_modified": "2025-08-08 05:49:03",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/153"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/153",
+      "doi": null
     },
     {
       "id": 155,
@@ -658,7 +783,8 @@
       "date_submitted": "2025-08-07 16:39:36",
       "date_last_activity": "2025-09-15 19:09:35",
       "last_modified": "2025-08-07 16:39:36",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/155"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/155",
+      "doi": null
     },
     {
       "id": 154,
@@ -669,7 +795,8 @@
       "date_submitted": "2025-08-05 09:33:29",
       "date_last_activity": "2025-12-05 15:23:11",
       "last_modified": "2025-08-05 09:33:29",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/154"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/154",
+      "doi": null
     },
     {
       "id": 152,
@@ -680,7 +807,8 @@
       "date_submitted": "2025-07-17 11:42:39",
       "date_last_activity": "2026-05-29 14:21:49",
       "last_modified": "2025-08-16 20:28:42",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/152"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/152",
+      "doi": null
     },
     {
       "id": 151,
@@ -691,7 +819,8 @@
       "date_submitted": "2025-07-15 07:45:04",
       "date_last_activity": "2025-12-05 15:23:12",
       "last_modified": "2025-07-15 07:45:04",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/151"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/151",
+      "doi": null
     },
     {
       "id": 148,
@@ -702,7 +831,8 @@
       "date_submitted": "2025-07-11 09:39:52",
       "date_last_activity": "2025-07-11 09:39:56",
       "last_modified": "2025-07-11 09:39:52",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/148"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/148",
+      "doi": null
     },
     {
       "id": 150,
@@ -713,7 +843,8 @@
       "date_submitted": "2025-07-09 02:11:07",
       "date_last_activity": "2025-07-16 19:08:50",
       "last_modified": "2025-07-09 02:11:07",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/150"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/150",
+      "doi": null
     },
     {
       "id": 149,
@@ -724,7 +855,8 @@
       "date_submitted": "2025-06-25 10:05:26",
       "date_last_activity": "2026-05-29 14:21:49",
       "last_modified": "2025-06-25 10:05:26",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/149"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/149",
+      "doi": null
     },
     {
       "id": 147,
@@ -735,7 +867,8 @@
       "date_submitted": "2025-06-07 17:29:07",
       "date_last_activity": "2025-12-05 15:23:13",
       "last_modified": "2025-07-27 17:35:09",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/147"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/147",
+      "doi": null
     },
     {
       "id": 146,
@@ -746,7 +879,8 @@
       "date_submitted": "2025-06-06 13:21:57",
       "date_last_activity": "2025-06-06 14:42:46",
       "last_modified": "2025-06-06 13:21:57",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/146"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/146",
+      "doi": null
     },
     {
       "id": 144,
@@ -757,7 +891,8 @@
       "date_submitted": "2025-05-08 14:09:51",
       "date_last_activity": "2025-12-05 15:23:14",
       "last_modified": "2025-05-08 14:09:51",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/144"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/144",
+      "doi": null
     },
     {
       "id": 143,
@@ -768,7 +903,8 @@
       "date_submitted": "2025-04-25 12:25:21",
       "date_last_activity": "2025-06-15 18:22:03",
       "last_modified": "2025-04-25 12:25:21",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/143"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/143",
+      "doi": null
     },
     {
       "id": 141,
@@ -779,7 +915,8 @@
       "date_submitted": "2025-04-14 15:27:35",
       "date_last_activity": "2025-04-23 20:31:07",
       "last_modified": "2025-04-23 20:21:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/141"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/141",
+      "doi": null
     },
     {
       "id": 140,
@@ -790,7 +927,8 @@
       "date_submitted": "2025-03-19 20:13:39",
       "date_last_activity": "2025-04-21 15:35:44",
       "last_modified": "2025-03-19 20:13:39",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/140"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/140",
+      "doi": null
     },
     {
       "id": 139,
@@ -801,7 +939,8 @@
       "date_submitted": "2025-03-17 09:12:13",
       "date_last_activity": "2025-06-06 14:42:47",
       "last_modified": "2025-05-05 16:31:05",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/139"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/139",
+      "doi": null
     },
     {
       "id": 134,
@@ -812,7 +951,8 @@
       "date_submitted": "2025-02-26 14:30:35",
       "date_last_activity": "2025-03-15 15:39:36",
       "last_modified": "2025-02-26 14:30:35",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/134"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/134",
+      "doi": null
     },
     {
       "id": 138,
@@ -823,7 +963,8 @@
       "date_submitted": "2025-02-16 20:39:23",
       "date_last_activity": "2025-06-06 14:42:48",
       "last_modified": "2025-03-15 16:38:02",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/138"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/138",
+      "doi": null
     },
     {
       "id": 137,
@@ -834,7 +975,8 @@
       "date_submitted": "2025-01-15 15:27:36",
       "date_last_activity": "2025-01-15 15:27:40",
       "last_modified": "2025-01-15 15:27:36",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/137"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/137",
+      "doi": null
     },
     {
       "id": 135,
@@ -845,7 +987,8 @@
       "date_submitted": "2024-12-16 07:32:09",
       "date_last_activity": "2025-06-06 14:42:49",
       "last_modified": "2024-12-16 07:32:09",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/135"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/135",
+      "doi": null
     },
     {
       "id": 133,
@@ -856,7 +999,8 @@
       "date_submitted": "2024-11-08 17:50:34",
       "date_last_activity": "2025-06-06 14:42:51",
       "last_modified": "2024-11-08 17:50:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/133"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/133",
+      "doi": null
     },
     {
       "id": 132,
@@ -867,7 +1011,8 @@
       "date_submitted": "2024-10-07 17:37:02",
       "date_last_activity": "2024-12-06 16:11:58",
       "last_modified": "2024-10-07 17:37:02",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/132"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/132",
+      "doi": null
     },
     {
       "id": 131,
@@ -878,7 +1023,8 @@
       "date_submitted": "2024-09-30 02:40:22",
       "date_last_activity": "2024-12-06 16:11:59",
       "last_modified": "2024-09-30 02:40:22",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/131"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/131",
+      "doi": null
     },
     {
       "id": 130,
@@ -889,7 +1035,8 @@
       "date_submitted": "2024-09-26 09:06:46",
       "date_last_activity": "2025-06-06 14:42:52",
       "last_modified": "2024-09-26 09:06:46",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/130"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/130",
+      "doi": null
     },
     {
       "id": 129,
@@ -900,7 +1047,8 @@
       "date_submitted": "2024-09-19 05:37:52",
       "date_last_activity": "2024-09-19 05:37:58",
       "last_modified": "2024-09-19 05:37:52",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/129"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/129",
+      "doi": null
     },
     {
       "id": 128,
@@ -911,7 +1059,8 @@
       "date_submitted": "2024-09-02 17:25:40",
       "date_last_activity": "2024-12-06 16:12:00",
       "last_modified": "2024-09-02 17:25:40",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/128"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/128",
+      "doi": null
     },
     {
       "id": 127,
@@ -922,7 +1071,8 @@
       "date_submitted": "2024-08-25 10:15:42",
       "date_last_activity": "2024-12-06 16:12:01",
       "last_modified": "2024-08-25 10:15:42",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/127"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/127",
+      "doi": null
     },
     {
       "id": 126,
@@ -933,7 +1083,8 @@
       "date_submitted": "2024-07-28 07:21:33",
       "date_last_activity": "2024-07-28 07:21:39",
       "last_modified": "2024-07-28 07:21:33",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/126"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/126",
+      "doi": null
     },
     {
       "id": 114,
@@ -944,7 +1095,8 @@
       "date_submitted": "2024-07-17 13:30:59",
       "date_last_activity": "2024-12-06 16:12:04",
       "last_modified": "2024-07-17 13:30:59",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/114"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/114",
+      "doi": null
     },
     {
       "id": 125,
@@ -955,7 +1107,8 @@
       "date_submitted": "2024-06-20 13:09:25",
       "date_last_activity": "2024-06-20 13:09:30",
       "last_modified": "2024-06-20 13:09:25",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/125"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/125",
+      "doi": null
     },
     {
       "id": 124,
@@ -966,7 +1119,8 @@
       "date_submitted": "2024-06-20 11:30:51",
       "date_last_activity": "2024-06-20 11:30:55",
       "last_modified": "2024-06-20 11:30:51",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/124"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/124",
+      "doi": null
     },
     {
       "id": 123,
@@ -977,7 +1131,8 @@
       "date_submitted": "2024-06-12 02:08:22",
       "date_last_activity": "2024-06-12 02:08:27",
       "last_modified": "2024-06-12 02:08:22",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/123"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/123",
+      "doi": null
     },
     {
       "id": 120,
@@ -988,7 +1143,8 @@
       "date_submitted": "2024-06-11 13:58:40",
       "date_last_activity": "2024-12-06 16:12:05",
       "last_modified": "2024-06-11 13:58:40",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/120"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/120",
+      "doi": null
     },
     {
       "id": 119,
@@ -999,7 +1155,8 @@
       "date_submitted": "2024-06-07 07:49:17",
       "date_last_activity": "2024-06-07 10:04:30",
       "last_modified": "2024-06-07 07:49:17",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/119"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/119",
+      "doi": null
     },
     {
       "id": 118,
@@ -1010,7 +1167,8 @@
       "date_submitted": "2024-05-30 18:31:23",
       "date_last_activity": "2024-12-06 16:12:06",
       "last_modified": "2024-07-24 18:23:11",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/118"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/118",
+      "doi": null
     },
     {
       "id": 117,
@@ -1021,7 +1179,8 @@
       "date_submitted": "2024-05-30 11:47:22",
       "date_last_activity": "2024-12-06 16:12:07",
       "last_modified": "2024-07-01 19:46:53",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/117"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/117",
+      "doi": null
     },
     {
       "id": 116,
@@ -1032,7 +1191,8 @@
       "date_submitted": "2024-05-29 20:27:23",
       "date_last_activity": "2024-12-06 16:12:08",
       "last_modified": "2024-06-11 15:43:33",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/116"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/116",
+      "doi": null
     },
     {
       "id": 113,
@@ -1043,7 +1203,8 @@
       "date_submitted": "2024-05-03 18:33:26",
       "date_last_activity": "2024-06-07 10:04:32",
       "last_modified": "2024-05-03 18:33:26",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/113"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/113",
+      "doi": null
     },
     {
       "id": 111,
@@ -1054,7 +1215,8 @@
       "date_submitted": "2024-04-09 05:27:27",
       "date_last_activity": "2024-06-07 10:04:33",
       "last_modified": "2024-04-17 01:48:57",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/111"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/111",
+      "doi": null
     },
     {
       "id": 110,
@@ -1065,7 +1227,8 @@
       "date_submitted": "2024-03-12 15:34:36",
       "date_last_activity": "2024-06-07 10:04:34",
       "last_modified": "2024-03-12 19:39:46",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/110"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/110",
+      "doi": null
     },
     {
       "id": 109,
@@ -1076,7 +1239,8 @@
       "date_submitted": "2024-02-14 12:05:05",
       "date_last_activity": "2024-06-07 10:04:35",
       "last_modified": "2024-02-14 18:02:43",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/109"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/109",
+      "doi": null
     },
     {
       "id": 108,
@@ -1087,7 +1251,8 @@
       "date_submitted": "2024-02-08 02:39:55",
       "date_last_activity": "2024-06-07 10:04:35",
       "last_modified": "2024-02-08 02:42:22",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/108"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/108",
+      "doi": null
     },
     {
       "id": 107,
@@ -1098,7 +1263,8 @@
       "date_submitted": "2024-01-12 17:16:13",
       "date_last_activity": "2024-03-04 20:20:46",
       "last_modified": "2024-02-26 19:32:41",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/107"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/107",
+      "doi": null
     },
     {
       "id": 106,
@@ -1109,7 +1275,8 @@
       "date_submitted": "2023-12-02 15:06:49",
       "date_last_activity": "2024-01-20 18:40:45",
       "last_modified": "2023-12-27 00:44:23",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/106"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/106",
+      "doi": null
     },
     {
       "id": 105,
@@ -1120,7 +1287,8 @@
       "date_submitted": "2023-12-01 19:11:44",
       "date_last_activity": "2023-12-03 03:34:16",
       "last_modified": "2023-12-01 19:11:44",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/105"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/105",
+      "doi": null
     },
     {
       "id": 104,
@@ -1131,7 +1299,8 @@
       "date_submitted": "2023-11-20 18:47:18",
       "date_last_activity": "2024-01-20 18:48:48",
       "last_modified": "2023-12-06 01:46:13",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/104"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/104",
+      "doi": null
     },
     {
       "id": 103,
@@ -1142,7 +1311,8 @@
       "date_submitted": "2023-09-20 13:14:08",
       "date_last_activity": "2023-12-03 03:34:19",
       "last_modified": "2023-09-21 19:47:32",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/103"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/103",
+      "doi": null
     },
     {
       "id": 102,
@@ -1153,7 +1323,8 @@
       "date_submitted": "2023-08-24 17:36:53",
       "date_last_activity": "2023-12-03 03:34:21",
       "last_modified": "2023-09-20 13:20:54",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/102"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/102",
+      "doi": null
     },
     {
       "id": 101,
@@ -1164,7 +1335,8 @@
       "date_submitted": "2023-07-31 17:54:03",
       "date_last_activity": "2023-08-22 19:41:44",
       "last_modified": "2023-08-01 13:35:38",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/101"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/101",
+      "doi": null
     },
     {
       "id": 100,
@@ -1175,7 +1347,8 @@
       "date_submitted": "2023-07-28 15:56:20",
       "date_last_activity": "2023-12-06 22:07:47",
       "last_modified": "2023-07-31 13:09:25",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/100"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/100",
+      "doi": null
     },
     {
       "id": 99,
@@ -1186,7 +1359,8 @@
       "date_submitted": "2023-07-13 18:14:53",
       "date_last_activity": "2023-12-03 03:34:22",
       "last_modified": "2023-07-13 19:29:10",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/99"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/99",
+      "doi": null
     },
     {
       "id": 98,
@@ -1197,7 +1371,8 @@
       "date_submitted": "2023-06-28 02:56:09",
       "date_last_activity": "2023-12-03 03:34:25",
       "last_modified": "2023-06-30 01:04:04",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/98"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/98",
+      "doi": null
     },
     {
       "id": 96,
@@ -1208,7 +1383,8 @@
       "date_submitted": "2023-06-26 15:16:39",
       "date_last_activity": "2023-08-05 14:06:00",
       "last_modified": "2023-06-30 01:00:43",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/96"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/96",
+      "doi": null
     },
     {
       "id": 95,
@@ -1219,7 +1395,8 @@
       "date_submitted": "2023-06-21 01:47:11",
       "date_last_activity": "2023-12-03 03:34:31",
       "last_modified": "2023-07-10 17:38:53",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/95"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/95",
+      "doi": null
     },
     {
       "id": 94,
@@ -1230,7 +1407,8 @@
       "date_submitted": "2023-06-02 18:37:54",
       "date_last_activity": "2023-06-02 19:50:48",
       "last_modified": "2023-06-02 18:37:54",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/94"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/94",
+      "doi": null
     },
     {
       "id": 93,
@@ -1241,7 +1419,8 @@
       "date_submitted": "2023-05-01 23:28:53",
       "date_last_activity": "2023-06-21 14:48:53",
       "last_modified": "2023-05-08 12:33:19",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/93"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/93",
+      "doi": null
     },
     {
       "id": 92,
@@ -1252,7 +1431,8 @@
       "date_submitted": "2023-04-28 19:32:07",
       "date_last_activity": "2023-06-02 20:03:49",
       "last_modified": "2023-04-28 19:32:07",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/92"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/92",
+      "doi": null
     },
     {
       "id": 91,
@@ -1263,7 +1443,8 @@
       "date_submitted": "2023-04-06 19:58:16",
       "date_last_activity": "2023-06-02 19:50:52",
       "last_modified": "2023-04-06 19:58:16",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/91"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/91",
+      "doi": null
     },
     {
       "id": 90,
@@ -1274,7 +1455,8 @@
       "date_submitted": "2023-03-17 16:29:38",
       "date_last_activity": "2023-06-02 19:51:01",
       "last_modified": "2023-03-18 14:11:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/90"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/90",
+      "doi": null
     },
     {
       "id": 89,
@@ -1285,7 +1467,8 @@
       "date_submitted": "2023-03-05 07:43:09",
       "date_last_activity": "2023-03-15 00:07:41",
       "last_modified": "2023-03-05 07:43:09",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/89"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/89",
+      "doi": null
     },
     {
       "id": 88,
@@ -1296,7 +1479,8 @@
       "date_submitted": "2023-02-23 20:57:24",
       "date_last_activity": "2023-06-02 19:51:02",
       "last_modified": "2023-03-09 23:32:08",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/88"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/88",
+      "doi": null
     },
     {
       "id": 87,
@@ -1307,7 +1491,8 @@
       "date_submitted": "2023-02-13 22:01:34",
       "date_last_activity": "2023-06-02 20:04:19",
       "last_modified": "2023-02-18 14:21:03",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/87"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/87",
+      "doi": null
     },
     {
       "id": 86,
@@ -1318,7 +1503,8 @@
       "date_submitted": "2023-02-08 16:22:16",
       "date_last_activity": "2023-06-02 19:51:13",
       "last_modified": "2023-02-09 20:38:54",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/86"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/86",
+      "doi": null
     },
     {
       "id": 85,
@@ -1329,7 +1515,8 @@
       "date_submitted": "2023-02-01 16:56:27",
       "date_last_activity": "2023-06-02 19:51:21",
       "last_modified": "2023-02-01 21:09:58",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/85"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/85",
+      "doi": null
     },
     {
       "id": 84,
@@ -1340,7 +1527,8 @@
       "date_submitted": "2023-01-31 21:52:02",
       "date_last_activity": "2023-12-03 03:34:32",
       "last_modified": "2023-08-12 15:33:29",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/84"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/84",
+      "doi": null
     },
     {
       "id": 83,
@@ -1351,7 +1539,8 @@
       "date_submitted": "2023-01-24 16:32:09",
       "date_last_activity": "2023-06-02 19:51:27",
       "last_modified": "2023-01-24 16:32:09",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/83"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/83",
+      "doi": null
     },
     {
       "id": 82,
@@ -1362,7 +1551,8 @@
       "date_submitted": "2023-01-21 05:21:15",
       "date_last_activity": "2023-04-10 18:28:16",
       "last_modified": "2023-02-26 22:06:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/82"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/82",
+      "doi": null
     },
     {
       "id": 81,
@@ -1373,7 +1563,8 @@
       "date_submitted": "2022-12-27 23:51:01",
       "date_last_activity": "2023-06-02 19:51:29",
       "last_modified": "2023-03-24 19:23:26",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/81"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/81",
+      "doi": null
     },
     {
       "id": 80,
@@ -1384,7 +1575,8 @@
       "date_submitted": "2022-12-11 17:50:48",
       "date_last_activity": "2023-06-02 19:51:42",
       "last_modified": "2023-02-01 01:43:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/80"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/80",
+      "doi": null
     },
     {
       "id": 78,
@@ -1395,7 +1587,8 @@
       "date_submitted": "2022-12-09 17:46:18",
       "date_last_activity": "2022-12-11 17:15:43",
       "last_modified": "2022-12-09 17:46:18",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/78"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/78",
+      "doi": null
     },
     {
       "id": 77,
@@ -1406,7 +1599,8 @@
       "date_submitted": "2022-12-09 17:41:36",
       "date_last_activity": "2022-12-11 17:17:40",
       "last_modified": "2022-12-09 17:41:36",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/77"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/77",
+      "doi": null
     },
     {
       "id": 76,
@@ -1417,7 +1611,8 @@
       "date_submitted": "2022-12-09 17:37:13",
       "date_last_activity": "2022-12-11 17:19:15",
       "last_modified": "2022-12-09 17:37:13",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/76"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/76",
+      "doi": null
     },
     {
       "id": 75,
@@ -1428,7 +1623,8 @@
       "date_submitted": "2022-11-15 20:31:02",
       "date_last_activity": "2023-06-02 20:04:39",
       "last_modified": "2022-11-16 03:49:57",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/75"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/75",
+      "doi": null
     },
     {
       "id": 74,
@@ -1439,7 +1635,8 @@
       "date_submitted": "2022-11-15 06:22:10",
       "date_last_activity": "2022-12-09 17:47:08",
       "last_modified": "2022-11-16 03:44:24",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/74"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/74",
+      "doi": null
     },
     {
       "id": 73,
@@ -1450,7 +1647,8 @@
       "date_submitted": "2022-11-14 18:48:02",
       "date_last_activity": "2023-06-02 19:51:44",
       "last_modified": "2022-12-11 17:29:19",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/73"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/73",
+      "doi": null
     },
     {
       "id": 72,
@@ -1461,7 +1659,8 @@
       "date_submitted": "2022-11-11 15:33:34",
       "date_last_activity": "2022-11-30 18:12:21",
       "last_modified": "2022-11-11 15:33:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/72"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/72",
+      "doi": null
     },
     {
       "id": 70,
@@ -1472,7 +1671,8 @@
       "date_submitted": "2022-10-05 10:43:26",
       "date_last_activity": "2022-11-30 18:12:21",
       "last_modified": "2022-10-05 10:43:26",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/70"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/70",
+      "doi": null
     },
     {
       "id": 69,
@@ -1483,7 +1683,8 @@
       "date_submitted": "2022-08-26 00:36:19",
       "date_last_activity": "2022-11-30 18:12:23",
       "last_modified": "2022-08-27 17:18:06",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/69"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/69",
+      "doi": null
     },
     {
       "id": 68,
@@ -1494,7 +1695,8 @@
       "date_submitted": "2022-08-08 18:57:35",
       "date_last_activity": "2023-04-07 17:15:25",
       "last_modified": "2022-08-10 15:31:24",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/68"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/68",
+      "doi": null
     },
     {
       "id": 67,
@@ -1505,7 +1707,8 @@
       "date_submitted": "2022-08-05 19:11:12",
       "date_last_activity": "2022-11-30 18:12:32",
       "last_modified": "2022-08-12 02:37:48",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/67"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/67",
+      "doi": null
     },
     {
       "id": 66,
@@ -1516,7 +1719,8 @@
       "date_submitted": "2022-07-08 00:55:14",
       "date_last_activity": "2022-11-30 18:12:34",
       "last_modified": "2022-07-08 13:46:38",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/66"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/66",
+      "doi": null
     },
     {
       "id": 65,
@@ -1527,7 +1731,8 @@
       "date_submitted": "2022-06-29 12:14:57",
       "date_last_activity": "2022-07-01 18:39:30",
       "last_modified": "2022-06-29 12:14:57",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/65"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/65",
+      "doi": null
     },
     {
       "id": 64,
@@ -1538,7 +1743,8 @@
       "date_submitted": "2022-06-03 17:14:58",
       "date_last_activity": "2022-11-15 12:49:35",
       "last_modified": "2022-10-16 18:08:49",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/64"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/64",
+      "doi": null
     },
     {
       "id": 63,
@@ -1549,7 +1755,8 @@
       "date_submitted": "2022-05-11 02:51:52",
       "date_last_activity": "2022-07-01 18:39:30",
       "last_modified": "2022-05-11 15:24:58",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/63"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/63",
+      "doi": null
     },
     {
       "id": 62,
@@ -1560,7 +1767,8 @@
       "date_submitted": "2022-05-09 08:41:31",
       "date_last_activity": "2022-07-01 18:39:30",
       "last_modified": "2022-05-09 16:28:03",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/62"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/62",
+      "doi": null
     },
     {
       "id": 61,
@@ -1571,7 +1779,8 @@
       "date_submitted": "2022-05-01 19:08:34",
       "date_last_activity": "2022-07-01 18:39:31",
       "last_modified": "2022-05-01 19:08:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/61"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/61",
+      "doi": null
     },
     {
       "id": 60,
@@ -1582,7 +1791,8 @@
       "date_submitted": "2022-03-01 17:51:10",
       "date_last_activity": "2022-11-30 18:12:45",
       "last_modified": "2022-04-15 19:08:16",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/60"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/60",
+      "doi": null
     },
     {
       "id": 59,
@@ -1593,7 +1803,8 @@
       "date_submitted": "2022-01-09 16:07:34",
       "date_last_activity": "2022-07-01 18:39:31",
       "last_modified": "2022-03-02 01:14:10",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/59"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/59",
+      "doi": null
     },
     {
       "id": 57,
@@ -1604,7 +1815,8 @@
       "date_submitted": "2021-12-03 14:50:51",
       "date_last_activity": "2021-12-03 15:49:36",
       "last_modified": "2021-12-03 14:50:51",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/57"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/57",
+      "doi": null
     },
     {
       "id": 56,
@@ -1615,7 +1827,8 @@
       "date_submitted": "2021-07-08 13:26:08",
       "date_last_activity": "2021-12-03 15:49:37",
       "last_modified": "2021-07-08 13:35:01",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/56"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/56",
+      "doi": null
     },
     {
       "id": 55,
@@ -1626,7 +1839,8 @@
       "date_submitted": "2021-07-07 19:34:12",
       "date_last_activity": "2021-12-03 15:49:37",
       "last_modified": "2021-07-08 01:44:21",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/55"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/55",
+      "doi": null
     },
     {
       "id": 54,
@@ -1637,7 +1851,8 @@
       "date_submitted": "2021-07-05 20:01:49",
       "date_last_activity": "2021-12-03 15:49:37",
       "last_modified": "2021-11-06 21:26:17",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/54"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/54",
+      "doi": null
     },
     {
       "id": 53,
@@ -1648,7 +1863,8 @@
       "date_submitted": "2021-06-14 16:40:25",
       "date_last_activity": "2021-12-03 15:49:38",
       "last_modified": "2021-06-30 19:28:54",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/53"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/53",
+      "doi": null
     },
     {
       "id": 50,
@@ -1659,7 +1875,8 @@
       "date_submitted": "2021-05-28 18:51:28",
       "date_last_activity": "2021-05-28 19:05:45",
       "last_modified": "2021-05-28 18:51:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/50"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/50",
+      "doi": null
     },
     {
       "id": 49,
@@ -1670,7 +1887,8 @@
       "date_submitted": "2021-04-22 23:18:13",
       "date_last_activity": "2021-05-28 19:05:45",
       "last_modified": "2021-04-23 14:44:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/49"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/49",
+      "doi": null
     },
     {
       "id": 48,
@@ -1681,7 +1899,8 @@
       "date_submitted": "2021-04-16 14:00:55",
       "date_last_activity": "2021-05-28 19:05:45",
       "last_modified": "2021-04-25 17:34:56",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/48"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/48",
+      "doi": null
     },
     {
       "id": 47,
@@ -1692,7 +1911,8 @@
       "date_submitted": "2021-04-09 20:10:46",
       "date_last_activity": "2021-05-28 19:05:45",
       "last_modified": "2021-04-09 23:29:52",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/47"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/47",
+      "doi": null
     },
     {
       "id": 46,
@@ -1703,7 +1923,8 @@
       "date_submitted": "2021-03-12 16:45:19",
       "date_last_activity": "2021-05-28 19:05:46",
       "last_modified": "2021-03-12 19:01:14",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/46"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/46",
+      "doi": null
     },
     {
       "id": 44,
@@ -1714,7 +1935,8 @@
       "date_submitted": "2021-01-06 18:31:53",
       "date_last_activity": "2021-05-28 19:05:46",
       "last_modified": "2021-04-23 18:41:34",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/44"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/44",
+      "doi": null
     },
     {
       "id": 43,
@@ -1725,7 +1947,8 @@
       "date_submitted": "2020-12-18 15:01:45",
       "date_last_activity": "2021-05-28 19:05:46",
       "last_modified": "2021-01-04 14:50:20",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/43"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/43",
+      "doi": null
     },
     {
       "id": 41,
@@ -1736,7 +1959,8 @@
       "date_submitted": "2020-12-15 23:10:32",
       "date_last_activity": "2023-12-22 15:01:35",
       "last_modified": "2021-01-29 16:55:33",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/41"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/41",
+      "doi": null
     },
     {
       "id": 40,
@@ -1747,7 +1971,8 @@
       "date_submitted": "2020-12-04 20:19:40",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/40"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/40",
+      "doi": null
     },
     {
       "id": 39,
@@ -1758,7 +1983,8 @@
       "date_submitted": "2020-12-04 20:10:48",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/39"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/39",
+      "doi": null
     },
     {
       "id": 38,
@@ -1769,7 +1995,8 @@
       "date_submitted": "2020-12-04 20:02:31",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/38"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/38",
+      "doi": null
     },
     {
       "id": 34,
@@ -1780,7 +2007,8 @@
       "date_submitted": "2020-11-13 21:01:21",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/34"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/34",
+      "doi": null
     },
     {
       "id": 33,
@@ -1791,7 +2019,8 @@
       "date_submitted": "2020-11-02 17:08:46",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/33"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/33",
+      "doi": null
     },
     {
       "id": 32,
@@ -1802,7 +2031,8 @@
       "date_submitted": "2020-10-21 00:27:21",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/32"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/32",
+      "doi": null
     },
     {
       "id": 31,
@@ -1813,7 +2043,8 @@
       "date_submitted": "2020-09-19 02:49:37",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/31"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/31",
+      "doi": null
     },
     {
       "id": 27,
@@ -1824,7 +2055,8 @@
       "date_submitted": "2020-06-08 21:42:08",
       "date_last_activity": "2020-12-04 21:18:28",
       "last_modified": "2020-12-04 21:18:28",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/27"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/27",
+      "doi": null
     },
     {
       "id": 26,
@@ -1835,7 +2067,8 @@
       "date_submitted": "2020-06-08 21:20:16",
       "date_last_activity": "2020-09-27 16:36:14",
       "last_modified": "2020-09-27 16:36:14",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/26"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/26",
+      "doi": null
     },
     {
       "id": 24,
@@ -1846,7 +2079,8 @@
       "date_submitted": "2020-06-02 02:50:38",
       "date_last_activity": "2020-06-02 05:29:37",
       "last_modified": "2020-06-02 05:29:37",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/24"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/24",
+      "doi": null
     },
     {
       "id": 23,
@@ -1857,7 +2091,8 @@
       "date_submitted": "2020-06-02 02:34:52",
       "date_last_activity": "2020-06-02 05:29:38",
       "last_modified": "2020-06-02 05:29:38",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/23"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/23",
+      "doi": null
     },
     {
       "id": 22,
@@ -1868,7 +2103,8 @@
       "date_submitted": "2020-06-02 02:24:43",
       "date_last_activity": "2020-06-02 05:29:38",
       "last_modified": "2020-06-02 05:29:38",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/22"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/22",
+      "doi": null
     },
     {
       "id": 20,
@@ -1879,7 +2115,8 @@
       "date_submitted": "2020-05-14 19:05:41",
       "date_last_activity": "2020-09-19 02:16:53",
       "last_modified": "2020-09-19 02:16:53",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/20"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/20",
+      "doi": null
     },
     {
       "id": 19,
@@ -1890,7 +2127,8 @@
       "date_submitted": "2020-05-10 18:17:31",
       "date_last_activity": "2022-11-15 12:48:56",
       "last_modified": "2021-05-28 18:43:29",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/19"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/19",
+      "doi": null
     },
     {
       "id": 18,
@@ -1901,7 +2139,8 @@
       "date_submitted": "2020-04-24 23:51:32",
       "date_last_activity": "2020-06-02 05:29:38",
       "last_modified": "2020-06-02 05:29:38",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/18"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/18",
+      "doi": null
     },
     {
       "id": 17,
@@ -1912,7 +2151,8 @@
       "date_submitted": "2020-02-07 17:24:36",
       "date_last_activity": "2020-06-03 20:46:02",
       "last_modified": "2020-06-03 20:46:03",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/17"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/17",
+      "doi": null
     },
     {
       "id": 16,
@@ -1923,7 +2163,8 @@
       "date_submitted": "2020-01-08 00:18:52",
       "date_last_activity": "2020-06-02 05:29:37",
       "last_modified": "2020-06-02 05:29:37",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/16"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/16",
+      "doi": null
     },
     {
       "id": 14,
@@ -1934,7 +2175,8 @@
       "date_submitted": "2019-11-25 15:17:59",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/14"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/14",
+      "doi": null
     },
     {
       "id": 11,
@@ -1945,7 +2187,8 @@
       "date_submitted": "2019-10-01 14:08:21",
       "date_last_activity": "2020-09-25 16:49:08",
       "last_modified": "2020-09-25 16:49:08",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/11"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/11",
+      "doi": null
     },
     {
       "id": 10,
@@ -1956,7 +2199,8 @@
       "date_submitted": "2019-09-10 07:53:01",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/10"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/10",
+      "doi": null
     },
     {
       "id": 9,
@@ -1967,7 +2211,8 @@
       "date_submitted": "2019-09-08 16:19:07",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/9"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/9",
+      "doi": null
     },
     {
       "id": 8,
@@ -1978,7 +2223,8 @@
       "date_submitted": "2019-08-21 10:13:56",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/8"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/8",
+      "doi": null
     },
     {
       "id": 6,
@@ -1989,7 +2235,8 @@
       "date_submitted": "2019-08-12 08:01:15",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/6"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/6",
+      "doi": null
     },
     {
       "id": 7,
@@ -2000,7 +2247,8 @@
       "date_submitted": "2019-08-11 20:34:52",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/7"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/7",
+      "doi": null
     },
     {
       "id": 5,
@@ -2011,7 +2259,8 @@
       "date_submitted": "2019-07-22 08:35:37",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/5"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/5",
+      "doi": null
     },
     {
       "id": 4,
@@ -2022,7 +2271,8 @@
       "date_submitted": "2019-04-09 12:56:08",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/4"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/4",
+      "doi": null
     },
     {
       "id": 2,
@@ -2033,7 +2283,8 @@
       "date_submitted": "2019-03-29 11:59:55",
       "date_last_activity": "2019-11-25 15:26:45",
       "last_modified": "2019-11-25 15:26:45",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/2"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/2",
+      "doi": null
     },
     {
       "id": 1,
@@ -2044,25 +2295,26 @@
       "date_submitted": "2019-03-08 11:16:20",
       "date_last_activity": "2019-11-04 12:26:39",
       "last_modified": "2019-11-04 12:26:39",
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/1"
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/1",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
-    "Draft": 13,
-    "Declined": 52,
-    "Published": 105
+    "Published": 115,
+    "Draft": 6,
+    "Declined": 54
   },
   "submission_stage_breakdown": {
-    "Copyediting": 28,
-    "Production": 88,
-    "Submission": 27,
-    "Published": 27
+    "Published": 37,
+    "Copyediting": 29,
+    "Submission": 29,
+    "Production": 80
   },
   "user_stats": [
     {
       "id": "total",
       "name": "All Users",
-      "value": 282
+      "value": 285
     },
     {
       "id": 1,
@@ -2087,17 +2339,17 @@
     {
       "id": 65536,
       "name": "Author",
-      "value": 144
+      "value": 147
     },
     {
       "id": 4096,
       "name": "Reviewer",
-      "value": 149
+      "value": 151
     },
     {
       "id": 1048576,
       "name": "Reader",
-      "value": 176
+      "value": 178
     },
     {
       "id": 2097152,
@@ -2110,12 +2362,12 @@
       "id": 41,
       "title": "Extraction and Analysis of Eugenol from Cloves",
       "authors": "DeFrancesco",
-      "abstract_views": 6024,
-      "galley_views": 23906,
-      "pdf_views": 23906,
+      "abstract_views": 6091,
+      "galley_views": 24096,
+      "pdf_views": 24096,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 29930,
+      "total_views": 30187,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/41",
       "doi": null
     },
@@ -2123,12 +2375,12 @@
       "id": 17,
       "title": "Case Studies and Methods for Teaching Professional Ethics for Forensic Science Students",
       "authors": "Elkins et al.",
-      "abstract_views": 2033,
-      "galley_views": 5869,
-      "pdf_views": 5869,
+      "abstract_views": 2066,
+      "galley_views": 5941,
+      "pdf_views": 5941,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 7902,
+      "total_views": 8007,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/17",
       "doi": null
     },
@@ -2136,12 +2388,12 @@
       "id": 43,
       "title": "A Review of Existing Forensic Laboratory Education Research and Needs Assessment: Existing Forensic Laboratory Education Research and Needs Assessment",
       "authors": "Botch-Jones et al.",
-      "abstract_views": 3593,
-      "galley_views": 1639,
-      "pdf_views": 1639,
+      "abstract_views": 3668,
+      "galley_views": 1689,
+      "pdf_views": 1689,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 5232,
+      "total_views": 5357,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/43",
       "doi": null
     },
@@ -2149,51 +2401,51 @@
       "id": 85,
       "title": "Chemical imaging of latent fingerprints, paint chips, and fibers using µ-FTIR: An experiment for forensic chemistry and instrumental analysis courses",
       "authors": "Chamblee et al.",
-      "abstract_views": 3750,
-      "galley_views": 1291,
-      "pdf_views": 1291,
+      "abstract_views": 3803,
+      "galley_views": 1362,
+      "pdf_views": 1362,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 5041,
+      "total_views": 5165,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/85",
-      "doi": null
-    },
-    {
-      "id": 44,
-      "title": "Key to the forensically important beetle (Insecta: Coleoptera) families of North America",
-      "authors": "Weidner et al.",
-      "abstract_views": 1115,
-      "galley_views": 3492,
-      "pdf_views": 3492,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 4607,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/44",
       "doi": null
     },
     {
       "id": 27,
       "title": "Cold case review & analysis: Constructivist learning in forensic science through collaboration with law enforcement agencies.",
       "authors": "Fortney et al.",
-      "abstract_views": 1192,
-      "galley_views": 3388,
-      "pdf_views": 3388,
+      "abstract_views": 1223,
+      "galley_views": 3544,
+      "pdf_views": 3544,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 4580,
+      "total_views": 4767,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/27",
+      "doi": null
+    },
+    {
+      "id": 44,
+      "title": "Key to the forensically important beetle (Insecta: Coleoptera) families of North America",
+      "authors": "Weidner et al.",
+      "abstract_views": 1149,
+      "galley_views": 3604,
+      "pdf_views": 3604,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 4753,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/44",
       "doi": null
     },
     {
       "id": 131,
       "title": "Forensic Science Education and Training in Hong Kong – Opportunities and Potential Challenges",
       "authors": "Mak",
-      "abstract_views": 669,
-      "galley_views": 3306,
-      "pdf_views": 3306,
+      "abstract_views": 688,
+      "galley_views": 3343,
+      "pdf_views": 3343,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3975,
+      "total_views": 4031,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/131",
       "doi": null
     },
@@ -2201,12 +2453,12 @@
       "id": 7,
       "title": "Appropriate Education Alters Perceptions of Forensic Science and Guides Career Selection",
       "authors": "Bridge et al.",
-      "abstract_views": 1073,
-      "galley_views": 2276,
-      "pdf_views": 2276,
+      "abstract_views": 1100,
+      "galley_views": 2340,
+      "pdf_views": 2340,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3349,
+      "total_views": 3440,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/7",
       "doi": null
     },
@@ -2214,12 +2466,12 @@
       "id": 91,
       "title": "Teaching forensic entomology with common grocery items: Decomposition and insect succession studies ",
       "authors": "Bauer et al.",
-      "abstract_views": 658,
-      "galley_views": 2650,
-      "pdf_views": 2650,
+      "abstract_views": 675,
+      "galley_views": 2702,
+      "pdf_views": 2702,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3308,
+      "total_views": 3377,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/91",
       "doi": null
     },
@@ -2227,12 +2479,12 @@
       "id": 8,
       "title": "The Staten Island Tech Nutshell Studies: Using Content-Rich Project Based Learning in an Introductory Forensic Science Class",
       "authors": "Brandon",
-      "abstract_views": 1557,
-      "galley_views": 1725,
-      "pdf_views": 1725,
+      "abstract_views": 1584,
+      "galley_views": 1772,
+      "pdf_views": 1772,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3282,
+      "total_views": 3356,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/8",
       "doi": null
     },
@@ -2240,12 +2492,12 @@
       "id": 6,
       "title": "Construction and Characterization of an Inexpensive Electrostatic Lifter",
       "authors": "Sykes",
-      "abstract_views": 676,
-      "galley_views": 2565,
-      "pdf_views": 2565,
+      "abstract_views": 693,
+      "galley_views": 2658,
+      "pdf_views": 2658,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 3241,
+      "total_views": 3351,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/6",
       "doi": null
     },
@@ -2253,51 +2505,51 @@
       "id": 4,
       "title": "Cognitive Miscues Call For Investigative Precautions",
       "authors": "Starling et al.",
-      "abstract_views": 503,
-      "galley_views": 2493,
-      "pdf_views": 2493,
+      "abstract_views": 518,
+      "galley_views": 2604,
+      "pdf_views": 2604,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2996,
+      "total_views": 3122,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/4",
-      "doi": null
-    },
-    {
-      "id": 24,
-      "title": "Towards understanding how to instruct students in dichotomous identification keys in a mixed STEM forensic science education environment.",
-      "authors": "Stamper et al.",
-      "abstract_views": 1054,
-      "galley_views": 1858,
-      "pdf_views": 1858,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 2912,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/24",
       "doi": null
     },
     {
       "id": 81,
       "title": "A review of forensic science peer-reviewed primary literature: A guide for students and professionals",
       "authors": "Stacey et al.",
-      "abstract_views": 735,
-      "galley_views": 2161,
-      "pdf_views": 2161,
+      "abstract_views": 745,
+      "galley_views": 2235,
+      "pdf_views": 2235,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2896,
+      "total_views": 2980,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/81",
+      "doi": null
+    },
+    {
+      "id": 24,
+      "title": "Towards understanding how to instruct students in dichotomous identification keys in a mixed STEM forensic science education environment.",
+      "authors": "Stamper et al.",
+      "abstract_views": 1070,
+      "galley_views": 1900,
+      "pdf_views": 1900,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2970,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/24",
       "doi": null
     },
     {
       "id": 2,
       "title": "Nuclear Forensics: History, Selected Cases, Curriculum, Internship and Training Opportunities and Expert Witness Testimony",
       "authors": "Elkins",
-      "abstract_views": 576,
-      "galley_views": 2140,
-      "pdf_views": 2140,
+      "abstract_views": 589,
+      "galley_views": 2206,
+      "pdf_views": 2206,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2716,
+      "total_views": 2795,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/2",
       "doi": null
     },
@@ -2305,12 +2557,12 @@
       "id": 46,
       "title": "Perceptions of a program approach to virtual laboratory provision for analytical and bioanalytical sciences",
       "authors": "Bassindale et al.",
-      "abstract_views": 1395,
-      "galley_views": 1313,
-      "pdf_views": 1313,
+      "abstract_views": 1416,
+      "galley_views": 1352,
+      "pdf_views": 1352,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2708,
+      "total_views": 2768,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/46",
       "doi": null
     },
@@ -2318,12 +2570,12 @@
       "id": 61,
       "title": "An Objective and Statistical Approach to Microscopic Human Hair Comparison: A Laboratory Exercise for the Forensic Science Undergraduate and Graduate Student",
       "authors": "Redman et al.",
-      "abstract_views": 734,
-      "galley_views": 1659,
-      "pdf_views": 1659,
+      "abstract_views": 753,
+      "galley_views": 1765,
+      "pdf_views": 1765,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2393,
+      "total_views": 2518,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/61",
       "doi": null
     },
@@ -2331,12 +2583,12 @@
       "id": 67,
       "title": "Pseudo-clandestine grave identification and excavation laboratory project",
       "authors": "Henson et al.",
-      "abstract_views": 417,
-      "galley_views": 1903,
-      "pdf_views": 1903,
+      "abstract_views": 427,
+      "galley_views": 1968,
+      "pdf_views": 1968,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2320,
+      "total_views": 2395,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/67",
       "doi": null
     },
@@ -2344,90 +2596,103 @@
       "id": 83,
       "title": "Martha Goddard: The woman who revolutionized sexual assault forensics",
       "authors": "Jeter et al.",
-      "abstract_views": 571,
-      "galley_views": 1727,
-      "pdf_views": 1727,
+      "abstract_views": 587,
+      "galley_views": 1784,
+      "pdf_views": 1784,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2298,
+      "total_views": 2371,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/83",
-      "doi": null
-    },
-    {
-      "id": 73,
-      "title": "Alternatives to in-person mock trials in forensic science education",
-      "authors": "Mabry et al.",
-      "abstract_views": 936,
-      "galley_views": 1264,
-      "pdf_views": 1264,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 2200,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/73",
       "doi": null
     },
     {
       "id": 114,
       "title": "Laboratory Curriculum for a Survey of Forensic Chemistry",
       "authors": "Elkins",
-      "abstract_views": 772,
-      "galley_views": 1383,
-      "pdf_views": 1383,
+      "abstract_views": 791,
+      "galley_views": 1487,
+      "pdf_views": 1487,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 2155,
+      "total_views": 2278,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/114",
+      "doi": null
+    },
+    {
+      "id": 73,
+      "title": "Alternatives to in-person mock trials in forensic science education",
+      "authors": "Mabry et al.",
+      "abstract_views": 953,
+      "galley_views": 1310,
+      "pdf_views": 1310,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2263,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/73",
       "doi": null
     },
     {
       "id": 84,
       "title": "Optimized Forensic Laboratory Analyses of Painted Art",
       "authors": "Brasuel et al.",
-      "abstract_views": 705,
-      "galley_views": 1280,
-      "pdf_views": 1280,
+      "abstract_views": 727,
+      "galley_views": 1363,
+      "pdf_views": 1363,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1985,
+      "total_views": 2090,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/84",
-      "doi": null
-    },
-    {
-      "id": 47,
-      "title": "Forensic Science Information Seeking Behaviors",
-      "authors": "Sarah Bankston et al.",
-      "abstract_views": 1060,
-      "galley_views": 883,
-      "pdf_views": 883,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1943,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/47",
       "doi": null
     },
     {
       "id": 158,
       "title": "Demonstrating internal ballistics principles using a DIY airgun: An educational laboratory experiment",
       "authors": "Mohd Yusof et al.",
-      "abstract_views": 777,
-      "galley_views": 1153,
-      "pdf_views": 1153,
+      "abstract_views": 815,
+      "galley_views": 1210,
+      "pdf_views": 1210,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1930,
+      "total_views": 2025,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/158",
+      "doi": null
+    },
+    {
+      "id": 47,
+      "title": "Forensic Science Information Seeking Behaviors",
+      "authors": "Sarah Bankston et al.",
+      "abstract_views": 1087,
+      "galley_views": 921,
+      "pdf_views": 921,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2008,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/47",
+      "doi": null
+    },
+    {
+      "id": 127,
+      "title": "Authentic Assessment: Using Authentic Assessment to Foster and Improve Learning Through a Mock Crime Scene Final Exam in a High School and College Level Forensic Science Course",
+      "authors": "Rubins",
+      "abstract_views": 1007,
+      "galley_views": 982,
+      "pdf_views": 982,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1989,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/127",
       "doi": null
     },
     {
       "id": 69,
       "title": "A laboratory stations activity provides a rigorous, hands-on introduction to concepts and techniques in forensic anthropology in an introductory forensic science course",
       "authors": "Brandon",
-      "abstract_views": 592,
-      "galley_views": 1317,
-      "pdf_views": 1317,
+      "abstract_views": 609,
+      "galley_views": 1361,
+      "pdf_views": 1361,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1909,
+      "total_views": 1970,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/69",
       "doi": null
     },
@@ -2435,64 +2700,64 @@
       "id": 49,
       "title": "Approaches for teaching forensic body fluids analysis for remote learning",
       "authors": "Elkins et al.",
-      "abstract_views": 993,
-      "galley_views": 915,
-      "pdf_views": 915,
+      "abstract_views": 1013,
+      "galley_views": 946,
+      "pdf_views": 946,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1908,
+      "total_views": 1959,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/49",
-      "doi": null
-    },
-    {
-      "id": 127,
-      "title": "Authentic Assessment: Using Authentic Assessment to Foster and Improve Learning Through a Mock Crime Scene Final Exam in a High School and College Level Forensic Science Course",
-      "authors": "Rubins",
-      "abstract_views": 975,
-      "galley_views": 920,
-      "pdf_views": 920,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1895,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/127",
-      "doi": null
-    },
-    {
-      "id": 90,
-      "title": "Forensic method validation: piloting a new course to increase student skills for the forensic science workforce",
-      "authors": "Conte",
-      "abstract_views": 934,
-      "galley_views": 921,
-      "pdf_views": 921,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1855,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/90",
       "doi": null
     },
     {
       "id": 18,
       "title": "Simulation of population sampling and allele frequency, linkage equilibrium, and random match probability calculations",
       "authors": "Zeller et al.",
-      "abstract_views": 513,
-      "galley_views": 1317,
-      "pdf_views": 1317,
+      "abstract_views": 522,
+      "galley_views": 1389,
+      "pdf_views": 1389,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1830,
+      "total_views": 1911,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/18",
+      "doi": null
+    },
+    {
+      "id": 90,
+      "title": "Forensic method validation: piloting a new course to increase student skills for the forensic science workforce",
+      "authors": "Conte",
+      "abstract_views": 940,
+      "galley_views": 964,
+      "pdf_views": 964,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1904,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/90",
+      "doi": null
+    },
+    {
+      "id": 116,
+      "title": "Morphoscopic Examination to Estimate Sex in Forensic Anthropology: An Approach in Laboratory Teaching",
+      "authors": "Zhang et al.",
+      "abstract_views": 378,
+      "galley_views": 1494,
+      "pdf_views": 1494,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1872,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/116",
       "doi": null
     },
     {
       "id": 86,
       "title": "Whodunnit? Increasing student and community engagement with a Murder Mystery event",
       "authors": "Wooldridge et al.",
-      "abstract_views": 1198,
-      "galley_views": 601,
-      "pdf_views": 601,
+      "abstract_views": 1232,
+      "galley_views": 638,
+      "pdf_views": 638,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1799,
+      "total_views": 1870,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/86",
       "doi": null
     },
@@ -2500,77 +2765,64 @@
       "id": 102,
       "title": "Experiential Learning in Forensic Science at the University of Toronto Mississauga: The Merits of a Forensic Crime Scene House ",
       "authors": "Novroski et al.",
-      "abstract_views": 634,
-      "galley_views": 1159,
-      "pdf_views": 1159,
+      "abstract_views": 659,
+      "galley_views": 1204,
+      "pdf_views": 1204,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1793,
+      "total_views": 1863,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/102",
-      "doi": null
-    },
-    {
-      "id": 116,
-      "title": "Morphoscopic Examination to Estimate Sex in Forensic Anthropology: An Approach in Laboratory Teaching",
-      "authors": "Zhang et al.",
-      "abstract_views": 364,
-      "galley_views": 1424,
-      "pdf_views": 1424,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1788,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/116",
       "doi": null
     },
     {
       "id": 22,
       "title": "FauxDIS: A Searchable Forensic DNA Database to Support Experiential Learning",
       "authors": "Branski et al.",
-      "abstract_views": 774,
-      "galley_views": 983,
-      "pdf_views": 983,
+      "abstract_views": 792,
+      "galley_views": 1033,
+      "pdf_views": 1033,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1757,
+      "total_views": 1825,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/22",
-      "doi": null
-    },
-    {
-      "id": 9,
-      "title": "An Engaging Lesson Model for Biological Evidence Collection Training for DNA",
-      "authors": "Tupper et al.",
-      "abstract_views": 881,
-      "galley_views": 866,
-      "pdf_views": 866,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1747,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/9",
       "doi": null
     },
     {
       "id": 59,
       "title": "Transitioning a mock crime scene for remote learning",
       "authors": "Farah et al.",
-      "abstract_views": 719,
-      "galley_views": 1011,
-      "pdf_views": 1011,
+      "abstract_views": 745,
+      "galley_views": 1069,
+      "pdf_views": 1069,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1730,
+      "total_views": 1814,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/59",
+      "doi": null
+    },
+    {
+      "id": 9,
+      "title": "An Engaging Lesson Model for Biological Evidence Collection Training for DNA",
+      "authors": "Tupper et al.",
+      "abstract_views": 902,
+      "galley_views": 894,
+      "pdf_views": 894,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1796,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/9",
       "doi": null
     },
     {
       "id": 60,
       "title": "Review of grounded theory-mixed methods analysis and potential application to forensic science education research and practice",
       "authors": "Botch-Jones et al.",
-      "abstract_views": 1021,
-      "galley_views": 661,
-      "pdf_views": 661,
+      "abstract_views": 1034,
+      "galley_views": 680,
+      "pdf_views": 680,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1682,
+      "total_views": 1714,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/60",
       "doi": null
     },
@@ -2578,12 +2830,12 @@
       "id": 111,
       "title": "Fostering Engagement and Learning in a Forensic Science Course",
       "authors": "Krishnamurthy",
-      "abstract_views": 834,
-      "galley_views": 797,
-      "pdf_views": 797,
+      "abstract_views": 853,
+      "galley_views": 840,
+      "pdf_views": 840,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1631,
+      "total_views": 1693,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/111",
       "doi": null
     },
@@ -2591,51 +2843,51 @@
       "id": 33,
       "title": "Crafting an Effective Virtual Classroom in the COVID-19 Pandemic",
       "authors": "Connon et al.",
-      "abstract_views": 918,
-      "galley_views": 701,
-      "pdf_views": 701,
+      "abstract_views": 941,
+      "galley_views": 729,
+      "pdf_views": 729,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1619,
+      "total_views": 1670,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/33",
-      "doi": null
-    },
-    {
-      "id": 31,
-      "title": "What is the CURE for limited DNA?  A forensic science course focused on NGS",
-      "authors": "Elkins et al.",
-      "abstract_views": 755,
-      "galley_views": 855,
-      "pdf_views": 855,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1610,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/31",
       "doi": null
     },
     {
       "id": 55,
       "title": "FauxDIS: an Interactive Online Forensic DNA Profile Database",
       "authors": "Hall et al.",
-      "abstract_views": 607,
-      "galley_views": 990,
-      "pdf_views": 990,
+      "abstract_views": 628,
+      "galley_views": 1036,
+      "pdf_views": 1036,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1597,
+      "total_views": 1664,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/55",
+      "doi": null
+    },
+    {
+      "id": 31,
+      "title": "What is the CURE for limited DNA?  A forensic science course focused on NGS",
+      "authors": "Elkins et al.",
+      "abstract_views": 772,
+      "galley_views": 891,
+      "pdf_views": 891,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1663,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/31",
       "doi": null
     },
     {
       "id": 138,
       "title": "A Comparative Study of Self-Confidence and Future Outlook among Forensic Science Students",
       "authors": "Bechard et al.",
-      "abstract_views": 905,
-      "galley_views": 639,
-      "pdf_views": 639,
+      "abstract_views": 937,
+      "galley_views": 675,
+      "pdf_views": 675,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1544,
+      "total_views": 1612,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/138",
       "doi": null
     },
@@ -2643,12 +2895,12 @@
       "id": 62,
       "title": "Strategies for teaching an online forensic science course during the pandemic",
       "authors": "Krishnamurthy",
-      "abstract_views": 582,
-      "galley_views": 948,
-      "pdf_views": 948,
+      "abstract_views": 603,
+      "galley_views": 988,
+      "pdf_views": 988,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1530,
+      "total_views": 1591,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/62",
       "doi": null
     },
@@ -2656,51 +2908,51 @@
       "id": 135,
       "title": "From Simulation to Capstone: Implementing Virtual Autopsy Software in Forensic Science Education",
       "authors": "Brothers-Gray et al.",
-      "abstract_views": 442,
-      "galley_views": 1084,
-      "pdf_views": 1084,
+      "abstract_views": 456,
+      "galley_views": 1131,
+      "pdf_views": 1131,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1526,
+      "total_views": 1587,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/135",
-      "doi": null
-    },
-    {
-      "id": 16,
-      "title": "Thawing Cold Cases in the Classroom",
-      "authors": "Rippy",
-      "abstract_views": 595,
-      "galley_views": 913,
-      "pdf_views": 913,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1508,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/16",
       "doi": null
     },
     {
       "id": 68,
       "title": "Student preparation, perceptions, and persistence in a newly accredited undergraduate forensic science program",
       "authors": "Buffalini et al.",
-      "abstract_views": 726,
-      "galley_views": 777,
-      "pdf_views": 777,
+      "abstract_views": 749,
+      "galley_views": 819,
+      "pdf_views": 819,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1503,
+      "total_views": 1568,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/68",
+      "doi": null
+    },
+    {
+      "id": 16,
+      "title": "Thawing Cold Cases in the Classroom",
+      "authors": "Rippy",
+      "abstract_views": 614,
+      "galley_views": 945,
+      "pdf_views": 945,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1559,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/16",
       "doi": null
     },
     {
       "id": 117,
       "title": "Utilization of the ‘World of Guns’ in Firearms Examination Courses",
       "authors": "Spaulding",
-      "abstract_views": 364,
-      "galley_views": 1124,
-      "pdf_views": 1124,
+      "abstract_views": 385,
+      "galley_views": 1171,
+      "pdf_views": 1171,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1488,
+      "total_views": 1556,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/117",
       "doi": null
     },
@@ -2708,12 +2960,12 @@
       "id": 34,
       "title": "Fostering Small Group Discussion in an Online Instrumental Analysis Course using Google Docs",
       "authors": "Tran et al.",
-      "abstract_views": 775,
-      "galley_views": 709,
-      "pdf_views": 709,
+      "abstract_views": 801,
+      "galley_views": 747,
+      "pdf_views": 747,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1484,
+      "total_views": 1548,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/34",
       "doi": null
     },
@@ -2721,51 +2973,51 @@
       "id": 40,
       "title": "Integrating course-based undergraduate research experiences (CUREs) in advanced forensic science curriculum as an active learning strategy",
       "authors": "Coticone et al.",
-      "abstract_views": 571,
-      "galley_views": 879,
-      "pdf_views": 879,
+      "abstract_views": 595,
+      "galley_views": 916,
+      "pdf_views": 916,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1450,
+      "total_views": 1511,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/40",
-      "doi": null
-    },
-    {
-      "id": 23,
-      "title": "Errata:  Construction and Characterization of an Inexpensive Electrostatic Lifter",
-      "authors": "Chohan et al.",
-      "abstract_views": 589,
-      "galley_views": 843,
-      "pdf_views": 843,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1432,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/23",
       "doi": null
     },
     {
       "id": 154,
       "title": "Beyond the body farm: Building a campus-based outdoor forensic lab",
       "authors": "Jones et al.",
-      "abstract_views": 342,
-      "galley_views": 1073,
-      "pdf_views": 1073,
+      "abstract_views": 365,
+      "galley_views": 1124,
+      "pdf_views": 1124,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1415,
+      "total_views": 1489,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/154",
+      "doi": null
+    },
+    {
+      "id": 23,
+      "title": "Errata:  Construction and Characterization of an Inexpensive Electrostatic Lifter",
+      "authors": "Chohan et al.",
+      "abstract_views": 598,
+      "galley_views": 877,
+      "pdf_views": 877,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1475,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/23",
       "doi": null
     },
     {
       "id": 63,
       "title": "How to Get Away with Murder: An Inquiry Driven Interdisciplinary Approach to Teaching Bone Decomposition in the High School Classroom",
       "authors": "Parker Stuart et al.",
-      "abstract_views": 654,
-      "galley_views": 738,
-      "pdf_views": 738,
+      "abstract_views": 682,
+      "galley_views": 769,
+      "pdf_views": 769,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1392,
+      "total_views": 1451,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/63",
       "doi": null
     },
@@ -2773,12 +3025,12 @@
       "id": 53,
       "title": "Pivoting remote: techniques for teaching forensic science utilizing virtual student-led case studies in a blend flex mode",
       "authors": "Coticone et al.",
-      "abstract_views": 648,
-      "galley_views": 712,
-      "pdf_views": 712,
+      "abstract_views": 665,
+      "galley_views": 747,
+      "pdf_views": 747,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1360,
+      "total_views": 1412,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/53",
       "doi": null
     },
@@ -2786,64 +3038,25 @@
       "id": 128,
       "title": "The Impact of Attendance on Academic Performance in Forensic Science Undergraduate Programs: A Cohort Analysis",
       "authors": "Preece",
-      "abstract_views": 743,
-      "galley_views": 616,
-      "pdf_views": 616,
+      "abstract_views": 759,
+      "galley_views": 650,
+      "pdf_views": 650,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1359,
+      "total_views": 1409,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/128",
-      "doi": null
-    },
-    {
-      "id": 48,
-      "title": "A Break from the Zoom - Using a Students Home Environment to Teach Forensic Science Interpretation during the Covid-19 pandemic: None",
-      "authors": "Tidy et al.",
-      "abstract_views": 796,
-      "galley_views": 546,
-      "pdf_views": 546,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1342,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/48",
-      "doi": null
-    },
-    {
-      "id": 95,
-      "title": "Engaging Students in Forensic Anthropology Learning:  A Comprehensive Pedagogical Model  ",
-      "authors": "Zhang et al.",
-      "abstract_views": 500,
-      "galley_views": 807,
-      "pdf_views": 807,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1307,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/95",
-      "doi": null
-    },
-    {
-      "id": 133,
-      "title": "A Collaborative Model to Standardize Forensic DNA Education and Training in the Academic and Professional Environment",
-      "authors": "Elkins",
-      "abstract_views": 628,
-      "galley_views": 672,
-      "pdf_views": 672,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1300,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/133",
       "doi": null
     },
     {
       "id": 176,
       "title": "Using Memes to Surface and Support Assessment Emotion in Mock Courtroom Assessments within the Forensic Sciences",
       "authors": "Mullen et al.",
-      "abstract_views": 616,
-      "galley_views": 680,
-      "pdf_views": 680,
+      "abstract_views": 652,
+      "galley_views": 748,
+      "pdf_views": 748,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1296,
+      "total_views": 1400,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/176",
       "doi": null
     },
@@ -2851,25 +3064,77 @@
       "id": 120,
       "title": "Veterinary Forensic Investigations: A Novel Introductory Forensics Course Designed for Veterinary Students Preparing to Enter General Clinical Practice",
       "authors": "Brower et al.",
-      "abstract_views": 360,
-      "galley_views": 935,
-      "pdf_views": 935,
+      "abstract_views": 377,
+      "galley_views": 1017,
+      "pdf_views": 1017,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1295,
+      "total_views": 1394,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/120",
+      "doi": null
+    },
+    {
+      "id": 48,
+      "title": "A Break from the Zoom - Using a Students Home Environment to Teach Forensic Science Interpretation during the Covid-19 pandemic: None",
+      "authors": "Tidy et al.",
+      "abstract_views": 813,
+      "galley_views": 569,
+      "pdf_views": 569,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1382,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/48",
+      "doi": null
+    },
+    {
+      "id": 95,
+      "title": "Engaging Students in Forensic Anthropology Learning:  A Comprehensive Pedagogical Model  ",
+      "authors": "Zhang et al.",
+      "abstract_views": 523,
+      "galley_views": 842,
+      "pdf_views": 842,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1365,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/95",
+      "doi": null
+    },
+    {
+      "id": 172,
+      "title": "Future-Proofing Forensic Science Education: Enhancing Student Experience Through Course Redesign and Industry-Driven Learning",
+      "authors": "Seale et al.",
+      "abstract_views": 753,
+      "galley_views": 611,
+      "pdf_views": 611,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1364,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/172",
+      "doi": null
+    },
+    {
+      "id": 133,
+      "title": "A Collaborative Model to Standardize Forensic DNA Education and Training in the Academic and Professional Environment",
+      "authors": "Elkins",
+      "abstract_views": 650,
+      "galley_views": 707,
+      "pdf_views": 707,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1357,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/133",
       "doi": null
     },
     {
       "id": 162,
       "title": "Real or Replicated: The use of human remains as pedagogic resources in forensic anthropology higher education",
       "authors": "Goodison et al.",
-      "abstract_views": 513,
-      "galley_views": 752,
-      "pdf_views": 752,
+      "abstract_views": 540,
+      "galley_views": 808,
+      "pdf_views": 808,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1265,
+      "total_views": 1348,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/162",
       "doi": null
     },
@@ -2877,12 +3142,12 @@
       "id": 132,
       "title": "Advancing Forensics Pedagogy: A Pathway to Quality Matters Course Certification",
       "authors": "Heston",
-      "abstract_views": 565,
-      "galley_views": 695,
-      "pdf_views": 695,
+      "abstract_views": 590,
+      "galley_views": 741,
+      "pdf_views": 741,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1260,
+      "total_views": 1331,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/132",
       "doi": null
     },
@@ -2890,77 +3155,64 @@
       "id": 98,
       "title": "Inclusion of LGBTQ+ topics in Forensic Science Education",
       "authors": "Sawyer",
-      "abstract_views": 520,
-      "galley_views": 739,
-      "pdf_views": 739,
+      "abstract_views": 535,
+      "galley_views": 757,
+      "pdf_views": 757,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1259,
+      "total_views": 1292,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/98",
-      "doi": null
-    },
-    {
-      "id": 172,
-      "title": "Future-Proofing Forensic Science Education: Enhancing Student Experience Through Course Redesign and Industry-Driven Learning",
-      "authors": "Seale et al.",
-      "abstract_views": 694,
-      "galley_views": 539,
-      "pdf_views": 539,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1233,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/172",
-      "doi": null
-    },
-    {
-      "id": 66,
-      "title": "Linking the Forensic Biology classroom to the courtroom",
-      "authors": "Coyle",
-      "abstract_views": 531,
-      "galley_views": 680,
-      "pdf_views": 680,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1211,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/66",
-      "doi": null
-    },
-    {
-      "id": 93,
-      "title": "The power of out of school engagements: Developing high school students’ identities as forensic scientists",
-      "authors": "Croce et al.",
-      "abstract_views": 579,
-      "galley_views": 623,
-      "pdf_views": 623,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1202,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/93",
       "doi": null
     },
     {
       "id": 178,
       "title": "When the Items Fail the Test: Prevalence of Item-writing Flaws in Multiple-choice Questions used in Introductory Forensic Science Courses",
       "authors": "Rios et al.",
-      "abstract_views": 545,
-      "galley_views": 640,
-      "pdf_views": 640,
+      "abstract_views": 581,
+      "galley_views": 711,
+      "pdf_views": 711,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1185,
+      "total_views": 1292,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/178",
+      "doi": null
+    },
+    {
+      "id": 93,
+      "title": "The power of out of school engagements: Developing high school students’ identities as forensic scientists",
+      "authors": "Croce et al.",
+      "abstract_views": 593,
+      "galley_views": 659,
+      "pdf_views": 659,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1252,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/93",
+      "doi": null
+    },
+    {
+      "id": 66,
+      "title": "Linking the Forensic Biology classroom to the courtroom",
+      "authors": "Coyle",
+      "abstract_views": 546,
+      "galley_views": 699,
+      "pdf_views": 699,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1245,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/66",
       "doi": null
     },
     {
       "id": 118,
       "title": "Virtual Reality in Higher Education",
       "authors": "Brothers-Gray et al.",
-      "abstract_views": 372,
-      "galley_views": 778,
-      "pdf_views": 778,
+      "abstract_views": 387,
+      "galley_views": 822,
+      "pdf_views": 822,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1150,
+      "total_views": 1209,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/118",
       "doi": null
     },
@@ -2968,12 +3220,12 @@
       "id": 54,
       "title": "Evaluation of a Relay-Style Format for Experiments in an Undergraduate Trace Evidence Laboratory Course",
       "authors": "Tran et al.",
-      "abstract_views": 438,
-      "galley_views": 675,
-      "pdf_views": 675,
+      "abstract_views": 460,
+      "galley_views": 702,
+      "pdf_views": 702,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1113,
+      "total_views": 1162,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/54",
       "doi": null
     },
@@ -2981,25 +3233,38 @@
       "id": 32,
       "title": "Remotely teaching a large enrollment introduction to forensic science course.",
       "authors": "Londino-Smolar",
-      "abstract_views": 558,
-      "galley_views": 523,
-      "pdf_views": 523,
+      "abstract_views": 574,
+      "galley_views": 568,
+      "pdf_views": 568,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1081,
+      "total_views": 1142,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/32",
+      "doi": null
+    },
+    {
+      "id": 174,
+      "title": "A Modular Course in Art Forgery: Interdisciplinary Approaches in Forensic Science Education",
+      "authors": "Bedijn et al.",
+      "abstract_views": 582,
+      "galley_views": 540,
+      "pdf_views": 540,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1122,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/174",
       "doi": null
     },
     {
       "id": 39,
       "title": "How COVID has Transformed the Landscape of Forensic Science Education",
       "authors": "Kochis",
-      "abstract_views": 509,
-      "galley_views": 555,
-      "pdf_views": 555,
+      "abstract_views": 527,
+      "galley_views": 585,
+      "pdf_views": 585,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1064,
+      "total_views": 1112,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/39",
       "doi": null
     },
@@ -3007,129 +3272,116 @@
       "id": 56,
       "title": "Creating, Implementing, and Evaluating Forensics Activities Kits in a Remote Learning Modality",
       "authors": "Bunting",
-      "abstract_views": 451,
-      "galley_views": 600,
-      "pdf_views": 600,
+      "abstract_views": 471,
+      "galley_views": 626,
+      "pdf_views": 626,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 1051,
+      "total_views": 1097,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/56",
-      "doi": null
-    },
-    {
-      "id": 139,
-      "title": "Laboratory Procedure for Microchemical Crystal Tests of Inorganic Ions",
-      "authors": "Zdobylak et al.",
-      "abstract_views": 447,
-      "galley_views": 588,
-      "pdf_views": 588,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1035,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/139",
-      "doi": null
-    },
-    {
-      "id": 70,
-      "title": "Personal identification and ethical values",
-      "authors": "Zangari",
-      "abstract_views": 437,
-      "galley_views": 589,
-      "pdf_views": 589,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1026,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/70",
-      "doi": null
-    },
-    {
-      "id": 5,
-      "title": "Using mammalian skulls to enhance undergraduate research on skeletal trauma in a forensic anthropology course.",
-      "authors": "Henson",
-      "abstract_views": 383,
-      "galley_views": 620,
-      "pdf_views": 620,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 1003,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/5",
-      "doi": null
-    },
-    {
-      "id": 174,
-      "title": "A Modular Course in Art Forgery: Interdisciplinary Approaches in Forensic Science Education",
-      "authors": "Bedijn et al.",
-      "abstract_views": 537,
-      "galley_views": 458,
-      "pdf_views": 458,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 995,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/174",
-      "doi": null
-    },
-    {
-      "id": 99,
-      "title": "Utilization of a Mock Forensic Biology Case to Advance Learning and Skill Development in the Undergraduate Classroom",
-      "authors": "Novroski",
-      "abstract_views": 433,
-      "galley_views": 556,
-      "pdf_views": 556,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 989,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/99",
       "doi": null
     },
     {
       "id": 149,
       "title": "Quantitative Analysis of 4-Benzyloxybenzoic Acid in Simulated Urine: An Undergraduate Forensic Analysis Experiment",
       "authors": "Zapien",
-      "abstract_views": 586,
-      "galley_views": 395,
-      "pdf_views": 395,
+      "abstract_views": 614,
+      "galley_views": 473,
+      "pdf_views": 473,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 981,
+      "total_views": 1087,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/149",
       "doi": null
     },
     {
-      "id": 88,
-      "title": "Meeting the standards during a global pandemic: A mixed methods study of  FEPAC accredited forensic science educational programs",
-      "authors": "Jones",
-      "abstract_views": 496,
-      "galley_views": 482,
-      "pdf_views": 482,
+      "id": 139,
+      "title": "Laboratory Procedure for Microchemical Crystal Tests of Inorganic Ions",
+      "authors": "Zdobylak et al.",
+      "abstract_views": 457,
+      "galley_views": 629,
+      "pdf_views": 629,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 978,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/88",
+      "total_views": 1086,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/139",
+      "doi": null
+    },
+    {
+      "id": 5,
+      "title": "Using mammalian skulls to enhance undergraduate research on skeletal trauma in a forensic anthropology course.",
+      "authors": "Henson",
+      "abstract_views": 404,
+      "galley_views": 671,
+      "pdf_views": 671,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1075,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/5",
+      "doi": null
+    },
+    {
+      "id": 70,
+      "title": "Personal identification and ethical values",
+      "authors": "Zangari",
+      "abstract_views": 456,
+      "galley_views": 612,
+      "pdf_views": 612,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1068,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/70",
+      "doi": null
+    },
+    {
+      "id": 99,
+      "title": "Utilization of a Mock Forensic Biology Case to Advance Learning and Skill Development in the Undergraduate Classroom",
+      "authors": "Novroski",
+      "abstract_views": 447,
+      "galley_views": 582,
+      "pdf_views": 582,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1029,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/99",
       "doi": null
     },
     {
       "id": 103,
       "title": "Enrichment of Forensic Science Employability Skills through a Turing Placement Opportunity in Brazil",
       "authors": "Flavia Belchior de Andrade et al.",
-      "abstract_views": 484,
-      "galley_views": 491,
-      "pdf_views": 491,
+      "abstract_views": 494,
+      "galley_views": 511,
+      "pdf_views": 511,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 975,
+      "total_views": 1005,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/103",
+      "doi": null
+    },
+    {
+      "id": 88,
+      "title": "Meeting the standards during a global pandemic: A mixed methods study of  FEPAC accredited forensic science educational programs",
+      "authors": "Jones",
+      "abstract_views": 506,
+      "galley_views": 497,
+      "pdf_views": 497,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 1003,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/88",
       "doi": null
     },
     {
       "id": 10,
       "title": "Skin Biology for the Forensic Scientist",
       "authors": "Coyle",
-      "abstract_views": 382,
-      "galley_views": 532,
-      "pdf_views": 532,
+      "abstract_views": 395,
+      "galley_views": 561,
+      "pdf_views": 561,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 914,
+      "total_views": 956,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/10",
       "doi": null
     },
@@ -3137,51 +3389,51 @@
       "id": 113,
       "title": "A Study of Data Sharing by Authors Published in Scientific Journals",
       "authors": "Wallace IV et al.",
-      "abstract_views": 361,
-      "galley_views": 534,
-      "pdf_views": 534,
+      "abstract_views": 376,
+      "galley_views": 571,
+      "pdf_views": 571,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 895,
+      "total_views": 947,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/113",
-      "doi": null
-    },
-    {
-      "id": 163,
-      "title": "The value and importance of conducting forensic  science research with undergraduate students",
-      "authors": "Gemmellaro et al.",
-      "abstract_views": 411,
-      "galley_views": 457,
-      "pdf_views": 457,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 868,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/163",
       "doi": null
     },
     {
       "id": 152,
       "title": "An Undergraduate Experiment for Identifying Cotinine in Simulated Urine Using ELISA Screening and GC-MS Confirmation",
       "authors": "Zapien et al.",
-      "abstract_views": 574,
-      "galley_views": 279,
-      "pdf_views": 279,
+      "abstract_views": 603,
+      "galley_views": 329,
+      "pdf_views": 329,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 853,
+      "total_views": 932,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/152",
+      "doi": null
+    },
+    {
+      "id": 163,
+      "title": "The value and importance of conducting forensic  science research with undergraduate students",
+      "authors": "Gemmellaro et al.",
+      "abstract_views": 418,
+      "galley_views": 474,
+      "pdf_views": 474,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 892,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/163",
       "doi": null
     },
     {
       "id": 100,
       "title": "What Every Forensic Provider Should Know that Few Academic Programs Teach",
       "authors": "Gestring",
-      "abstract_views": 435,
-      "galley_views": 416,
-      "pdf_views": 416,
+      "abstract_views": 450,
+      "galley_views": 440,
+      "pdf_views": 440,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 851,
+      "total_views": 890,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/100",
       "doi": null
     },
@@ -3189,51 +3441,51 @@
       "id": 130,
       "title": "Grossed out to Engrossed: Experiential Learning Shifts Student Attitudes on Forensic Entomology",
       "authors": "Cooper et al.",
-      "abstract_views": 373,
-      "galley_views": 460,
-      "pdf_views": 460,
+      "abstract_views": 394,
+      "galley_views": 490,
+      "pdf_views": 490,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 833,
+      "total_views": 884,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/130",
-      "doi": null
-    },
-    {
-      "id": 65,
-      "title": "Seeking Lab Experiments for General Forensic Science Courses",
-      "authors": "Elkins et al.",
-      "abstract_views": 377,
-      "galley_views": 442,
-      "pdf_views": 442,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 819,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/65",
       "doi": null
     },
     {
       "id": 109,
       "title": "Forensic Dental Education and Training in Singapore - An Evolution Over the Past Two Decades: Forensic Dental Education and Training in Singapore ",
       "authors": "Chong",
-      "abstract_views": 291,
-      "galley_views": 527,
-      "pdf_views": 527,
+      "abstract_views": 307,
+      "galley_views": 556,
+      "pdf_views": 556,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 818,
+      "total_views": 863,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/109",
+      "doi": null
+    },
+    {
+      "id": 65,
+      "title": "Seeking Lab Experiments for General Forensic Science Courses",
+      "authors": "Elkins et al.",
+      "abstract_views": 389,
+      "galley_views": 469,
+      "pdf_views": 469,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 858,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/65",
       "doi": null
     },
     {
       "id": 147,
       "title": "DiamondTM Nucleic Acid Dye demonstration to visualize DNA on nonporous surfaces of simulated evidence",
       "authors": "Duchesne et al.",
-      "abstract_views": 350,
-      "galley_views": 433,
-      "pdf_views": 433,
+      "abstract_views": 373,
+      "galley_views": 483,
+      "pdf_views": 483,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 783,
+      "total_views": 856,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/147",
       "doi": null
     },
@@ -3241,51 +3493,51 @@
       "id": 168,
       "title": "A flipped classroom approach: Enhancing critical thinking with Poll Everywhere and question dissection techniques in undergraduate forensic science education",
       "authors": "Stringer et al.",
-      "abstract_views": 435,
-      "galley_views": 339,
-      "pdf_views": 339,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 774,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/168",
-      "doi": null
-    },
-    {
-      "id": 108,
-      "title": "The Growing Field of Veterinary Forensics: Who is Teaching it, Where is it Headed, and Why Should You Care",
-      "authors": "Brower",
-      "abstract_views": 375,
+      "abstract_views": 456,
       "galley_views": 385,
       "pdf_views": 385,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 760,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/108",
+      "total_views": 841,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/168",
       "doi": null
     },
     {
       "id": 80,
       "title": "Accelerator-based techniques: A multidisciplinary addition to revolutionize forensic science curricula for social justice? ",
       "authors": "Cloete",
-      "abstract_views": 327,
-      "galley_views": 425,
-      "pdf_views": 425,
+      "abstract_views": 370,
+      "galley_views": 454,
+      "pdf_views": 454,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 752,
+      "total_views": 824,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/80",
+      "doi": null
+    },
+    {
+      "id": 108,
+      "title": "The Growing Field of Veterinary Forensics: Who is Teaching it, Where is it Headed, and Why Should You Care",
+      "authors": "Brower",
+      "abstract_views": 397,
+      "galley_views": 406,
+      "pdf_views": 406,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 803,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/108",
       "doi": null
     },
     {
       "id": 146,
       "title": "AI Tools in Forensic Education",
       "authors": "Elkins et al.",
-      "abstract_views": 319,
-      "galley_views": 433,
-      "pdf_views": 433,
+      "abstract_views": 330,
+      "galley_views": 463,
+      "pdf_views": 463,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 752,
+      "total_views": 793,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/146",
       "doi": null
     },
@@ -3293,12 +3545,12 @@
       "id": 105,
       "title": "Fostering Diversity and Access in Forensic Science",
       "authors": "Elkins et al.",
-      "abstract_views": 395,
-      "galley_views": 342,
-      "pdf_views": 342,
+      "abstract_views": 407,
+      "galley_views": 365,
+      "pdf_views": 365,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 737,
+      "total_views": 772,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/105",
       "doi": null
     },
@@ -3306,38 +3558,25 @@
       "id": 57,
       "title": "Our Community Continues to Grow ",
       "authors": "Elkins et al.",
-      "abstract_views": 367,
-      "galley_views": 353,
-      "pdf_views": 353,
+      "abstract_views": 389,
+      "galley_views": 374,
+      "pdf_views": 374,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 720,
+      "total_views": 763,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/57",
-      "doi": null
-    },
-    {
-      "id": 38,
-      "title": "Scholarship in Times of Crisis",
-      "authors": "Brundage et al.",
-      "abstract_views": 310,
-      "galley_views": 399,
-      "pdf_views": 399,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 709,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/38",
       "doi": null
     },
     {
       "id": 14,
       "title": "Letter from the Editors",
       "authors": "Brundage et al.",
-      "abstract_views": 281,
-      "galley_views": 425,
-      "pdf_views": 425,
+      "abstract_views": 293,
+      "galley_views": 456,
+      "pdf_views": 456,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 706,
+      "total_views": 749,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/14",
       "doi": null
     },
@@ -3345,25 +3584,38 @@
       "id": 50,
       "title": "From the Editor's Desk",
       "authors": "Elkins et al.",
-      "abstract_views": 307,
-      "galley_views": 380,
-      "pdf_views": 380,
+      "abstract_views": 336,
+      "galley_views": 411,
+      "pdf_views": 411,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 687,
+      "total_views": 747,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/50",
+      "doi": null
+    },
+    {
+      "id": 38,
+      "title": "Scholarship in Times of Crisis",
+      "authors": "Brundage et al.",
+      "abstract_views": 322,
+      "galley_views": 422,
+      "pdf_views": 422,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 744,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/38",
       "doi": null
     },
     {
       "id": 94,
       "title": "Open Access Journals and Publishing ",
       "authors": "Elkins et al.",
-      "abstract_views": 380,
+      "abstract_views": 389,
       "galley_views": 65,
       "pdf_views": 0,
       "html_views": 0,
       "other_views": 65,
-      "total_views": 445,
+      "total_views": 454,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/94",
       "doi": null
     },
@@ -3371,12 +3623,12 @@
       "id": 119,
       "title": "Approaching AI in Teaching and Learning",
       "authors": "Elkins et al.",
-      "abstract_views": 374,
-      "galley_views": 295,
-      "pdf_views": 295,
+      "abstract_views": 385,
+      "galley_views": 310,
+      "pdf_views": 310,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 669,
+      "total_views": 695,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/119",
       "doi": null
     },
@@ -3384,12 +3636,12 @@
       "id": 20,
       "title": "Continuing to be Connected",
       "authors": "Elkins et al.",
-      "abstract_views": 274,
-      "galley_views": 391,
-      "pdf_views": 391,
+      "abstract_views": 280,
+      "galley_views": 414,
+      "pdf_views": 414,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 665,
+      "total_views": 694,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/20",
       "doi": null
     },
@@ -3397,51 +3649,51 @@
       "id": 72,
       "title": "Continuing education at professional association meetings",
       "authors": "Elkins et al.",
-      "abstract_views": 278,
-      "galley_views": 359,
-      "pdf_views": 359,
+      "abstract_views": 298,
+      "galley_views": 378,
+      "pdf_views": 378,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 637,
+      "total_views": 676,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/72",
-      "doi": null
-    },
-    {
-      "id": 144,
-      "title": "A virtual or in-person infrared spectroscopy laboratory activity for the analysis of fibers and understanding of spectral library searches",
-      "authors": "Doctor et al.",
-      "abstract_views": 248,
-      "galley_views": 384,
-      "pdf_views": 384,
-      "html_views": 0,
-      "other_views": 0,
-      "total_views": 632,
-      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/144",
       "doi": null
     },
     {
       "id": 157,
       "title": "Mutual gains in STEM classrooms: Assessing learning assistant (LA) integration in forensic chemistry education",
       "authors": "Ghasseminia et al.",
-      "abstract_views": 373,
-      "galley_views": 259,
-      "pdf_views": 259,
+      "abstract_views": 384,
+      "galley_views": 292,
+      "pdf_views": 292,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 632,
+      "total_views": 676,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/157",
+      "doi": null
+    },
+    {
+      "id": 144,
+      "title": "A virtual or in-person infrared spectroscopy laboratory activity for the analysis of fibers and understanding of spectral library searches",
+      "authors": "Doctor et al.",
+      "abstract_views": 257,
+      "galley_views": 412,
+      "pdf_views": 412,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 669,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/144",
       "doi": null
     },
     {
       "id": 151,
       "title": "Forensic biological laboratory teaching practices in the UK Higher Education sector: human, animal or something else?",
       "authors": "Page et al.",
-      "abstract_views": 314,
-      "galley_views": 312,
-      "pdf_views": 312,
+      "abstract_views": 324,
+      "galley_views": 345,
+      "pdf_views": 345,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 626,
+      "total_views": 669,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/151",
       "doi": null
     },
@@ -3449,12 +3701,12 @@
       "id": 110,
       "title": "Lebanese Women and the Scientific Profession: Social Challenges and Criminal Prospects",
       "authors": "Romanos",
-      "abstract_views": 259,
-      "galley_views": 360,
-      "pdf_views": 360,
+      "abstract_views": 271,
+      "galley_views": 388,
+      "pdf_views": 388,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 619,
+      "total_views": 659,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/110",
       "doi": null
     },
@@ -3462,13 +3714,143 @@
       "id": 159,
       "title": "Electronic notebooks in a classroom setting: Results from a senior-level forensic chemistry course",
       "authors": "Kooner et al.",
-      "abstract_views": 258,
-      "galley_views": 353,
-      "pdf_views": 353,
+      "abstract_views": 269,
+      "galley_views": 372,
+      "pdf_views": 372,
       "html_views": 0,
       "other_views": 0,
-      "total_views": 611,
+      "total_views": 641,
       "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/159",
+      "doi": null
+    },
+    {
+      "id": 184,
+      "title": "Using TPACK in the Development of an Investigative Genetic Genealogy Curriculum at West Virginia University",
+      "authors": "Whitney et al.",
+      "abstract_views": 2,
+      "galley_views": 14,
+      "pdf_views": 14,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 16,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/184",
+      "doi": null
+    },
+    {
+      "id": 180,
+      "title": "Generative Artificial Intelligence in Forensic Science Education: Pedagogical Opportunities, Risks, and Curriculum Implications",
+      "authors": "Kelsall et al.",
+      "abstract_views": 3,
+      "galley_views": 10,
+      "pdf_views": 10,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 13,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/180",
+      "doi": null
+    },
+    {
+      "id": 191,
+      "title": "Nailing the Scale Cast: Visualizing Hair Cuticle Patterns",
+      "authors": "Justice et al.",
+      "abstract_views": 2,
+      "galley_views": 5,
+      "pdf_views": 5,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 7,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/191",
+      "doi": null
+    },
+    {
+      "id": 183,
+      "title": "Integrating Audio Description into Virtual Reality Crime Scene Capstone Enhancing Accessibility and Forensic Communication Skills",
+      "authors": "Brothers-Gray et al.",
+      "abstract_views": 2,
+      "galley_views": 3,
+      "pdf_views": 3,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 5,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/183",
+      "doi": null
+    },
+    {
+      "id": 193,
+      "title": "A Browser-Based Virtual Comparison Microscope for Forensic Firearms Examination Education",
+      "authors": "Spaulding",
+      "abstract_views": 1,
+      "galley_views": 4,
+      "pdf_views": 4,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 5,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/193",
+      "doi": null
+    },
+    {
+      "id": 203,
+      "title": "<b>Academics and Practitioners Meet in Philadelphia</b>",
+      "authors": "Elkins et al.",
+      "abstract_views": 1,
+      "galley_views": 4,
+      "pdf_views": 4,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 5,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/203",
+      "doi": null
+    },
+    {
+      "id": 182,
+      "title": "Combined Narrative and Virtual Crime Scene Reconstruction in Forensic Science Education",
+      "authors": "Garrison et al.",
+      "abstract_views": 2,
+      "galley_views": 1,
+      "pdf_views": 1,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 3,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/182",
+      "doi": null
+    },
+    {
+      "id": 197,
+      "title": "A Safer, Greener, Low-Cost Passive Headspace Enrichment Experiment for Teaching Ignitable Liquid Residue Analysis by GC–MS",
+      "authors": "Schwartz et al.",
+      "abstract_views": 1,
+      "galley_views": 2,
+      "pdf_views": 2,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 3,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/197",
+      "doi": null
+    },
+    {
+      "id": 189,
+      "title": "Video-Based Familiarisation as a Technological Strategy for Reducing Courtroom Anxiety in Forensic Science Students Undertaking Mock Expert Witness Testimony: A Pilot Study",
+      "authors": "Brennan et al.",
+      "abstract_views": 1,
+      "galley_views": 1,
+      "pdf_views": 1,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/189",
+      "doi": null
+    },
+    {
+      "id": 190,
+      "title": "Synthetic Crime Scenes on Trial: A Generative-AI Assessment and Asynchronous Mock Trial for Teaching Defensible Expert Testimony in Forensic Science",
+      "authors": "Mozayani",
+      "abstract_views": 1,
+      "galley_views": 1,
+      "pdf_views": 1,
+      "html_views": 0,
+      "other_views": 0,
+      "total_views": 2,
+      "url_published": "https://jfse-ojs-tamu.tdl.org/jfse/article/view/190",
       "doi": null
     }
   ],
@@ -3479,8 +3861,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 3005,
-      "toc_views": 3005,
+      "total_views": 3055,
+      "toc_views": 3055,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/1"
     },
@@ -3490,9 +3872,9 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 2723,
-      "toc_views": 2255,
-      "issue_galley_views": 468,
+      "total_views": 2755,
+      "toc_views": 2279,
+      "issue_galley_views": 476,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/2"
     },
     {
@@ -3501,8 +3883,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 2222,
-      "toc_views": 2222,
+      "total_views": 2266,
+      "toc_views": 2266,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/4"
     },
@@ -3512,8 +3894,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 2048,
-      "toc_views": 2048,
+      "total_views": 2088,
+      "toc_views": 2088,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/3"
     },
@@ -3523,8 +3905,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1716,
-      "toc_views": 1716,
+      "total_views": 1741,
+      "toc_views": 1741,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/8"
     },
@@ -3534,8 +3916,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1418,
-      "toc_views": 1418,
+      "total_views": 1443,
+      "toc_views": 1443,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/6"
     },
@@ -3545,8 +3927,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1412,
-      "toc_views": 1412,
+      "total_views": 1438,
+      "toc_views": 1438,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/7"
     },
@@ -3556,8 +3938,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1353,
-      "toc_views": 1353,
+      "total_views": 1386,
+      "toc_views": 1386,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/5"
     },
@@ -3567,8 +3949,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 1334,
-      "toc_views": 1334,
+      "total_views": 1357,
+      "toc_views": 1357,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/9"
     },
@@ -3578,21 +3960,10 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 932,
-      "toc_views": 932,
+      "total_views": 961,
+      "toc_views": 961,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/11"
-    },
-    {
-      "id": 10,
-      "identification": "Vol. 6 No. 1 (2024): Journal of Forensic Science Education",
-      "volume": "",
-      "number": "",
-      "year": "",
-      "total_views": 864,
-      "toc_views": 864,
-      "issue_galley_views": 0,
-      "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/10"
     },
     {
       "id": 14,
@@ -3600,10 +3971,21 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 801,
-      "toc_views": 801,
+      "total_views": 901,
+      "toc_views": 901,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/14"
+    },
+    {
+      "id": 10,
+      "identification": "Vol. 6 No. 1 (2024): Journal of Forensic Science Education",
+      "volume": "",
+      "number": "",
+      "year": "",
+      "total_views": 883,
+      "toc_views": 883,
+      "issue_galley_views": 0,
+      "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/10"
     },
     {
       "id": 12,
@@ -3611,8 +3993,8 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 763,
-      "toc_views": 763,
+      "total_views": 788,
+      "toc_views": 788,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/12"
     },
@@ -3622,27 +4004,38 @@
       "volume": "",
       "number": "",
       "year": "",
-      "total_views": 627,
-      "toc_views": 627,
+      "total_views": 651,
+      "toc_views": 651,
       "issue_galley_views": 0,
       "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/13"
+    },
+    {
+      "id": 15,
+      "identification": "Vol. 8 No. 2 (2026): Journal of Forensic Science Education",
+      "volume": "",
+      "number": "",
+      "year": "",
+      "total_views": 4,
+      "toc_views": 4,
+      "issue_galley_views": 0,
+      "url": "https://jfse-ojs-tamu.tdl.org/jfse/issue/view/15"
     }
   ],
   "summary": {
-    "total_issues": 14,
-    "published_issues": 14,
+    "total_issues": 15,
+    "published_issues": 15,
     "unpublished_issues": 0,
-    "total_submissions": 170,
-    "published_submissions": 105,
-    "new_issues_in_period": 14,
-    "new_submissions_in_period": 170,
-    "total_view_count": 201468,
-    "total_abstract_views": 75629,
-    "total_galley_views": 125774,
-    "total_pdf_views": 125709,
+    "total_submissions": 175,
+    "published_submissions": 115,
+    "new_issues_in_period": 15,
+    "new_submissions_in_period": 175,
+    "total_view_count": 208611,
+    "total_abstract_views": 77864,
+    "total_galley_views": 130682,
+    "total_pdf_views": 130617,
     "total_html_views": 0,
     "total_other_views": 65,
-    "total_issue_views": 21218,
-    "total_users": 282
+    "total_issue_views": 21717,
+    "total_users": 285
   }
 }

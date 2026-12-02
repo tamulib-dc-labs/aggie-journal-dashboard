@@ -1,24 +1,297 @@
 {
   "site_name": "elapbj",
-  "fetched_at": "2026-11-23T12:22:26Z",
-  "issns": [],
-  "source": null,
+  "fetched_at": "2026-12-02T01:27:06Z",
+  "issns": [
+    "2473-6570"
+  ],
+  "source": {
+    "openalex_id": "S4387288022",
+    "url": "https://openalex.org/S4387288022",
+    "display_name": "Education Law and Policy Briefs Journal",
+    "issn_l": "2473-6570",
+    "issn": [
+      "2473-6570"
+    ],
+    "host_organization": "Texas A&M University",
+    "homepage_url": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "topics": [
+      {
+        "name": "Legal Issues in Education",
+        "count": 4
+      },
+      {
+        "name": "Educational Assessment and Improvement",
+        "count": 2
+      },
+      {
+        "name": "Educational Leadership and Practices",
+        "count": 2
+      },
+      {
+        "name": "Obesity, Physical Activity, Diet",
+        "count": 1
+      },
+      {
+        "name": "Online and Blended Learning",
+        "count": 1
+      },
+      {
+        "name": "Multilingual Education and Policy",
+        "count": 1
+      },
+      {
+        "name": "Higher Education Research Studies",
+        "count": 1
+      },
+      {
+        "name": "Criminal Justice and Corrections Analysis",
+        "count": 1
+      },
+      {
+        "name": "School Choice and Performance",
+        "count": 1
+      },
+      {
+        "name": "Behavioral and Psychological Studies",
+        "count": 1
+      }
+    ]
+  },
   "coverage": {
-    "ojs_articles_with_doi": 0,
-    "matched_by_doi": 0,
+    "ojs_articles_with_doi": 8,
+    "matched_by_doi": 8,
     "unmatched_dois": 0,
-    "openalex_works": 0,
+    "openalex_works": 8,
     "openalex_works_without_ojs_match": 0
   },
   "totals": {
-    "works": 0,
-    "cited_by_count": 0
+    "works": 8,
+    "cited_by_count": 1,
+    "h_index": 1,
+    "i10_index": 0,
+    "two_year_mean_citedness": 0.0
   },
-  "counts_by_year": [],
-  "top_topics": [],
-  "top_fields": [],
-  "top_institutions": [],
-  "top_countries": [],
-  "works": [],
+  "counts_by_year": [
+    {
+      "year": 2017,
+      "works_count": 1,
+      "oa_works_count": 1,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2022,
+      "works_count": 1,
+      "oa_works_count": 1,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2024,
+      "works_count": 2,
+      "oa_works_count": 2,
+      "cited_by_count": 0
+    },
+    {
+      "year": 2026,
+      "works_count": 4,
+      "oa_works_count": 4,
+      "cited_by_count": 0
+    }
+  ],
+  "top_topics": [
+    {
+      "name": "Legal Issues in Education",
+      "count": 2
+    },
+    {
+      "name": "Online and Blended Learning",
+      "count": 1
+    },
+    {
+      "name": "Education Discipline and Inequality",
+      "count": 1
+    },
+    {
+      "name": "Obesity, Physical Activity, Diet",
+      "count": 1
+    },
+    {
+      "name": "Educational Assessment and Improvement",
+      "count": 1
+    },
+    {
+      "name": "Higher Education Research Studies",
+      "count": 1
+    },
+    {
+      "name": "Multilingual Education and Policy",
+      "count": 1
+    }
+  ],
+  "top_fields": [
+    {
+      "name": "Social Sciences",
+      "count": 7
+    },
+    {
+      "name": "Medicine",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "name": "Texas A&M University",
+      "count": 2
+    },
+    {
+      "name": "University of Oklahoma",
+      "count": 1
+    },
+    {
+      "name": "University of Virginia",
+      "count": 1
+    },
+    {
+      "name": "University of Toronto",
+      "count": 1
+    },
+    {
+      "name": "East Texas A&M University",
+      "count": 1
+    },
+    {
+      "name": "Houston Independent School District",
+      "count": 1
+    },
+    {
+      "name": "Western Michigan University",
+      "count": 1
+    },
+    {
+      "name": "University of Central Florida",
+      "count": 1
+    },
+    {
+      "name": "Virginia Tech",
+      "count": 1
+    }
+  ],
+  "top_countries": [
+    {
+      "name": "US",
+      "count": 5
+    },
+    {
+      "name": "CA",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "openalex_id": "W2886381917",
+      "doi": "10.21423/elpbj-v1.a2",
+      "ojs_id": 2,
+      "title": "Policy Challenges to Governing Learner Appropriate Online Class Sizes in Higher Education",
+      "year": 2017,
+      "type": "article",
+      "cited_by_count": 1,
+      "oa_status": "hybrid",
+      "primary_topic": "Online and Blended Learning",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7225125773",
+      "doi": "10.21423/elpbj-v4.a40",
+      "ojs_id": 40,
+      "title": "Improving Special Education Decision-Making Through Structured Deliberation: IDEA, Section 504, and Texas ARD Procedures",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Legal Issues in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4396947553",
+      "doi": "10.21423/elpbj-v3.a17",
+      "ojs_id": 17,
+      "title": "Increased Water Consumption and Quality of Food Policies for Schools",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Obesity, Physical Activity, Diet",
+      "field": "Medicine",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4399379531",
+      "doi": "10.21423/elpbj-v3.a13",
+      "ojs_id": 13,
+      "title": "School Enhancement: An Alternative to “School Turnaround”",
+      "year": 2024,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Educational Assessment and Improvement",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7223656562",
+      "doi": "10.21423/elpbj-v4.a34",
+      "ojs_id": 34,
+      "title": "School Governance at the Crossroads of Civil Rights and Policy Reversal",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Legal Issues in Education",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7225615794",
+      "doi": "10.21423/elpbj-v4.a20",
+      "ojs_id": 20,
+      "title": "Strengthening Bilingual Classroom Observation Under ESSA",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Multilingual Education and Policy",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W7221519460",
+      "doi": "10.21423/elpbj-v4.a15",
+      "ojs_id": 15,
+      "title": "Towards Greater Success for Working Students: Policy Considerations for Institutions of Higher Education",
+      "year": 2026,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Higher Education Research Studies",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    },
+    {
+      "openalex_id": "W4327521345",
+      "doi": "10.21423/epbj-v2.a1",
+      "ojs_id": 1,
+      "title": "Vengeful Equity: Gendering the School-to-Prison Pipeline",
+      "year": 2022,
+      "type": "article",
+      "cited_by_count": 0,
+      "oa_status": "hybrid",
+      "primary_topic": "Education Discipline and Inequality",
+      "field": "Social Sciences",
+      "in_journal_source": true
+    }
+  ],
   "unmatched_articles": []
 }

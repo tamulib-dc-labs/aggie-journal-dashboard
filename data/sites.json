@@ -1,6 +1,55 @@
 {
   "sites": [
     {
+      "name": "gadamer",
+      "title": "Journal of Gadamer Studies",
+      "directory": "gadamer",
+      "snapshots": [
+        {
+          "label": "all-time",
+          "file": "snapshot.json",
+          "date_start": null,
+          "date_end": null
+        },
+        {
+          "label": "current-year",
+          "file": "current-year.json",
+          "date_start": "2026-01-01",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "previous-year",
+          "file": "previous-year.json",
+          "date_start": "2025-01-01",
+          "date_end": "2025-12-31"
+        },
+        {
+          "label": "previous-fiscal-year",
+          "file": "previous-fiscal-year.json",
+          "date_start": "2025-09-01",
+          "date_end": "2026-08-31"
+        },
+        {
+          "label": "last-90-days",
+          "file": "last-90-days.json",
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "last-30-days",
+          "file": "last-30-days.json",
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "last-7-days",
+          "file": "last-7-days.json",
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
+        }
+      ]
+    },
+    {
       "name": "awl",
       "title": "Advancing Women in Leadership",
       "directory": "awl",
@@ -15,7 +64,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -26,20 +75,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -58,7 +107,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -69,20 +118,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -101,7 +150,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -118,20 +167,69 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "name": "ereview",
+      "title": "e-Review of Tourism Research",
+      "directory": "ereview",
+      "snapshots": [
+        {
+          "label": "all-time",
+          "file": "snapshot.json",
+          "date_start": null,
+          "date_end": null
+        },
+        {
+          "label": "current-year",
+          "file": "current-year.json",
+          "date_start": "2026-01-01",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "previous-year",
+          "file": "previous-year.json",
+          "date_start": "2025-01-01",
+          "date_end": "2025-12-31"
+        },
+        {
+          "label": "previous-fiscal-year",
+          "file": "previous-fiscal-year.json",
+          "date_start": "2025-09-01",
+          "date_end": "2026-08-31"
+        },
+        {
+          "label": "last-90-days",
+          "file": "last-90-days.json",
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "last-30-days",
+          "file": "last-30-days.json",
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "last-7-days",
+          "file": "last-7-days.json",
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -150,7 +248,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -167,20 +265,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -199,7 +297,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -210,20 +308,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -242,7 +340,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -253,20 +351,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -285,7 +383,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -302,20 +400,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -334,7 +432,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -345,20 +443,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -377,7 +475,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -388,20 +486,69 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "name": "pal",
+      "title": "Practical Academic Librarianship",
+      "directory": "pal",
+      "snapshots": [
+        {
+          "label": "all-time",
+          "file": "snapshot.json",
+          "date_start": null,
+          "date_end": null
+        },
+        {
+          "label": "current-year",
+          "file": "current-year.json",
+          "date_start": "2026-01-01",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "previous-year",
+          "file": "previous-year.json",
+          "date_start": "2025-01-01",
+          "date_end": "2025-12-31"
+        },
+        {
+          "label": "previous-fiscal-year",
+          "file": "previous-fiscal-year.json",
+          "date_start": "2025-09-01",
+          "date_end": "2026-08-31"
+        },
+        {
+          "label": "last-90-days",
+          "file": "last-90-days.json",
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "last-30-days",
+          "file": "last-30-days.json",
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
+        },
+        {
+          "label": "last-7-days",
+          "file": "last-7-days.json",
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -420,7 +567,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -437,20 +584,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -469,7 +616,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -486,20 +633,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -518,7 +665,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -529,20 +676,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -561,7 +708,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -572,20 +719,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -604,7 +751,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -621,20 +768,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -653,7 +800,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -664,20 +811,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -696,7 +843,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -713,20 +860,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -751,7 +898,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -762,20 +909,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -794,7 +941,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -805,20 +952,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -837,7 +984,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -854,20 +1001,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -880,7 +1027,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -891,20 +1038,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -917,7 +1064,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -928,20 +1075,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -954,7 +1101,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -965,20 +1112,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -991,7 +1138,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -1002,20 +1149,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -1028,7 +1175,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-10-31"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -1039,20 +1186,20 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-03",
-          "date_end": "2026-10-31"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-02",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-10-25",
-          "date_end": "2026-10-31"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     },
@@ -1071,7 +1218,7 @@
           "label": "current-year",
           "file": "current-year.json",
           "date_start": "2026-01-01",
-          "date_end": "2026-11-22"
+          "date_end": "2026-12-01"
         },
         {
           "label": "previous-year",
@@ -1082,170 +1229,23 @@
         {
           "label": "last-90-days",
           "file": "last-90-days.json",
-          "date_start": "2026-08-25",
-          "date_end": "2026-11-22"
+          "date_start": "2026-09-03",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-30-days",
           "file": "last-30-days.json",
-          "date_start": "2026-10-24",
-          "date_end": "2026-11-22"
+          "date_start": "2026-11-02",
+          "date_end": "2026-12-01"
         },
         {
           "label": "last-7-days",
           "file": "last-7-days.json",
-          "date_start": "2026-11-16",
-          "date_end": "2026-11-22"
-        }
-      ]
-    },
-    {
-      "name": "gadamer",
-      "title": "Journal of Gadamer Studies",
-      "directory": "gadamer",
-      "snapshots": [
-        {
-          "label": "all-time",
-          "file": "snapshot.json",
-          "date_start": null,
-          "date_end": null
-        },
-        {
-          "label": "current-year",
-          "file": "current-year.json",
-          "date_start": "2026-01-01",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "previous-year",
-          "file": "previous-year.json",
-          "date_start": "2025-01-01",
-          "date_end": "2025-12-31"
-        },
-        {
-          "label": "previous-fiscal-year",
-          "file": "previous-fiscal-year.json",
-          "date_start": "2025-09-01",
-          "date_end": "2026-08-31"
-        },
-        {
-          "label": "last-90-days",
-          "file": "last-90-days.json",
-          "date_start": "2026-08-25",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "last-30-days",
-          "file": "last-30-days.json",
-          "date_start": "2026-10-24",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "last-7-days",
-          "file": "last-7-days.json",
-          "date_start": "2026-11-16",
-          "date_end": "2026-11-22"
-        }
-      ]
-    },
-    {
-      "name": "pal",
-      "title": "Practical Academic Librarianship",
-      "directory": "pal",
-      "snapshots": [
-        {
-          "label": "all-time",
-          "file": "snapshot.json",
-          "date_start": null,
-          "date_end": null
-        },
-        {
-          "label": "current-year",
-          "file": "current-year.json",
-          "date_start": "2026-01-01",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "previous-year",
-          "file": "previous-year.json",
-          "date_start": "2025-01-01",
-          "date_end": "2025-12-31"
-        },
-        {
-          "label": "previous-fiscal-year",
-          "file": "previous-fiscal-year.json",
-          "date_start": "2025-09-01",
-          "date_end": "2026-08-31"
-        },
-        {
-          "label": "last-90-days",
-          "file": "last-90-days.json",
-          "date_start": "2026-08-25",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "last-30-days",
-          "file": "last-30-days.json",
-          "date_start": "2026-10-24",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "last-7-days",
-          "file": "last-7-days.json",
-          "date_start": "2026-11-16",
-          "date_end": "2026-11-22"
-        }
-      ]
-    },
-    {
-      "name": "ereview",
-      "title": "e-Review of Tourism Research",
-      "directory": "ereview",
-      "snapshots": [
-        {
-          "label": "all-time",
-          "file": "snapshot.json",
-          "date_start": null,
-          "date_end": null
-        },
-        {
-          "label": "current-year",
-          "file": "current-year.json",
-          "date_start": "2026-01-01",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "previous-year",
-          "file": "previous-year.json",
-          "date_start": "2025-01-01",
-          "date_end": "2025-12-31"
-        },
-        {
-          "label": "previous-fiscal-year",
-          "file": "previous-fiscal-year.json",
-          "date_start": "2025-09-01",
-          "date_end": "2026-08-31"
-        },
-        {
-          "label": "last-90-days",
-          "file": "last-90-days.json",
-          "date_start": "2026-08-25",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "last-30-days",
-          "file": "last-30-days.json",
-          "date_start": "2026-10-24",
-          "date_end": "2026-11-22"
-        },
-        {
-          "label": "last-7-days",
-          "file": "last-7-days.json",
-          "date_start": "2026-11-16",
-          "date_end": "2026-11-22"
+          "date_start": "2026-11-25",
+          "date_end": "2026-12-01"
         }
       ]
     }
   ],
-  "fetched_at": "2026-11-23T13:09:20Z"
+  "fetched_at": "2026-12-02T00:38:13Z"
 }
