@@ -737,55 +737,6 @@
       ]
     },
     {
-      "name": "alethia",
-      "title": "Aletheia: Texas A&M's Undergraduate Journal of Philosophy",
-      "directory": "alethia",
-      "snapshots": [
-        {
-          "label": "all-time",
-          "file": "snapshot.json",
-          "date_start": null,
-          "date_end": null
-        },
-        {
-          "label": "current-year",
-          "file": "current-year.json",
-          "date_start": "2026-01-01",
-          "date_end": "2026-12-01"
-        },
-        {
-          "label": "previous-year",
-          "file": "previous-year.json",
-          "date_start": "2025-01-01",
-          "date_end": "2025-12-31"
-        },
-        {
-          "label": "previous-fiscal-year",
-          "file": "previous-fiscal-year.json",
-          "date_start": "2025-09-01",
-          "date_end": "2026-08-31"
-        },
-        {
-          "label": "last-90-days",
-          "file": "last-90-days.json",
-          "date_start": "2026-09-03",
-          "date_end": "2026-12-01"
-        },
-        {
-          "label": "last-30-days",
-          "file": "last-30-days.json",
-          "date_start": "2026-11-02",
-          "date_end": "2026-12-01"
-        },
-        {
-          "label": "last-7-days",
-          "file": "last-7-days.json",
-          "date_start": "2026-11-25",
-          "date_end": "2026-12-01"
-        }
-      ]
-    },
-    {
       "name": "iodp",
       "title": "International Ocean Discovery Program Manuscript Submission and Review",
       "directory": "iodp",
@@ -1245,7 +1196,56 @@
           "date_end": "2026-12-01"
         }
       ]
+    },
+    {
+      "name": "alethia",
+      "title": "Aletheia: Texas A&M's Undergraduate Journal of Philosophy",
+      "directory": "alethia",
+      "snapshots": [
+        {
+          "label": "all-time",
+          "file": "snapshot.json",
+          "date_start": null,
+          "date_end": null
+        },
+        {
+          "label": "current-year",
+          "file": "current-year.json",
+          "date_start": "2026-01-01",
+          "date_end": "2026-12-09"
+        },
+        {
+          "label": "previous-year",
+          "file": "previous-year.json",
+          "date_start": "2025-01-01",
+          "date_end": "2025-12-31"
+        },
+        {
+          "label": "previous-fiscal-year",
+          "file": "previous-fiscal-year.json",
+          "date_start": "2025-09-01",
+          "date_end": "2026-08-31"
+        },
+        {
+          "label": "last-90-days",
+          "file": "last-90-days.json",
+          "date_start": "2026-09-11",
+          "date_end": "2026-12-09"
+        },
+        {
+          "label": "last-30-days",
+          "file": "last-30-days.json",
+          "date_start": "2026-11-10",
+          "date_end": "2026-12-09"
+        },
+        {
+          "label": "last-7-days",
+          "file": "last-7-days.json",
+          "date_start": "2026-12-03",
+          "date_end": "2026-12-09"
+        }
+      ]
     }
   ],
-  "fetched_at": "2026-12-02T00:38:13Z"
+  "fetched_at": "2026-12-10T10:16:33Z"
 }
