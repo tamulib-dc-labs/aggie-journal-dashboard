@@ -4,7 +4,7 @@
   "site_url": "https://alj-ojs-tamu.tdl.org/alj",
   "date_start": "2025-01-01",
   "date_end": "2025-12-31",
-  "fetched_at": "2026-11-23T13:00:40Z",
+  "fetched_at": "2026-12-10T10:18:49Z",
   "journal": {
     "online_issn": "2371-9680",
     "print_issn": "2371-9680",
@@ -235,6 +235,114 @@
   ],
   "submissions": [
     {
+      "id": 98,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-03 09:00:23",
+      "date_last_activity": "2026-12-03 09:01:59",
+      "last_modified": "2026-12-03 09:00:23",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/98",
+      "doi": "10.21423/atlj.v15.5"
+    },
+    {
+      "id": 97,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-03 08:35:02",
+      "date_last_activity": "2026-12-03 08:36:33",
+      "last_modified": "2026-12-03 08:35:02",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/97",
+      "doi": "10.21423/atlj.v18.4"
+    },
+    {
+      "id": 96,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-02 14:59:47",
+      "date_last_activity": "2026-12-02 16:41:23",
+      "last_modified": "2026-12-02 14:59:47",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/96",
+      "doi": "10.21423/atlj.v21.6"
+    },
+    {
+      "id": 95,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-02 14:56:37",
+      "date_last_activity": "2026-12-02 16:41:10",
+      "last_modified": "2026-12-02 14:56:37",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/95",
+      "doi": "10.21423/atlj.v21.5"
+    },
+    {
+      "id": 94,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-02 14:27:57",
+      "date_last_activity": "2026-12-02 14:29:37",
+      "last_modified": "2026-12-02 14:27:57",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/94",
+      "doi": "10.21423/atlj.v23.5"
+    },
+    {
+      "id": 93,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-02 14:21:25",
+      "date_last_activity": "2026-12-02 14:29:31",
+      "last_modified": "2026-12-02 14:21:25",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/93",
+      "doi": "10.21423/atlj.v23.4"
+    },
+    {
+      "id": 92,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-02 14:16:04",
+      "date_last_activity": "2026-12-02 14:29:23",
+      "last_modified": "2026-12-02 14:16:04",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/92",
+      "doi": "10.21423/atlj.v23.3"
+    },
+    {
+      "id": 91,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-12-02 13:57:31",
+      "date_last_activity": "2026-12-02 13:59:54",
+      "last_modified": "2026-12-02 13:57:31",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/91",
+      "doi": "10.21423/atlj.v24.6"
+    },
+    {
+      "id": 7,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-01-01 00:00:00",
+      "date_last_activity": "2026-11-16 17:16:54",
+      "last_modified": "2026-10-23 02:02:19",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/7",
+      "doi": "10.21423/atlj.v29.2"
+    },
+    {
       "id": 6,
       "status": 3,
       "status_label": "Published",
@@ -245,30 +353,6 @@
       "last_modified": "2026-10-23 02:02:17",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/6",
       "doi": "10.21423/atlj.v29.1"
-    },
-    {
-      "id": 10,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2026-01-01 00:00:00",
-      "date_last_activity": "2026-11-16 17:26:28",
-      "last_modified": "2026-10-23 02:02:20",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/10",
-      "doi": "10.21423/atlj.v29.5"
-    },
-    {
-      "id": 9,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2026-01-01 00:00:00",
-      "date_last_activity": "2026-11-16 17:25:51",
-      "last_modified": "2026-10-23 02:02:19",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/9",
-      "doi": "10.21423/atlj.v29.4"
     },
     {
       "id": 8,
@@ -283,16 +367,40 @@
       "doi": "10.21423/atlj.v29.3"
     },
     {
-      "id": 7,
+      "id": 9,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2026-01-01 00:00:00",
-      "date_last_activity": "2026-11-16 17:16:54",
+      "date_last_activity": "2026-11-16 17:25:51",
       "last_modified": "2026-10-23 02:02:19",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/7",
-      "doi": "10.21423/atlj.v29.2"
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/9",
+      "doi": "10.21423/atlj.v29.4"
+    },
+    {
+      "id": 10,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2026-01-01 00:00:00",
+      "date_last_activity": "2026-11-16 17:26:28",
+      "last_modified": "2026-10-23 02:02:20",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/10",
+      "doi": "10.21423/atlj.v29.5"
+    },
+    {
+      "id": 16,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2025-01-01 00:00:00",
+      "date_last_activity": "2026-11-16 17:37:18",
+      "last_modified": "2026-10-23 21:30:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/16",
+      "doi": "10.21423/atlj.v28.6"
     },
     {
       "id": 11,
@@ -355,18 +463,6 @@
       "doi": "10.21423/atlj.v28.5"
     },
     {
-      "id": 16,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2025-01-01 00:00:00",
-      "date_last_activity": "2026-11-16 17:37:18",
-      "last_modified": "2026-10-23 21:30:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/16",
-      "doi": "10.21423/atlj.v28.6"
-    },
-    {
       "id": 21,
       "status": 3,
       "status_label": "Published",
@@ -391,6 +487,18 @@
       "doi": "10.21423/atlj.v27.4"
     },
     {
+      "id": 19,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2024-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:31:11",
+      "last_modified": "2026-10-23 21:36:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/19",
+      "doi": "10.21423/atlj.v27.3"
+    },
+    {
       "id": 18,
       "status": 3,
       "status_label": "Published",
@@ -413,42 +521,6 @@
       "last_modified": "2026-10-23 21:36:39",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/17",
       "doi": "10.21423/atlj.v27.1"
-    },
-    {
-      "id": 19,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2024-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:31:11",
-      "last_modified": "2026-10-23 21:36:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/19",
-      "doi": "10.21423/atlj.v27.3"
-    },
-    {
-      "id": 22,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2023-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:34:39",
-      "last_modified": "2026-10-23 21:36:55",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/22",
-      "doi": "10.21423/atlj.v26.1"
-    },
-    {
-      "id": 23,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2023-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:34:54",
-      "last_modified": "2026-10-23 21:36:55",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/23",
-      "doi": "10.21423/atlj.v26.2"
     },
     {
       "id": 24,
@@ -487,28 +559,28 @@
       "doi": "10.21423/atlj.v26.5"
     },
     {
-      "id": 31,
+      "id": 23,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2022-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:41:44",
-      "last_modified": "2026-10-23 21:37:08",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/31",
-      "doi": "10.21423/atlj.v25.5"
+      "date_submitted": "2023-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:34:54",
+      "last_modified": "2026-10-23 21:36:55",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/23",
+      "doi": "10.21423/atlj.v26.2"
     },
     {
-      "id": 28,
+      "id": 22,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2022-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:40:27",
-      "last_modified": "2026-10-23 21:37:07",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/28",
-      "doi": "10.21423/atlj.v25.2"
+      "date_submitted": "2023-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:34:39",
+      "last_modified": "2026-10-23 21:36:55",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/22",
+      "doi": "10.21423/atlj.v26.1"
     },
     {
       "id": 32,
@@ -535,28 +607,16 @@
       "doi": "10.21423/atlj.v25.1"
     },
     {
-      "id": 33,
+      "id": 28,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2022-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:44:53",
-      "last_modified": "2026-10-23 21:37:20",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/33",
-      "doi": "10.21423/atlj.v24.2"
-    },
-    {
-      "id": 34,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2022-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:45:16",
-      "last_modified": "2026-10-23 21:37:21",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/34",
-      "doi": "10.21423/atlj.v24.3"
+      "date_last_activity": "2026-11-17 16:40:27",
+      "last_modified": "2026-10-23 21:37:07",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/28",
+      "doi": "10.21423/atlj.v25.2"
     },
     {
       "id": 29,
@@ -569,6 +629,54 @@
       "last_modified": "2026-10-23 21:37:07",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/29",
       "doi": "10.21423/atlj.v25.3"
+    },
+    {
+      "id": 30,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2022-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:41:06",
+      "last_modified": "2026-10-23 21:37:07",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/30",
+      "doi": "10.21423/atlj.v25.4"
+    },
+    {
+      "id": 31,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2022-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:41:44",
+      "last_modified": "2026-10-23 21:37:08",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/31",
+      "doi": "10.21423/atlj.v25.5"
+    },
+    {
+      "id": 32,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2022-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:44:35",
+      "last_modified": "2026-10-23 21:37:19",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/32",
+      "doi": "10.21423/atlj.v24.1"
+    },
+    {
+      "id": 33,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2022-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:44:53",
+      "last_modified": "2026-10-23 21:37:20",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/33",
+      "doi": "10.21423/atlj.v24.2"
     },
     {
       "id": 35,
@@ -589,22 +697,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2022-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:46:20",
+      "date_last_activity": "2026-12-02 13:44:12",
       "last_modified": "2026-10-23 21:37:22",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/36",
       "doi": "10.21423/atlj.v24.5"
-    },
-    {
-      "id": 32,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2022-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:44:35",
-      "last_modified": "2026-10-23 21:37:19",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/32",
-      "doi": "10.21423/atlj.v24.1"
     },
     {
       "id": 37,
@@ -613,7 +709,7 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2021-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:48:34",
+      "date_last_activity": "2026-12-02 14:28:23",
       "last_modified": "2026-10-23 21:37:32",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/37",
       "doi": "10.21423/atlj.v23.1"
@@ -625,10 +721,22 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2021-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:48:48",
+      "date_last_activity": "2026-12-02 14:28:23",
       "last_modified": "2026-10-23 21:37:32",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/38",
       "doi": "10.21423/atlj.v23.2"
+    },
+    {
+      "id": 39,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2020-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:51:40",
+      "last_modified": "2026-10-23 21:37:43",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/39",
+      "doi": "10.21423/atlj.v22.1"
     },
     {
       "id": 40,
@@ -655,30 +763,6 @@
       "doi": "10.21423/atlj.v22.3"
     },
     {
-      "id": 39,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2020-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:51:40",
-      "last_modified": "2026-10-23 21:37:43",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/39",
-      "doi": "10.21423/atlj.v22.1"
-    },
-    {
-      "id": 42,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2019-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:54:08",
-      "last_modified": "2026-10-23 21:37:57",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/42",
-      "doi": "10.21423/atlj.v21.1"
-    },
-    {
       "id": 43,
       "status": 3,
       "status_label": "Published",
@@ -689,6 +773,18 @@
       "last_modified": "2026-10-23 21:37:57",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/43",
       "doi": "10.21423/atlj.v21.2"
+    },
+    {
+      "id": 42,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2019-01-01 00:00:00",
+      "date_last_activity": "2026-12-02 14:48:29",
+      "last_modified": "2026-10-23 21:37:57",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/42",
+      "doi": "10.21423/atlj.v21.1"
     },
     {
       "id": 44,
@@ -709,7 +805,7 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2019-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:55:01",
+      "date_last_activity": "2026-12-02 14:51:42",
       "last_modified": "2026-10-23 21:37:58",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/45",
       "doi": "10.21423/atlj.v21.4"
@@ -727,28 +823,16 @@
       "doi": "10.21423/atlj.v20.6"
     },
     {
-      "id": 50,
+      "id": 46,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2018-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:58:09",
-      "last_modified": "2026-10-23 21:38:10",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/50",
-      "doi": "10.21423/atlj.v20.5"
-    },
-    {
-      "id": 48,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2018-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:57:38",
+      "date_last_activity": "2026-11-17 16:57:07",
       "last_modified": "2026-10-23 21:38:09",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/48",
-      "doi": "10.21423/atlj.v20.3"
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/46",
+      "doi": "10.21423/atlj.v20.1"
     },
     {
       "id": 47,
@@ -763,16 +847,16 @@
       "doi": "10.21423/atlj.v20.2"
     },
     {
-      "id": 46,
+      "id": 48,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2018-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 16:57:07",
+      "date_last_activity": "2026-11-17 16:57:38",
       "last_modified": "2026-10-23 21:38:09",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/46",
-      "doi": "10.21423/atlj.v20.1"
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/48",
+      "doi": "10.21423/atlj.v20.3"
     },
     {
       "id": 49,
@@ -785,6 +869,18 @@
       "last_modified": "2026-10-23 21:38:10",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/49",
       "doi": "10.21423/atlj.v20.4"
+    },
+    {
+      "id": 50,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2018-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 16:58:09",
+      "last_modified": "2026-10-23 21:38:10",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/50",
+      "doi": "10.21423/atlj.v20.5"
     },
     {
       "id": 52,
@@ -859,30 +955,6 @@
       "doi": "10.21423/atlj.v19.6"
     },
     {
-      "id": 60,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2016-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 20:52:50",
-      "last_modified": "2026-10-23 21:38:31",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/60",
-      "doi": "10.21423/atlj.v18.3"
-    },
-    {
-      "id": 59,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2016-01-01 00:00:00",
-      "date_last_activity": "2026-11-17 20:52:35",
-      "last_modified": "2026-10-23 21:38:31",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/59",
-      "doi": "10.21423/atlj.v18.2"
-    },
-    {
       "id": 58,
       "status": 3,
       "status_label": "Published",
@@ -895,16 +967,28 @@
       "doi": "10.21423/atlj.v18.1"
     },
     {
-      "id": 61,
+      "id": 59,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2015-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:40",
-      "last_modified": "2026-10-23 21:38:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/61",
-      "doi": null
+      "date_submitted": "2016-01-01 00:00:00",
+      "date_last_activity": "2026-12-03 08:28:53",
+      "last_modified": "2026-10-23 21:38:31",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/59",
+      "doi": "10.21423/atlj.v18.2"
+    },
+    {
+      "id": 60,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2016-01-01 00:00:00",
+      "date_last_activity": "2026-11-17 20:52:50",
+      "last_modified": "2026-10-23 21:38:31",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/60",
+      "doi": "10.21423/atlj.v18.3"
     },
     {
       "id": 62,
@@ -913,10 +997,22 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2015-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:40",
+      "date_last_activity": "2026-12-03 08:46:54",
       "last_modified": "2026-10-23 21:38:40",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/62",
-      "doi": null
+      "doi": "10.21423/atlj.v17.2"
+    },
+    {
+      "id": 61,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2015-01-01 00:00:00",
+      "date_last_activity": "2026-12-03 08:46:23",
+      "last_modified": "2026-10-23 21:38:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/61",
+      "doi": "10.21423/atlj.v17.1"
     },
     {
       "id": 63,
@@ -925,10 +1021,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2015-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:40",
+      "date_last_activity": "2026-12-03 08:47:15",
       "last_modified": "2026-10-23 21:38:40",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/63",
-      "doi": null
+      "doi": "10.21423/atlj.v17.3"
     },
     {
       "id": 64,
@@ -937,10 +1033,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2015-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:40",
+      "date_last_activity": "2026-12-03 08:47:41",
       "last_modified": "2026-10-23 21:38:40",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/64",
-      "doi": null
+      "doi": "10.21423/atlj.v17.4"
     },
     {
       "id": 65,
@@ -949,10 +1045,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2013-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:53",
+      "date_last_activity": "2026-12-03 09:04:53",
       "last_modified": "2026-10-23 21:38:53",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/65",
-      "doi": null
+      "doi": "10.21423/atlj.v15.1"
     },
     {
       "id": 66,
@@ -961,10 +1057,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2013-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:53",
+      "date_last_activity": "2026-12-03 09:05:15",
       "last_modified": "2026-10-23 21:38:53",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/66",
-      "doi": null
+      "doi": "10.21423/atlj.v15.2"
     },
     {
       "id": 67,
@@ -973,10 +1069,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2013-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:54",
+      "date_last_activity": "2026-12-03 09:05:34",
       "last_modified": "2026-10-23 21:38:54",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/67",
-      "doi": null
+      "doi": "10.21423/atlj.v15.3"
     },
     {
       "id": 68,
@@ -985,58 +1081,10 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2013-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:38:55",
+      "date_last_activity": "2026-12-03 09:05:53",
       "last_modified": "2026-10-23 21:38:55",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/68",
-      "doi": null
-    },
-    {
-      "id": 70,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2012-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:11",
-      "last_modified": "2026-10-23 21:39:11",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/70",
-      "doi": null
-    },
-    {
-      "id": 73,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2012-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:12",
-      "last_modified": "2026-10-23 21:39:12",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/73",
-      "doi": null
-    },
-    {
-      "id": 72,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2012-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:12",
-      "last_modified": "2026-10-23 21:39:12",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/72",
-      "doi": null
-    },
-    {
-      "id": 69,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2012-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:10",
-      "last_modified": "2026-10-23 21:39:10",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/69",
-      "doi": null
+      "doi": "10.21423/atlj.v15.4"
     },
     {
       "id": 71,
@@ -1045,22 +1093,58 @@
       "stage_id": 5,
       "stage_label": "Published",
       "date_submitted": "2012-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:11",
+      "date_last_activity": "2026-12-03 09:23:07",
       "last_modified": "2026-10-23 21:39:11",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/71",
-      "doi": null
+      "doi": "10.21423/atlj.v14.3"
     },
     {
-      "id": 81,
+      "id": 69,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2011-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:28",
-      "last_modified": "2026-10-23 21:39:28",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/81",
-      "doi": null
+      "date_submitted": "2012-01-01 00:00:00",
+      "date_last_activity": "2026-12-03 09:22:43",
+      "last_modified": "2026-10-23 21:39:10",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/69",
+      "doi": "10.21423/atlj.v14.1"
+    },
+    {
+      "id": 70,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2012-01-01 00:00:00",
+      "date_last_activity": "2026-12-03 09:22:54",
+      "last_modified": "2026-10-23 21:39:11",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/70",
+      "doi": "10.21423/atlj.v14.2"
+    },
+    {
+      "id": 72,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2012-01-01 00:00:00",
+      "date_last_activity": "2026-12-03 09:23:18",
+      "last_modified": "2026-10-23 21:39:12",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/72",
+      "doi": "10.21423/atlj.v14.4"
+    },
+    {
+      "id": 73,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2012-01-01 00:00:00",
+      "date_last_activity": "2026-12-03 09:23:29",
+      "last_modified": "2026-10-23 21:39:12",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/73",
+      "doi": "10.21423/atlj.v14.5"
     },
     {
       "id": 80,
@@ -1072,66 +1156,6 @@
       "date_last_activity": "2026-10-23 21:39:28",
       "last_modified": "2026-10-23 21:39:28",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/80",
-      "doi": null
-    },
-    {
-      "id": 79,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2011-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:28",
-      "last_modified": "2026-10-23 21:39:28",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/79",
-      "doi": null
-    },
-    {
-      "id": 78,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2011-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:28",
-      "last_modified": "2026-10-23 21:39:28",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/78",
-      "doi": null
-    },
-    {
-      "id": 77,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2011-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:27",
-      "last_modified": "2026-10-23 21:39:27",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/77",
-      "doi": null
-    },
-    {
-      "id": 76,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2011-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:27",
-      "last_modified": "2026-10-23 21:39:27",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/76",
-      "doi": null
-    },
-    {
-      "id": 75,
-      "status": 3,
-      "status_label": "Published",
-      "stage_id": 5,
-      "stage_label": "Published",
-      "date_submitted": "2011-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:27",
-      "last_modified": "2026-10-23 21:39:27",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/75",
       "doi": null
     },
     {
@@ -1147,51 +1171,75 @@
       "doi": null
     },
     {
-      "id": 82,
+      "id": 75,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2010-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:40",
-      "last_modified": "2026-10-23 21:39:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/82",
+      "date_submitted": "2011-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:27",
+      "last_modified": "2026-10-23 21:39:27",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/75",
       "doi": null
     },
     {
-      "id": 83,
+      "id": 76,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2010-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:40",
-      "last_modified": "2026-10-23 21:39:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/83",
+      "date_submitted": "2011-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:27",
+      "last_modified": "2026-10-23 21:39:27",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/76",
       "doi": null
     },
     {
-      "id": 84,
+      "id": 77,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2010-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:40",
-      "last_modified": "2026-10-23 21:39:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/84",
+      "date_submitted": "2011-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:27",
+      "last_modified": "2026-10-23 21:39:27",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/77",
       "doi": null
     },
     {
-      "id": 85,
+      "id": 78,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2010-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:40",
-      "last_modified": "2026-10-23 21:39:40",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/85",
+      "date_submitted": "2011-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:28",
+      "last_modified": "2026-10-23 21:39:28",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/78",
+      "doi": null
+    },
+    {
+      "id": 81,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2011-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:28",
+      "last_modified": "2026-10-23 21:39:28",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/81",
+      "doi": null
+    },
+    {
+      "id": 79,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2011-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:28",
+      "last_modified": "2026-10-23 21:39:28",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/79",
       "doi": null
     },
     {
@@ -1207,15 +1255,51 @@
       "doi": null
     },
     {
-      "id": 87,
+      "id": 85,
       "status": 3,
       "status_label": "Published",
       "stage_id": 5,
       "stage_label": "Published",
-      "date_submitted": "2009-01-01 00:00:00",
-      "date_last_activity": "2026-10-23 21:39:50",
-      "last_modified": "2026-10-23 21:39:50",
-      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/87",
+      "date_submitted": "2010-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:40",
+      "last_modified": "2026-10-23 21:39:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/85",
+      "doi": null
+    },
+    {
+      "id": 84,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2010-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:40",
+      "last_modified": "2026-10-23 21:39:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/84",
+      "doi": null
+    },
+    {
+      "id": 83,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2010-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:40",
+      "last_modified": "2026-10-23 21:39:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/83",
+      "doi": null
+    },
+    {
+      "id": 82,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2010-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:40",
+      "last_modified": "2026-10-23 21:39:40",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/82",
       "doi": null
     },
     {
@@ -1253,13 +1337,25 @@
       "last_modified": "2026-10-23 21:39:51",
       "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/90",
       "doi": null
+    },
+    {
+      "id": 87,
+      "status": 3,
+      "status_label": "Published",
+      "stage_id": 5,
+      "stage_label": "Published",
+      "date_submitted": "2009-01-01 00:00:00",
+      "date_last_activity": "2026-10-23 21:39:50",
+      "last_modified": "2026-10-23 21:39:50",
+      "url_published": "https://alj-ojs-tamu.tdl.org/alj/article/view/87",
+      "doi": null
     }
   ],
   "submission_status_breakdown": {
-    "Published": 85
+    "Published": 93
   },
   "submission_stage_breakdown": {
-    "Published": 85
+    "Published": 93
   },
   "user_stats": [
     {
@@ -1314,8 +1410,8 @@
     "total_issues": 18,
     "published_issues": 18,
     "unpublished_issues": 0,
-    "total_submissions": 85,
-    "published_submissions": 84,
+    "total_submissions": 93,
+    "published_submissions": 92,
     "new_issues_in_period": 1,
     "new_submissions_in_period": 6,
     "total_view_count": 0,
